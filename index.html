@@ -1,0 +1,1513 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>French final study game</title>
+<meta name="claude:search" content="An easy-English study game for French jobs, nationalities and the verbs être, avoir, regular -er verbs, numbers 0 to 50, family words, articles, à / de with places, greetings, writing a paragraph, plus on, ne…pas, months and the alphabet before a final exam. Each topic has a Lab that changes words between man and woman and one and many, then levels of questions, spelling and a timed Boss round. French flag colours, French audio. Quiz, flashcards, vocabulary practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"Twemoji Country Flags";src:url(https://cdn.jsdelivr.net/npm/country-flag-emoji-polyfill@0.1.10/dist/TwemojiCountryFlags.woff2) format("woff2");unicode-range:U+1F1E6-1F1FF,U+1F3F4,U+E0062-E007F;font-display:swap}
+.flag{font-family:"Twemoji Country Flags","Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.ar{font-family:"Baloo Bhaijaan 2",system-ui,sans-serif;unicode-bidi:isolate}
+.exb{display:inline-block;background:#ffd166;color:#101a3a;font-weight:800;padding:2px 14px;border-radius:999px;margin-top:6px}
+.ct{width:100%;border-collapse:collapse;margin:8px 0;font-size:17px}
+.ct td{padding:4px 8px;border-bottom:1px solid var(--line)}
+.ct td:first-child{font-weight:800}
+.ct tr.on{background:#ffd166;color:#101a3a}
+.ch.on{background:var(--red);color:#fff;border-color:var(--red)}
+.story{font-size:20px;line-height:1.7;text-align:left;font-weight:600;background:var(--bg);border-radius:14px;padding:12px 16px}
+.blank{background:#ffd166;color:#101a3a;padding:0 6px;border-radius:6px;font-weight:800}
+.ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:6px;margin-top:14px}
+.ngrid button{background:var(--bg);border:2px solid var(--line);padding:4px;line-height:1.2;display:flex;flex-direction:column;align-items:center}
+.ngrid button small{font-size:13px;color:var(--soft)}
+.ngrid button.on{background:var(--red);color:#fff;border-color:var(--red)}.ngrid button.on small{color:#fff}
+.tree{background:rgba(255,255,255,.1);border-radius:16px;padding:12px;margin:8px 0}
+.trow{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}
+.tline{opacity:.6;line-height:1}
+.person{background:#fff;color:#1f3fbf;font-weight:800;padding:4px 14px}
+.person.a{background:#ffd166;color:#101a3a}.person.b{background:#e63946;color:#fff}
+.mtree{font-size:15px;line-height:1.4;color:var(--soft);background:var(--bg);border-radius:12px;padding:8px;margin:0 auto 10px;max-width:420px}
+.chat{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.bub{background:#fff;color:#101a3a;border-radius:16px 16px 16px 4px;padding:8px 12px;max-width:90%;align-self:flex-start}
+.bub.r{background:#ffd166;border-radius:16px 16px 4px 16px;align-self:flex-end}
+.bub small{display:block;opacity:.75}
+.q .bub{border:2px solid var(--line)}
+.card{background:var(--bg);border-radius:18px;padding:14px;display:grid;gap:8px}
+.card label{display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;gap:8px;font-weight:600}
+.card input,.card select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:4px 10px;width:100%}
+.card .ch{padding:2px 10px;min-height:36px;margin:2px 0}
+.wpar{font-size:20px;line-height:2;background:var(--bg);border-radius:16px;padding:14px}
+.ws{border-bottom:4px solid;padding-bottom:1px}
+.mcard{font-size:16px;line-height:1.6;background:var(--bg);border:2px dashed var(--line);border-radius:14px;padding:10px 14px;margin:0 auto 10px;max-width:640px;text-align:left}
+.st{position:absolute;top:4px;inset-inline-end:6px;font-size:18px}
+.ctyq{font-size:22px;font-weight:700;color:var(--soft)}
+:root{color-scheme:light dark;--bg:light-dark(#f4f6fb,#0c1530);--card:light-dark(#fff,#152250);--ink:light-dark(#101a3a,#eef2ff);--soft:light-dark(#5a6488,#a9b4dc);--blue:#1f3fbf;--red:#e63946;--ok:#14a05a;--line:light-dark(#dde3f2,#263468)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Baloo Bhaijaan 2",system-ui,sans-serif;overflow-x:clip}
+.fr{direction:ltr;unicode-bidi:isolate;font-family:"Baloo Bhaijaan 2",system-ui,sans-serif}
+button{font:inherit;cursor:pointer;border:0;border-radius:14px;min-height:44px;color:inherit}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--blue);color:#fff;padding:20px 0 26px;border-bottom:8px solid var(--red)}
+header h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 6px}
+header p{margin:0;opacity:.9}
+.hud{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.hud span{background:rgba(255,255,255,.15);padding:4px 14px;border-radius:999px;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0}
+nav button{background:var(--card);border:2px solid var(--line);padding:6px 16px;font-weight:600}
+nav button.on{background:var(--red);color:#fff;border-color:var(--red)}
+nav button[disabled]{opacity:.45;cursor:not-allowed}
+.tt{display:flex;gap:8px;flex-wrap:wrap;width:100%}
+nav .tt button{font-size:19px;font-weight:800;padding:6px 20px;border-width:3px}
+nav .tt button.on{background:var(--blue);border-color:var(--blue)}
+</style>
+<header><div class="wrap">
+<h1 id="h1">Les professions 🇫🇷 — Jobs</h1>
+<p>Play in the Lab first. Then pass each level. The Boss is last!</p>
+<div class="hud"><span>⭐ XP: <b id="xp">0</b></span><span>🔥 Streak: <b id="streak">0</b></span><span>🏆 Best: <b id="best">0</b></span></div>
+</div></header>
+<div class="wrap"><nav id="nav"></nav></div>
+
+<style>
+main{padding-bottom:60px}
+.panel{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:20px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px;margin:14px 0}
+.rule{background:var(--bg);border-radius:14px;padding:10px 14px;border-inline-start:5px solid var(--blue)}
+.rule b{display:block}
+.rule small{color:var(--soft);display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pc{background:var(--bg);border:2px solid var(--line);padding:10px;text-align:center}
+.pc .em{font-size:40px;display:block}
+.pc.seen{border-color:var(--ok)}
+.pc.sel{border-color:var(--red);background:light-dark(#fff1f2,#2a1530)}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px;align-items:center;margin-bottom:18px}
+@media(max-width:700px){.lab{grid-template-columns:1fr}}
+.stage{background:var(--blue);color:#fff;border-radius:22px;padding:22px;text-align:center}
+.stage .big{font-size:80px;line-height:1}
+.stage .word{font-size:clamp(30px,7vw,46px);font-weight:800;margin:6px 0}
+.stage .word i{font-style:normal;color:#ffd166;text-decoration:underline}
+.stage .sent{opacity:.9}
+.tog{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.tog button{background:rgba(255,255,255,.15);color:#fff;padding:4px 16px}
+.tog button.on{background:#fff;color:var(--blue);font-weight:800}
+.def{font-size:16px}
+.def p{margin:4px 0}
+.pc.g-add{border-top:6px solid #1f3fbf}.pc.g-ien{border-top:6px solid #e63946}.pc.g-same{border-top:6px solid #d99a00}.pc.g-irr{border-top:6px solid #127a8a}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:10px 0;font-size:15px}
+.legend span{border-top:5px solid;padding-top:2px}
+.cty{font-size:clamp(26px,6vw,38px);font-weight:800;line-height:1.1}
+.why{background:light-dark(#fff7e0,#2b2a14);border-radius:14px;padding:10px 14px;margin-top:10px}
+</style>
+<main class="wrap" id="main"></main>
+
+<style>
+.q{text-align:center}
+.q .em{font-size:84px;line-height:1.1}
+.q h2{font-size:clamp(24px,5vw,34px);line-height:1.2;margin:6px 0 4px}
+.q .hint{color:var(--soft)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin:18px 0}
+.opts button{background:var(--bg);border:2px solid var(--line);padding:10px;font-size:20px;font-weight:600}
+.opts button.right{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opts button.wrong{background:var(--red);color:#fff;border-color:var(--red)}
+.fb{border-radius:14px;padding:12px 14px;text-align:start;display:none}
+.fb.show{display:block}
+.fb.good{background:light-dark(#e3f7ec,#123824)}
+.fb.bad{background:light-dark(#ffe9ea,#3a1520)}
+.bar{height:12px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:14px}
+.bar div{height:100%;background:var(--red);transition:width .3s}
+.top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;color:var(--soft);font-weight:600}
+.next{background:var(--blue);color:#fff;padding:8px 26px;font-weight:800;margin-top:12px}
+.end{text-align:center}
+.end .stars{font-size:54px}
+.pop{animation:pop .35s}
+@keyframes pop{50%{transform:scale(1.12)}}
+.shake{animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.typ{margin:18px 0}
+.tw{display:flex;justify-content:center;align-items:center;gap:10px;font-size:26px;font-weight:800;flex-wrap:wrap}
+.tw input{font:inherit;font-size:26px;width:min(100%,280px);padding:6px 14px;border-radius:14px;border:3px solid var(--line);background:var(--bg);color:var(--ink);text-align:left}
+.tw input:focus{outline:none;border-color:var(--blue)}
+.tw input.okk{border-color:var(--ok)}.tw input.bad{border-color:var(--red)}
+.acc{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:12px 0;color:var(--soft)}
+.ch{background:var(--bg);border:2px solid var(--line);padding:4px 16px;font-size:20px;font-weight:700}
+.hintx{color:var(--blue);font-weight:800;letter-spacing:2px;min-height:1.6em}
+.miss{background:var(--bg);border-radius:14px;padding:12px;margin:12px 0}
+.miss div{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:8px}
+</style>
+
+<script>
+{
+/* ================= DATA: JOBS ================= */
+const P=[
+{m:'architecte',f:'architecte',e:'🏛️',ar:'architect',en:'Designs buildings',k:'e'},
+{m:'professeur',f:'professeure',e:'👨‍🏫',ar:'teacher',en:'Teaches students',k:'eur'},
+{m:'ingénieur',f:'ingénieure',e:'👷',ar:'engineer',en:'Builds and fixes machines',k:'eur'},
+{m:'étudiant',f:'étudiante',e:'🎓',ar:'student',en:'Studies at university',k:'ant'},
+{m:'assistant',f:'assistante',e:'🗂️',ar:'assistant',en:'Helps someone at work',k:'ant'},
+{m:'journaliste',f:'journaliste',e:'🎤',ar:'journalist',en:'Tells the news',k:'e'},
+{m:'secrétaire',f:'secrétaire',e:'💼',ar:'secretary',en:'Works with papers and meetings',k:'e'},
+{m:'photographe',f:'photographe',e:'📷',ar:'photographer',en:'Takes photos',k:'e'},
+{m:'médecin',f:'médecin',e:'🩺',ar:'doctor',en:'Helps sick people',k:'same'}
+];
+const RULE={
+e:['Ends in -e → same word for a woman','un architecte → une architecte'],
+eur:['Ends in -eur → add e for a woman','un professeur → une professeure'],
+ant:['Ends in -ant → add e for a woman','un étudiant → une étudiante'],
+same:['médecin does not change for a woman','un médecin → une médecin']
+};
+const RULES=[
+['un = one man · une = one woman · des = many','un médecin · une médecin · des médecins'],
+RULE.e,RULE.ant,RULE.eur,RULE.same,
+['Many people → add -s','un photographe → des photographes'],
+['After est / sont: NO un / une','Il est médecin ✔ · Il est un médecin ✘'],
+['Boy + girl together → use the man form','Sami et Lina sont étudiants']
+];
+const SUBJ=[
+{t:'Il',ar:'هو',g:'m',n:'s'},{t:'Elle',ar:'هي',g:'f',n:'s'},{t:'Ils',ar:'هم',g:'m',n:'p'},{t:'Elles',ar:'هنّ',g:'f',n:'p'},
+{t:'Nous',ar:'نحن',g:'m',n:'p'},{t:'Salih',ar:'صالح',g:'m',n:'s'},{t:'Dana',ar:'دانة',g:'f',n:'s'},
+{t:'Mahmoud et Omar',ar:'محمود وعمر',g:'m',n:'p'},{t:'Dana et Salwa',ar:'دانة وسلوى',g:'f',n:'p'},{t:'Sami et Lina',ar:'سامي ولينا',g:'m',n:'p',mix:1}
+];
+
+/* ================= DATA: NATIONALITIES ================= */
+const flag=cc=>cc=='ENG'?'\u{1F3F4}\u{E0067}\u{E0062}\u{E0065}\u{E006E}\u{E0067}\u{E007F}':[...cc].map(x=>String.fromCodePoint(0x1F1E6+x.charCodeAt(0)-65)).join('');
+const arT=t=>`<span class="ar" dir="rtl" lang="ar">${esc(t)}</span>`;
+const C=[
+['La France','français','française','add','France','فرنسا','FR'],
+["L'Irlande",'irlandais','irlandaise','add','Ireland','أيرلندا','IE'],
+["L'Angleterre",'anglais','anglaise','add','England','إنجلترا','ENG'],
+["L'Allemagne",'allemand','allemande','add','Germany','ألمانيا','DE'],
+['La Suisse','suisse','suisse','same','Switzerland','سويسرا','CH'],
+["L'Italie",'italien','italienne','ien','Italy','إيطاليا','IT'],
+["L'Espagne",'espagnol','espagnole','add','Spain','إسبانيا','ES'],
+['La Russie','russe','russe','same','Russia','روسيا','RU'],
+['Le Japon','japonais','japonaise','add','Japan','اليابان','JP'],
+['Le Portugal','portugais','portugaise','add','Portugal','البرتغال','PT'],
+['Le Canada','canadien','canadienne','ien','Canada','كندا','CA'],
+['Les États-Unis','américain','américaine','add','the USA','أمريكا','US'],
+['La Grèce','grec','grecque','irr','Greece','اليونان','GR'],
+['La Turquie','turc','turque','irr','Turkey','تركيا','TR'],
+['La Chine','chinois','chinoise','add','China','الصين','CN'],
+["L'Arabie saoudite",'saoudien','saoudienne','ien','Saudi Arabia','السعودية','SA'],
+['La Tunisie','tunisien','tunisienne','ien','Tunisia','تونس','TN'],
+['Le Maroc','marocain','marocaine','add','Morocco','المغرب','MA'],
+["L'Algérie",'algérien','algérienne','ien','Algeria','الجزائر','DZ'],
+['La Belgique','belge','belge','same','Belgium','بلجيكا','BE'],
+['La Syrie','syrien','syrienne','ien','Syria','سوريا','SY'],
+['Le Liban','libanais','libanaise','add','Lebanon','لبنان','LB'],
+['La Jordanie','jordanien','jordanienne','ien','Jordan','الأردن','JO'],
+['Le Pakistan','pakistanais','pakistanaise','add','Pakistan','باكستان','PK'],
+["L'Inde",'indien','indienne','ien','India','الهند','IN'],
+['Le Mexique','mexicain','mexicaine','add','Mexico','المكسيك','MX'],
+['Les Philippines','philippin','philippine','add','the Philippines','الفلبين','PH'],
+['La Corée du Sud','sud-coréen','sud-coréenne','ien','South Korea','كوريا الجنوبية','KR'],
+['La Pologne','polonais','polonaise','add','Poland','بولندا','PL']
+].map(([c,m,f,k,en,ar,cc])=>({c,m,f,k,en,ar,cc,fl:flag(cc),star:['FR','JP','DE','ES','SA','PL','US','BE','KR','IT'].includes(cc)}));
+const NRULE={
+add:['Add e for a woman','français → française · allemand → allemande'],
+ien:['-ien / -éen → double the n + e','italien → italienne · coréen → coréenne'],
+same:['Ends in -e → same for a woman','suisse → suisse · belge → belge'],
+irr:['Special words: -c → -que','grec → grecque · turc → turque']
+};
+const NGROUP={add:'Add e',ien:'Double n + e',same:'No change',irr:'Special'};
+const NCOL={add:'#1f3fbf',ien:'#e63946',same:'#d99a00',irr:'#127a8a'};
+const NRULES=[
+NRULE.add,NRULE.ien,NRULE.same,NRULE.irr,
+['Many people → add s','italien → italiens · italienne → italiennes'],
+['Ends in s already? → no new s for men','Ils sont français · Elles sont françaises'],
+['Boy + girl together → use the man form','Ahmad et Lina sont saoudiens'],
+['After est / sont: small letter','Il est français ✔ · Il est Français ✘'],
+['Country ends in -e → la (woman word)','la France, la Chine · but: le Mexique!']
+];
+const NSUBJ=[
+{t:'Il',ar:'هو',g:'m',n:'s'},{t:'Elle',ar:'هي',g:'f',n:'s'},{t:'Ils',ar:'هم',g:'m',n:'p'},{t:'Elles',ar:'هنّ',g:'f',n:'p'},{t:'Nous',ar:'نحن',g:'m',n:'p'},
+{t:'Vlad',ar:'فلاد',g:'m',n:'s'},{t:'Monsieur Alfonso',ar:'السيد ألفونسو',g:'m',n:'s'},{t:'Sophie',ar:'صوفي',g:'f',n:'s'},{t:'Dana',ar:'دانة',g:'f',n:'s'},{t:'Ma voisine',ar:'جارتي',g:'f',n:'s'},
+{t:'Sami et Omar',ar:'سامي وعمر',g:'m',n:'p'},{t:'Shin et Shon',ar:'شين وشون',g:'m',n:'p'},{t:'Les frères de George',ar:'إخوان جورج',g:'m',n:'p'},
+{t:'Dana et Salwa',ar:'دانة وسلوى',g:'f',n:'p'},{t:'Ma sœur et ma mère',ar:'أختي وأمي',g:'f',n:'p'},
+{t:'Sophie et Eric',ar:'صوفي وإريك',g:'m',n:'p',mix:1},{t:'Ahmad et Lina',ar:'أحمد ولينا',g:'m',n:'p',mix:1}
+];
+
+// exact examples written in the slides (⭐ From the slides)
+const EXN=[['Elle','FR'],['Il','JP'],['Elles','DE'],['Dana','SA'],['Dana et Salwa','SA'],['Sami et Omar','SA'],['Il','PL'],['Sophie','JP'],['Sophie et Eric','FR'],['Ahmad et Lina','SA'],['Vlad','PL'],['Les frères de George','US'],['Ma voisine','BE'],['Shin et Shon','KR'],['Ma sœur et ma mère','SA'],['Monsieur Alfonso','IT']];
+const EXJ=[['Il','médecin'],['Elle','architecte'],['Nous','étudiant'],['Mahmoud et Omar','professeur'],['Salih','journaliste']];
+const EXJ4=[['professeur','f','s'],['ingénieur','m','s'],['photographe','m','s'],['assistant','f','s']];
+/* ================= HELPERS ================= */
+const VERB={Il:'est',Elle:'est',Ils:'sont',Elles:'sont',Nous:'sommes'};
+const verb=s=>VERB[s.t]||(s.n=='p'?'sont':'est');
+const form=(p,g,n)=>(g=='f'?p.f:p.m)+(n=='p'?'s':'');
+const nform=(c,g,n)=>{const b=g=='f'?c.f:c.m;return n=='p'&&!b.endsWith('s')?b+'s':b};
+const art=(g,n)=>n=='p'?'des':(g=='f'?'une':'un');
+const pron=(g,n)=>n=='p'?(g=='f'?'Elles':'Ils'):(g=='f'?'Elle':'Il');
+const WHO=[['m','s','👨 one man'],['f','s','👩 one woman'],['m','p','👨👨 many men'],['f','p','👩👩 many women']];
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const pick=a=>a[Math.random()*a.length|0];
+const uniq=a=>[...new Set(a)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hi=(base,w)=>{let i=0;while(i<base.length&&i<w.length&&base[i]==w[i])i++;return esc(w.slice(0,i))+(i<w.length?'<i>'+esc(w.slice(i))+'</i>':'')};
+const strip=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'');
+const norm=s=>s.trim().replace(/[.!]+$/,'').trim().toLowerCase().replace(/[’`´]/g,"'").replace(/\s+/g,' ');
+function say(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='fr-FR';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+
+let S={xp:0,streak:0,best:0,seen:[],nseen:[],done:{},topic:'jobs'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('metiers')||'{}'))}catch(e){}
+if(!S.nseen)S.nseen=[];
+const save=()=>{try{localStorage.setItem('metiers',JSON.stringify(S))}catch(e){}};
+const $=id=>document.getElementById(id);
+function hud(){$('xp').textContent=S.xp;$('streak').textContent=S.streak;$('best').textContent=S.best}
+
+/* ================= TOPICS & NAV ================= */
+const TOP={
+jobs:{name:'💼 Jobs',h1:'Les professions 🇫🇷 — Jobs',items:P,lv:[
+ {id:'lab',name:'🧪 Lab'},{id:'l1',name:'1 · Who is it?'},{id:'l2',name:'2 · Change it'},{id:'l3',name:'3 · Make a sentence'},{id:'l4',name:'4 · ✍️ Spelling'},{id:'boss',name:'👑 Boss'}]},
+ea:{name:'📘 Être & Avoir',h1:'Être & Avoir 📘 — To be & To have',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'elab',name:'🧪 Lab'},{id:'e1',name:'1 · Pick the form'},{id:'e2',name:'2 · Who is it?'},{id:'e3',name:'3 · Être or avoir?'},{id:'e4',name:'4 · ✍️ Spelling'},{id:'eboss',name:'👑 Boss'}]},
+er:{name:'🔤 -ER verbs',h1:'Les verbes en -ER 🔤 — Regular verbs',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'rlab',name:'🧪 Lab'},{id:'r1',name:'1 · Pick the form'},{id:'r2',name:'2 · Slide sentences'},{id:'r3',name:"3 · 📖 Rodolf's story"},{id:'r4',name:'4 · ✍️ Spelling'},{id:'rboss',name:'👑 Boss'}]},
+num:{name:'🔢 Numbers',h1:'Les nombres 🔢 — Numbers 0 to 50',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'ulab',name:'🧪 Lab'},{id:'u1',name:'1 · Number → word'},{id:'u2',name:'2 · Word → number'},{id:'u3',name:'3 · In sentences'},{id:'u4',name:'4 · ✍️ Spelling'},{id:'uboss',name:'👑 Boss'}]},
+fam:{name:'👨‍👩‍👧 Family',h1:'La famille 👨‍👩‍👧 — Family',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'flab',name:'🧪 Lab'},{id:'f1',name:'1 · Man ↔ woman'},{id:'f2',name:'2 · 🌳 Family tree'},{id:'f3',name:"3 · le, la or l'?"},{id:'f4',name:'4 · ✍️ Spelling'},{id:'fboss',name:'👑 Boss'}]},
+art:{name:'📝 Articles',h1:'Les articles 📝 — le, la, un, une',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'alab',name:'🧪 Lab'},{id:'a1',name:'1 · un or une?'},{id:'a2',name:'2 · The or a?'},{id:'a3',name:'3 · Slide exercise'},{id:'a4',name:'4 · ✍️ Spelling'},{id:'aboss',name:'👑 Boss'}]},
+prep:{name:'📍 à / de',h1:'à, en, au, de 📍 — Cities & countries',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'plab',name:'🧪 Lab'},{id:'p1',name:'1 · Live in…'},{id:'p2',name:'2 · Come from…'},{id:'p3',name:'3 · Slide sentences'},{id:'p4',name:'4 · ✍️ Spelling'},{id:'pboss',name:'👑 Boss'}]},
+greet:{name:'👋 Greetings',h1:'Bonjour ! 👋 — Greetings & dialogues',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'glab',name:'🧪 Lab'},{id:'g1',name:'1 · What does it mean?'},{id:'g2',name:'2 · What do you say?'},{id:'g3',name:'3 · Slide dialogues'},{id:'g4',name:'4 · ✍️ Spelling'},{id:'gboss',name:'👑 Boss'}]},
+wr:{name:'✍️ Paragraph',h1:'Se présenter ✍️ — Write a paragraph',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'wlab',name:'🧪 Paragraph maker'},{id:'w1',name:'1 · Read the card'},{id:'w2',name:'2 · Fix the mistake'},{id:'w3',name:'3 · Which verb?'},{id:'w4',name:'4 · ✍️ Write it'},{id:'wboss',name:'👑 Boss'}]},
+ext:{name:'➕ Extras',h1:'Extras ➕ — on, ne…pas, months, alphabet',items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'xlab',name:'🧪 Lab'},{id:'x1',name:'1 · on & ne…pas'},{id:'x2',name:'2 · Months & dates'},{id:'x3',name:'3 · Alphabet'},{id:'x4',name:'4 · Ad words'},{id:'xboss',name:'👑 Boss'}]},
+nat:{name:'🌍 Nationalities',h1:'Les nationalités 🌍 — Nationalities',items:C,lv:[
+ {id:'nlab',name:'🧪 Lab'},{id:'n1',name:'1 · Which one?'},{id:'n2',name:'2 · Change it'},{id:'n3',name:'3 · Make a sentence'},{id:'n4',name:'4 · ✍️ Spelling'},{id:'nboss',name:'👑 Boss'}]}
+};
+let cur={nat:'nlab',ea:'elab',er:'rlab',num:'ulab',fam:'flab',art:'alab',prep:'plab',greet:'glab',wr:'wlab',ext:'xlab'}[S.topic]||'lab';
+const topicOf=id=>id[0]=='n'?'nat':id[0]=='e'?'ea':id[0]=='r'?'er':id[0]=='u'?'num':id[0]=='f'?'fam':id[0]=='a'?'art':id[0]=='p'?'prep':id[0]=='g'?'greet':id[0]=='w'?'wr':id[0]=='x'?'ext':'jobs';
+const PRE={jobs:'l',nat:'n',ea:'e',er:'r',num:'u',fam:'f',art:'a',prep:'p',greet:'g',wr:'w',ext:'x'};
+function nav(){
+ const t=topicOf(cur),LV=TOP[t].lv;
+ $('h1').textContent=TOP[t].h1;
+ $('nav').innerHTML=`<div class="tt">${Object.keys(TOP).map(k=>`<button data-t="${k}" class="${k==t?'on':''}">${TOP[k].name}</button>`).join('')}</div>`+
+ LV.map((l,i)=>{const open=i<2||S.done[LV[i-1].id]||(/4$/.test(LV[i-1].id)&&S.done[LV[i-2].id]);
+  return `<button data-l="${l.id}" class="${l.id==cur?'on':''}" ${open?'':'disabled title="Finish the level before"'}>${S.done[l.id]?'✅ ':''}${l.name}</button>`}).join('');
+}
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+ if(b.dataset.t){S.topic=b.dataset.t;save();go(TOP[b.dataset.t].lv[0].id)}else go(b.dataset.l)});
+function go(id){cur=id;nav();clearInterval(timer);id=='lab'?lab():id=='nlab'?nlab():id=='elab'?elab():id=='rlab'?rlab():id=='ulab'?ulab():id=='flab'?flab():id=='alab'?alab():id=='plab'?plab():id=='glab'?glab():id=='wlab'?wlab():id=='xlab'?xlab():start(id);window.scrollTo({top:0,behavior:'smooth'})}
+const ruleBoxes=R=>`<div class="rules">${R.map(r=>`<div class="rule"><b>${r[0]}</b><small class="fr">${r[1]}</small></div>`).join('')}</div>`;
+const toggles=L=>`<div class="tog"><button data-g="m" class="${L.g=='m'?'on':''}">♂ Man</button><button data-g="f" class="${L.g=='f'?'on':''}">♀ Woman</button></div>
+ <div class="tog"><button data-n="s" class="${L.n=='s'?'on':''}">1 One</button><button data-n="p" class="${L.n=='p'?'on':''}">+ Many</button><button id="spk">🔊 Listen</button></div>`;
+
+/* ================= JOBS LAB ================= */
+let L={i:0,g:'m',n:'s'};
+function lab(){
+ const p=P[L.i];
+ if(!S.seen.includes(L.i)){S.seen.push(L.i);save()}
+ const w=form(p,L.g,L.n),s=pron(L.g,L.n),r=RULE[p.k],full=art(L.g,L.n)+' '+w;
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage"><div class="big">${L.g=='f'&&p.e=='👨‍🏫'?'👩‍🏫':p.e}${L.n=='p'?p.e:''}</div>
+   <div class="word fr">${art(L.g,L.n)} ${hi(p.m,w)}</div><div class="sent fr">${s} ${VERB[s]} ${esc(w)}.</div>${toggles(L)}</div>
+  <div class="def"><h2 style="margin:0;font-size:30px;line-height:1.1"><span class="fr">${esc(p.m)}</span> = ${esc(p.ar)}</h2>
+   <p>${esc(p.en)}</p><div class="why"><b>${r[0]}</b><br><span class="fr" style="color:var(--soft)">${r[1]}</span></div>
+   <p style="color:var(--soft)">Press the buttons. The yellow part is what changes 👀 · Remember: after <span class="fr">est/sont</span> there is no <span class="fr">un/une</span>.</p></div>
+ </div>
+ <div class="grid">${P.map((q,i)=>`<button class="pc ${S.seen.includes(i)?'seen':''} ${i==L.i?'sel':''}" data-i="${i}"><span class="em">${q.e}</span><span class="fr">${esc(q.m)}</span><br><small>${esc(q.ar)}</small></button>`).join('')}</div>
+ <p style="color:var(--soft)">You saw ${S.seen.length} of ${P.length} jobs.</p>
+ <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(RULES)}
+ <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.i!=null){L.i=+b.dataset.i;lab();say(P[L.i].m)}
+  else if(b.dataset.g){L.g=b.dataset.g;lab();say(art(L.g,L.n)+' '+form(P[L.i],L.g,L.n))}
+  else if(b.dataset.n){L.n=b.dataset.n;lab();say(art(L.g,L.n)+' '+form(P[L.i],L.g,L.n))}
+  else if(b.id=='spk')say(full);else if(b.id=='go1')go('l1')};
+}
+
+/* ================= NATIONALITIES LAB ================= */
+let N={i:0,g:'m',n:'s'};
+function nlab(){
+ const c=C[N.i];
+ if(!S.nseen.includes(N.i)){S.nseen.push(N.i);save()}
+ const w=nform(c,N.g,N.n),s=pron(N.g,N.n),r=NRULE[c.k],sent=`${s} ${VERB[s]} ${w}`;
+ const noS=N.n=='p'&&N.g=='m'&&c.m.endsWith('s');
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage"><div class="big flag">${c.fl}</div><div class="cty fr">${c.star?"⭐ ":""}${esc(c.c)}</div><div class="sent">${arT(c.ar)} · ${esc(c.en)}</div>
+   <div class="word fr">${hi(c.m,w)}</div><div class="sent fr">${esc(sent)}.</div>${toggles(N)}</div>
+  <div class="def"><h2 style="margin:0;font-size:30px;line-height:1.1"><span class="fr">${esc(c.m)}</span> → <span class="fr">${esc(c.f)}</span></h2>
+   <p>A person from ${esc(c.en)} · ${arT("من "+c.ar)}</p>
+   <div class="why" style="border-inline-start:6px solid ${NCOL[c.k]}"><b>${r[0]}</b><br><span class="fr" style="color:var(--soft)">${r[1]}</span>
+   ${noS?'<br><b>⚠️ Already ends in s → no new s</b>':''}</div>
+   <p style="color:var(--soft)">Press the buttons. The yellow part is what changes 👀</p></div>
+ </div>
+ <div class="legend"><b>⭐ = in the doctor's examples (study these first!)</b></div><div class="legend">${Object.keys(NGROUP).map(k=>`<span style="border-color:${NCOL[k]}">${NGROUP[k]}</span>`).join('')}</div>
+ <div class="grid">${C.map((q,i)=>`<button class="pc g-${q.k} ${S.nseen.includes(i)?'seen':''} ${i==N.i?'sel':''}" data-i="${i}" style="position:relative">${q.star?'<span class="st">⭐</span>':''}<span class="em flag">${q.fl}</span><span class="fr"><b>${esc(q.c)}</b></span><br>${arT(q.ar)}<br><small class="fr">${esc(q.m)}</small></button>`).join('')}</div>
+ <p style="color:var(--soft)">You saw ${S.nseen.length} of ${C.length} countries.</p>
+ <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(NRULES)}
+ <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const sp=()=>{const x=nform(C[N.i],N.g,N.n),p=pron(N.g,N.n);say(`${p} ${VERB[p]} ${x}`)};
+  if(b.dataset.i!=null){N.i=+b.dataset.i;nlab();sp()}
+  else if(b.dataset.g){N.g=b.dataset.g;nlab();sp()}
+  else if(b.dataset.n){N.n=b.dataset.n;nlab();sp()}
+  else if(b.id=='spk')sp();else if(b.id=='go1')go('n1')};
+}
+
+/* ================= JOBS QUESTIONS ================= */
+function q1(p){
+ return {em:p.e,title:'What is this job in French?',hint:p.en,
+  ans:'un '+p.m,opts:sh(['un '+p.m,...sh(P.filter(x=>x!=p)).slice(0,3).map(x=>'un '+x.m)]),
+  why:`${p.e} = <span class="fr">un ${esc(p.m)}</span> = ${esc(p.ar)}`};
+}
+function q2(p){
+ const t=pick(WHO.slice(1)),right=art(t[0],t[1])+' '+form(p,t[0],t[1]),a=art(t[0],t[1]);
+ const pool=uniq(['un','une','des'].flatMap(x=>[p.m,p.f,p.m+'s',p.f+'s',p.m+'e',p.m+'es'].map(y=>x+' '+y))).filter(x=>x!=right&&!/ee/.test(x));
+ pool.sort((x,y)=>(y.startsWith(a)?1:0)-(x.startsWith(a)?1:0));
+ const r=RULE[p.k];
+ return {em:p.e,title:`<span class="fr">un ${esc(p.m)}</span> → change it for: ${t[2]}`,hint:'Pick the right one (un/une/des + word)',
+  ans:right,opts:sh([right,...sh(pool.slice(0,4)).slice(0,2),pick(pool.slice(4).length?pool.slice(4):pool)].filter((x,i,arr)=>arr.indexOf(x)==i)),
+  why:`<b>${r[0]}</b> · ${t[1]=='p'?'Many people → des + add s':'One woman → une'}<br><span class="fr">${esc(r[1])}</span>`};
+}
+function q3(p){
+ let s=pick(SUBJ);
+ if(Math.random()<.5){const e=pick(EXJ);s=SUBJ.find(x=>x.t==e[0]);p=P.find(x=>x.m==e[1])}
+ const ex=EXJ.some(e=>e[0]==s.t&&e[1]==p.m),v=verb(s),w=form(p,s.g,s.n),right=v+' '+w,wrongV=s.n=='p'?'est':'sont';
+ const pool=uniq([v+' '+art(s.g,s.n)+' '+w,wrongV+' '+w,v+' '+form(p,s.g=='m'?'f':'m',s.n),v+' '+form(p,s.g,s.n=='p'?'s':'p')]).filter(x=>x!=right);
+ return {ex,em:p.e,title:`<span class="fr">${esc(s.t)} ______ .</span><div class="ctyq">${arT(s.ar)}</div>`,hint:`Finish the sentence: ${p.ar}`,
+  ans:right,opts:sh([right,...pool.slice(0,3)]),
+  why:`✔ <span class="fr">${esc(s.t)} ${esc(right)}.</span><br>• After est / sont → no un / une / des${s.mix?'<br>• Boy + girl → use the man form':''}${s.n=='p'?'<br>• Many people → add s':''}`};
+}
+function q4(p){
+ let t=pick(WHO);
+ if(Math.random()<.4){const e=pick(EXJ4);p=P.find(x=>x.m==e[0]);t=WHO.find(w=>w[0]==e[1]&&w[1]==e[2])}
+ const ex=EXJ4.some(e=>e[0]==p.m&&e[1]==t[0]&&e[2]==t[1]),w=form(p,t[0],t[1]),a=art(t[0],t[1]);
+ return {type:'type',ex,em:p.e,title:`${esc(p.ar)} · ${t[2]}`,hint:'Write the French word (un/une/des is already there)',art:a,ans:w,
+  why:`✔ <span class="fr">${a} ${esc(w)}</span><br>• ${RULE[p.k][0]}${t[1]=='p'?'<br>• Many people → add s':''}`};
+}
+
+/* ================= NATIONALITY QUESTIONS ================= */
+const nwhy=(c,g,n)=>{const r=NRULE[c.k];let x=`• ${r[0]}: <span class="fr">${esc(r[1])}</span>`;
+ if(n=='p')x+=g=='m'&&c.m.endsWith('s')?'<br>• Already ends in s → no new s':'<br>• Many people → add s';return x};
+function n1(c){
+ const others=sh(C.filter(x=>x!=c)).slice(0,3).map(x=>x.m);
+ const opts=uniq([c.m,...(c.f!=c.m?[c.f]:[]),...others]).slice(0,4);
+ return {em:c.fl,sub:c.ar,star:c.star,title:`<span class="fr">Il est ______ .</span>`,hint:`He is from ${c.c} (${c.en})`,ans:c.m,opts:sh(opts),
+  why:`${c.fl} <span class="fr">${esc(c.c)} → Il est ${esc(c.m)} · Elle est ${esc(c.f)}</span> · ${arT(c.ar)}`};
+}
+function nvariants(c){return uniq([c.m,c.f,c.m+'e',c.m+'s',c.m+'es',c.f+'s',nform(c,'m','p'),nform(c,'f','p')]).filter(x=>!/ee|ss$/.test(x))}
+function n2(c){
+ const t=pick(WHO.slice(1)),p=pron(t[0],t[1]),right=nform(c,t[0],t[1]);
+ const pool=nvariants(c).filter(x=>x!=right);
+ return {em:c.fl,sub:c.ar,star:c.star,title:`<span class="fr">${esc(c.m)}</span> → ${t[2]}`,hint:`${p} ${VERB[p]} ______ .`,ans:right,opts:sh([right,...sh(pool).slice(0,3)]),
+  why:`✔ <span class="fr">${p} ${VERB[p]} ${esc(right)}.</span><br>${nwhy(c,t[0],t[1])}`};
+}
+function n3(c){
+ let s=pick(NSUBJ);
+ if(Math.random()<.6){const e=pick(EXN);s=NSUBJ.find(x=>x.t==e[0]);c=C.find(x=>x.cc==e[1])}
+ const ex=EXN.some(e=>e[0]==s.t&&e[1]==c.cc),v=verb(s),w=nform(c,s.g,s.n),right=v+' '+w,wrongV=s.n=='p'?'est':'sont';
+ const pool=uniq([...WHO.map(t=>v+' '+nform(c,t[0],t[1])),wrongV+' '+w,v+' '+c.m+'e']).filter(x=>x!=right&&!/ee/.test(x));
+ return {ex,em:c.fl,sub:c.ar,star:c.star,title:`<span class="fr">${esc(s.t)} ______ .</span><div class="ctyq">${arT(s.ar)}</div>`,hint:`(${c.c} · ${c.en})`,ans:right,opts:sh([right,...sh(pool).slice(0,3)]),
+  why:`✔ <span class="fr">${esc(s.t)} ${esc(right)}.</span><br>${nwhy(c,s.g,s.n)}${s.mix?'<br>• Boy + girl → use the man form':''}${c.cc=='KR'?'<br>• Only "Corée"? → coréen / coréenne is also OK':''}`};
+}
+function n4(c){
+ const t=pick(WHO),p=pron(t[0],t[1]),w=nform(c,t[0],t[1]);
+ return {type:'type',em:c.fl,sub:c.ar,star:c.star,title:`${esc(c.en)} · ${t[2]}`,hint:'Write the nationality in French',art:`${p} ${VERB[p]}`,ans:w,
+  why:`✔ <span class="fr">${p} ${VERB[p]} ${esc(w)}.</span><br>${nwhy(c,t[0],t[1])}`};
+}
+const MK={l1:q1,l2:q2,l3:q3,l4:q4,n1,n2,n3,n4,e1,e2,e3,e4,r1,r2,r3,r4,u1,u2,u3,u4,f1,f2,f3,f4,a1,a2,a3,a4,p1,p2,p3,p4,g1,g2,g3,g4,w1,w2,w3,w4,x1,x2,x3,x4};
+
+/* ================= DATA: ÊTRE & AVOIR ================= */
+const PR=['je','tu','il','elle','on','nous','vous','ils','elles'];
+const PRAR={je:'أنا',tu:'أنت',il:'هو',elle:'هي',on:'إحنا (عامية) / الناس',nous:'نحن',vous:'أنتم',ils:'هم',elles:'هنّ'};
+const PREN={je:'I',tu:'you (one friend)',il:'he',elle:'she',on:'we (casual) / people',nous:'we',vous:'you (many / polite)',ils:'they (men or mixed)',elles:'they (only women)'};
+const F={'être':{je:'suis',tu:'es',il:'est',elle:'est',on:'est',nous:'sommes',vous:'êtes',ils:'sont',elles:'sont'},
+ avoir:{je:'ai',tu:'as',il:'a',elle:'a',on:'a',nous:'avons',vous:'avez',ils:'ont',elles:'ont'}};
+const conj=(p,v)=>v=='avoir'&&p=='je'?"j'ai":p+' '+F[v][p];
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const LEX={'être':{je:["Je suis étudiant.","I am a student.","أنا طالب"],tu:["Tu es saoudien ?","Are you Saudi?","أنت سعودي؟"],il:["Il est médecin.","He is a doctor.","هو طبيب"],elle:["Elle est française.","She is French.","هي فرنسية"],on:["On est étudiants.","We are students.","إحنا طلاب"],nous:["Nous sommes profs.","We are teachers.","نحن معلمين"],vous:["Vous êtes mariés ?","Are you married?","أنتم متزوجين؟"],ils:["Ils sont allemands.","They are German.","هم ألمان"],elles:["Elles sont étudiantes.","They are students.","هنّ طالبات"]},
+ avoir:{je:["J'ai 18 ans.","I am 18 years old.","عمري 18 سنة"],tu:["Tu as un stylo ?","Do you have a pen?","عندك قلم؟"],il:["Il a un livre.","He has a book.","عنده كتاب"],elle:["Elle a un frère.","She has a brother.","عندها أخ"],on:["On a un cours.","We have a class.","عندنا محاضرة"],nous:["Nous avons une voiture.","We have a car.","عندنا سيارة"],vous:["Vous avez un enfant ?","Do you have a child?","عندكم طفل؟"],ils:["Ils ont deux enfants.","They have two children.","عندهم طفلين"],elles:["Elles ont un chat.","They have a cat.","عندهن قطة"]}};
+const WHOM=[['Charles','il','تشارلز',1],['Aliya','elle','عالية',1],['Charles et moi','nous','تشارلز وأنا',1],['Charles et toi','vous','تشارلز وأنت',1],['Charles et Aliya','ils','تشارلز وعالية',1],['Les parents','ils','الوالدين',1],
+ ['Sophie et moi','nous','صوفي وأنا',1],['Sophie et toi','vous','صوفي وأنت',1],['Rodolf et Emma','ils','رودولف وإيما',1],['Le mari de Sophie','il','زوج صوفي',1],['Aziz et Natasha','ils','عزيز وناتاشا',1],['Nadia','elle','نادية',1],
+ ['Dana et Salwa','elles','دانة وسلوى',0],['Ma sœur et ma mère','elles','أختي وأمي',0],['Moi','je','أنا',0],['Toi','tu','أنت',0],['Ahmad','il','أحمد',0],['Sara et Lina','elles','سارة ولينا',0]];
+// [subject, pronoun, verb, rest, arabic, kind, fromSlides]
+const SB=[
+['Il','il','avoir','un livre.','عنده كتاب','have',1],['Emma','elle','avoir','19 ans.','عمرها 19 سنة','age',1],['Vous','vous','avoir','un enfant ?','عندكم طفل؟','have',1],
+['Rodolf','il','être','allemand.','رودولف ألماني','be',1],['Rodolf et Emma','ils','être','allemands.','رودولف وإيما ألمان','be',1],['Sophie','elle','avoir','un mari français.','صوفي عندها زوج فرنسي','have',1],
+['Le mari de Sophie','il','être','français.','زوج صوفي فرنسي','be',1],['Sophie et moi','nous','être','profs.','صوفي وأنا معلمين','be',1],['Sophie et toi','vous','être','excités.','صوفي وأنت متحمسين','be',1],
+['Aziz et Natasha','ils','être','mariés.','عزيز وناتاشا متزوجين','be',1],['Ils','ils','avoir','deux enfants.','عندهم طفلين','have',1],['Meriem','elle','avoir','8 ans.','مريم عمرها 8 سنوات','age',1],
+['Nicolas','il','avoir','4 ans.','نيكولا عمره 4 سنوات','age',1],['Laure','elle','être','célibataire.','لور عزباء','be',1],['Elle','elle','être','professeur de français.','هي معلمة فرنسي','be',1],
+['Elle','elle','avoir','un frère.','عندها أخ','have',1],['Nadia','elle','être','la sœur de Victor.','نادية أخت فيكتور','be',1],['Elle','elle','être','étudiante en mathématiques.','هي طالبة رياضيات','be',1],
+['Antoine','il','être','le mari de Laurence.','أنطوان زوج لورانس','be',1],['Il','il','avoir','42 ans.','عمره 42 سنة','age',1],['Il','il','être','architecte.','هو مهندس معماري','be',1],['Ils','ils','avoir','trois enfants.','عندهم ثلاثة أطفال','have',1],
+['Je','je','être','saoudien.','أنا سعودي','be',0],['Tu','tu','avoir','un stylo ?','عندك قلم؟','have',0],['Nous','nous','avoir','une voiture.','عندنا سيارة','have',0],['Je','je','avoir','20 ans.','عمري 20 سنة','age',0],
+['Tu','tu','être','étudiant ?','أنت طالب؟','be',0],['Dana et Salwa','elles','avoir','un chat.','دانة وسلوى عندهن قطة','have',0],['Charles et toi','vous','être','marocains.','تشارلز وأنت مغاربة','be',0],['Charles et moi','nous','avoir','un cours.','تشارلز وأنا عندنا محاضرة','have',0]
+].map(([s,p,v,r,ar,k,ex])=>({s,p,v,r,ar,k,ex}));
+const KIND={be:['🪪','Job, nationality, how someone is → être'],have:['🎒','Things, family → avoir'],age:['🎂','Age → avoir: J\'ai 18 ans (not "je suis 18")']};
+const ERULES=[
+['être = to be · avoir = to have','Il est médecin · Il a un livre'],
+['Job, nationality, married or single → être','Laure est célibataire · Rodolf est allemand'],
+['Age → avoir, not être!','Emma a 19 ans ✔ · Emma est 19 ans ✘'],
+['Things and family → avoir','Elle a un frère · Ils ont deux enfants'],
+['je + ai → j\'ai','J\'ai 18 ans ✔ · Je ai ✘'],
+['Name → il / elle','Charles = il · Aliya = elle'],
+['Someone + moi → nous','Charles et moi = nous → nous sommes'],
+['Someone + toi → vous','Charles et toi = vous → vous êtes'],
+['Two people → ils (elles only if all women)','Charles et Aliya = ils'],
+['on = we (casual) → same verb as il','on est · on a · on habite']
+];
+
+/* ================= ÊTRE & AVOIR LAB ================= */
+let E={v:'être',p:'nous',w:null};
+function elab(){
+ const ex=LEX[E.v][E.p],form=conj(E.p,E.v),wm=E.w!=null?WHOM[E.w]:null;
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage">
+   <div class="tog">${['être','avoir'].map(v=>`<button data-v="${v}" class="fr ${E.v==v?'on':''}">${v}</button>`).join('')}</div>
+   ${wm?`<div class="sent fr" style="font-size:22px">${esc(wm[0])} = <b>${wm[1]}</b></div>`:''}
+   <div class="word fr">${form.startsWith("j'")?"j'<i>ai</i>":esc(E.p)+' <i>'+esc(F[E.v][E.p])+'</i>'}</div>
+   <div class="sent fr">${esc(ex[0])}</div><div class="sent">${esc(ex[1])} · ${arT(ex[2])}</div>
+   <div class="tog">${PR.map(p=>`<button data-p="${p}" class="fr ${E.p==p&&E.w==null?'on':''}">${p}</button>`).join('')}</div>
+   <div class="tog"><button id="spk">🔊 Listen</button></div>
+  </div>
+  <div class="def">
+   <h2 style="margin:0;font-size:30px;line-height:1.1"><span class="fr">${E.v}</span> = ${E.v=='être'?'to be · يكون':'to have · يملك / عنده'}</h2>
+   <table class="ct">${PR.map(p=>`<tr class="${p==E.p?'on':''}"><td class="fr">${esc(conj(p,E.v))}</td><td>${esc(PREN[p])}</td><td>${arT(PRAR[p])}</td></tr>`).join('')}</table>
+   <div class="why"><b>Who is it? Press a name 👇</b><div class="tog" style="justify-content:flex-start">${WHOM.slice(0,6).map((w,i)=>`<button data-w="${i}" class="ch fr ${E.w==i?'on':''}" style="font-size:16px">${esc(w[0])}</button>`).join('')}</div></div>
+  </div></div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(ERULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const sp=()=>say(LEX[E.v][E.p][0]);
+  if(b.dataset.v){E.v=b.dataset.v;elab();sp()}
+  else if(b.dataset.p){E.p=b.dataset.p;E.w=null;elab();sp()}
+  else if(b.dataset.w!=null){E.w=+b.dataset.w;E.p=WHOM[E.w][1];elab();say(WHOM[E.w][0]+', '+conj(E.p,E.v))}
+  else if(b.id=='spk')sp();else if(b.id=='go1')go('e1')};
+}
+
+/* ================= ÊTRE & AVOIR QUESTIONS ================= */
+const COMBO=['être','avoir'].flatMap(v=>PR.map(p=>[v,p]));
+function e1(i){ // pick the form
+ const [v,p]=typeof i=='number'?COMBO[i%COMBO.length]:pick(COMBO),right=conj(p,v);
+ const pool=uniq(Object.values(F[v]).map(f=>v=='avoir'&&p=='je'?(/^[aeiou]/.test(f)?"j'"+f:'je '+f):p+' '+f).concat(p=='je'&&v=='avoir'?['je ai']:[])).filter(x=>x!=right);
+ return {em:v=='être'?'🪪':'🎒',title:`<span class="fr">${p} + ${v}</span><div class="ctyq">${arT(PRAR[p])}</div>`,hint:`${PREN[p]} · ${v=='être'?'to be':'to have'}`,
+  ans:right,opts:sh([right,...sh(pool).slice(0,3)]),why:`✔ <span class="fr">${esc(right)}</span> · ${esc(LEX[v][p][0])} = ${esc(LEX[v][p][1])}`};
+}
+function e2(i){ // who is it -> pronoun
+ const w=typeof i=='number'?WHOM[i%WHOM.length]:pick(WHOM),opts=sh([w[1],...sh(PR.filter(x=>x!=w[1])).slice(0,3)]);
+ return {ex:!!w[3],em:'👥',title:`<span class="fr">${esc(w[0])} = ?</span><div class="ctyq">${arT(w[2])}</div>`,hint:'Which word is the same?',ans:w[1],opts,
+  why:`✔ <span class="fr">${esc(w[0])} = ${w[1]} → ${conj(w[1],'être')} · ${conj(w[1],'avoir')}</span>`};
+}
+function e3(x){ // être or avoir in a sentence
+ if(typeof x=='number')x=SB[x%SB.length];
+ if(!x||!x.s)x=Math.random()<.65?pick(SB.filter(y=>y.ex)):pick(SB);
+ const right=F[x.v][x.p],other=x.v=='être'?'avoir':'être';
+ const pool=uniq([F[other][x.p],...sh(Object.values(F[x.v]).filter(f=>f!=right)).slice(0,2),...sh(Object.values(F[other])).slice(0,2)]).filter(f=>f!=right);
+ const subj=x.p=='je'&&x.v=='avoir'?"J'":x.s;
+ const opts=x.p=='je'?sh([right,...pool.slice(0,3)]):sh([right,...pool.slice(0,3)]);
+ return {ex:!!x.ex,em:KIND[x.k][0],title:`<span class="fr">${esc(x.s)} ______ ${esc(x.r)}</span><div class="ctyq">${arT(x.ar)}</div>`,hint:'être or avoir?',ans:right,opts,
+  why:`✔ <span class="fr">${esc(subj)}${subj.endsWith("'")?'':' '}${esc(right)} ${esc(x.r)}</span><br>• ${esc(KIND[x.k][1])}${x.s.toLowerCase()!=x.p?`<br>• <span class="fr">${esc(x.s)} = ${x.p}</span>`:''}${subj=="J'"?"<br>• je + ai → j'ai":''}`};
+}
+function e4(i){ // spelling
+ const [v,p]=typeof i=='number'?COMBO[i%COMBO.length]:pick(COMBO),f=F[v][p],a=v=='avoir'&&p=='je'?"J'":cap(p);
+ return {type:'type',em:v=='être'?'🪪':'🎒',title:`${v=='être'?'to be':'to have'} · <span class="fr">(${v})</span><div class="ctyq">${arT(PRAR[p])}</div>`,hint:`Write the verb for "${p}"`,art:a,ans:f,
+  why:`✔ <span class="fr">${esc(a)}${a.endsWith("'")?'':' '}${esc(f)}</span> · ${esc(LEX[v][p][0])} = ${esc(LEX[v][p][1])}`};
+}
+
+/* ================= DATA: -ER VERBS ================= */
+const V=[
+{i:'habiter',en:'to live',ar:'يسكن',x:'à Djeddah'},{i:'travailler',en:'to work',ar:'يشتغل',x:'à Riyad'},
+{i:'aimer',en:'to like / love',ar:'يحب',x:'le sport'},{i:'parler',en:'to speak',ar:'يتكلم',x:'français'},
+{i:'détester',en:'to hate',ar:'يكره',x:"l'école"},{i:'apprécier',en:'to enjoy',ar:'يستمتع بـ / يحب',x:'les vacances'},
+{i:'commencer',en:'to start',ar:'يبدأ',x:'lundi',k:'cer'},{i:'pincer',en:'to pinch',ar:'يقرص',x:'un ennemi',k:'cer'},
+{i:'manger',en:'to eat',ar:'ياكل',x:'une banane',k:'ger'},{i:'voyager',en:'to travel',ar:'يسافر',x:'en France',k:'ger'},
+{i:"s'appeler",en:'to be called (your name)',ar:'اسمه',x:'Rodolf',k:'app'},{i:'se présenter',en:'to introduce yourself',ar:'يعرّف بنفسه',x:'',k:'se'}
+];
+const END={je:'e',tu:'es',il:'e',elle:'e',on:'e',nous:'ons',vous:'ez',ils:'ent',elles:'ent'};
+const REF={je:'me ',tu:'te ',il:'se ',elle:'se ',on:'se ',nous:'nous ',vous:'vous ',ils:'se ',elles:'se '};
+const APP={je:["m'appel",'le'],tu:["t'appel",'les'],il:["s'appel",'le'],elle:["s'appel",'le'],on:["s'appel",'le'],nous:['nous appel','ons'],vous:['vous appel','ez'],ils:["s'appel",'lent'],elles:["s'appel",'lent']};
+function cjp(v,p){ // -> {pr, st, en}
+ if(v.k=='app')return {pr:p,st:APP[p][0],en:APP[p][1]};
+ if(v.k=='se')return {pr:p,st:REF[p]+'présent',en:END[p]};
+ let st=v.i.slice(0,-2);
+ if(p=='nous'&&v.k=='cer')st=st.slice(0,-1)+'ç';
+ if(p=='nous'&&v.k=='ger')st+='e';
+ return {pr:p=='je'&&/^[aeiouéh]/.test(st)?"j'":p,st,en:END[p]};
+}
+const vb=(v,p)=>{const c=cjp(v,p);return c.st+c.en};
+const fullc=(v,p)=>{const c=cjp(v,p);return c.pr+(c.pr.endsWith("'")?'':' ')+c.st+c.en};
+function vtraps(v,p){
+ const t=PR.map(q=>vb(v,q)),b=v.i.slice(0,-2);
+ if(v.k=='cer'||v.k=='ger')t.push(b+'ons');
+ if(v.k=='app')t.push(p=='nous'?'nous appellons':p=='vous'?'vous appellez':APP[p][0]+APP[p][1].replace(/^l/,''));
+ if(v.k=='se')t.push('présente','vous présentez');
+ const r=vb(v,p);return uniq(t).filter(x=>x!=r);
+}
+// [subject, pronoun, verb, rest, arabic, fromSlides]
+const RB=[
+['Marie et Paul','ils','parler','chinois.','ماري وبول يتكلمون صيني',1],['Nous','nous','commencer','demain.','نبدأ بكرة',1],
+['Vous','vous','commencer','lundi.','تبدأون يوم الاثنين',1],['Je','je','manger','une banane.','آكل موزة',1],
+['Vous','vous','manger','une banane.','تاكلون موزة',1],['Nous','nous','manger','une banane.','ناكل موزة',1],
+['Martin et moi','nous','pincer','un ennemi.','مارتن وأنا نقرص عدو',1],['Martin et toi','vous','se présenter','.','مارتن وأنت تعرّفون بنفسكم',1],
+['Il','il','habiter','à Djeddah.','هو يسكن في جدة',1],['Vous','vous','travailler','?','تشتغلون؟',1],
+['Vous','vous','habiter','à Riyad ?','تسكنون في الرياض؟',1],['Je','je','habiter','à Djeddah.','أسكن في جدة',1],
+['Sarah','elle','habiter','à Dammam ?','سارة تسكن في الدمام؟',1],
+['Ahmad et Lina','ils','voyager','en France.','أحمد ولينا يسافرون لفرنسا',0],['Nous','nous','voyager','en France.','نسافر لفرنسا',0],
+['Tu','tu','aimer','le sport ?','تحب الرياضة؟',0],['Elles','elles',"s'appeler",'Dana et Salwa.','اسمهن دانة وسلوى',0],
+['Il','il',"s'appeler",'Charles.','اسمه تشارلز',0],['Je','je','parler','arabe.','أتكلم عربي',0],['Ils','ils','détester',"l'école.",'يكرهون المدرسة',0]
+].map(([s,p,v,r,ar,ex])=>({s,p,v:V.find(x=>x.i==v),r,ar,ex}));
+const STORY=[
+['Je ',"m'appelle",['appelle',"m'appelles","m'appelons"]," Rodolf, ","(s'appeler)",'اسمي رودولف'],
+['je ','suis',['es','ai','est']," allemand mais ",'(être)','أنا ألماني'],
+["j'",'habite',['habites','habitons','habitent']," en Espagne. Je suis marié. Ma femme ",'(habiter)','لكن أسكن في إسبانيا'],
+['',"s'appelle",["s'appellent","m'appelle","s'appele"]," Linda. Elle ","(s'appeler)",'زوجتي اسمها ليندا'],
+['','est',['a','sont','es']," espagnole. Nous ",'(être)','هي إسبانية'],
+['','avons',['sommes','avez','ont']," trois enfants. Ils ",'(avoir)','عندنا ثلاثة أطفال'],
+['','ont',['sont','avons','a']," 4 ans, 6 ans et 9 ans. Ils ",'(avoir)','أعمارهم 4 و6 و9 سنوات'],
+['','aiment',['aimes','aimons','aime']," le sport mais ",'(aimer)','يحبون الرياضة'],
+['','détestent',['déteste','détestez','détestons']," l'école. Linda et moi, nous ",'(détester)','لكن يكرهون المدرسة'],
+['','apprécions',['appréciez','apprécient','apprécie']," les vacances. Et vous ? Comment ",'(apprécier)','ليندا وأنا نحب الإجازات'],
+['','vous vous appelez',['vous appelez','vous vous appelle','nous nous appelons']," ? Vous ","(s'appeler)",'وش اسمكم؟'],
+['','travaillez',['travaillent','travaillons','travaille']," ? À bientôt !",'(travailler)','تشتغلون؟']
+];
+const RRULES=[
+['Remove -er, then add the ending',"habiter → habit → j'habite"],
+['je -e · tu -es · il / elle -e','je parle · tu parles · il parle'],
+['nous -ons · vous -ez · ils / elles -ent','nous parlons · vous parlez · ils parlent'],
+['-ent is silent: ils parlent sounds like il parle','ils parlent = إلبارل'],
+["je + vowel or h → j'","j'habite · j'aime · j'apprécie"],
+['-cer → nous -çons','nous commençons · nous pinçons'],
+['-ger → nous -geons','nous mangeons · nous voyageons'],
+["s'appeler: double l (but not nous / vous)","je m'appelle · nous nous appelons"],
+['se présenter: me / te / se / nous / vous','vous vous présentez'],
+['Martin et moi = nous · Martin et toi = vous','Martin et moi pinçons un ennemi'],
+['on = we (casual) → same ending as il: -e','Il / Elle / On habite'],
+['Negative: ne + verb + pas · vowel → n\'','Je ne travaille pas · Elle n\'habite pas à Dammam']
+];
+const KNOTE={cer:'-cer → nous -çons (ç keeps the soft s sound)',ger:'-ger → nous -geons (e keeps the soft j sound)',app:"s'appeler → double l, except nous / vous",se:'se présenter → me / te / se / nous / vous before the verb'};
+
+/* ================= -ER LAB ================= */
+let R={i:0,p:'je',neg:0};
+function rlab(){
+ const v=V[R.i],c=cjp(v,R.p),full=fullc(v,R.p),stem=v.i.replace(/^s'|^se /,'').slice(0,-2);
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage">
+   <div class="sent fr" style="font-size:22px">${esc(v.i.slice(0,-2))}<s style="opacity:.6">er</s> → ${esc(stem)}</div>
+   ${R.neg?(()=>{const ng=negp(v,R.p);return `<div class="word fr">${esc(ng.pr)} <b style="color:#ffd166">${esc(ng.ne.trim())}</b>${ng.ne.endsWith("'")?'':' '}${esc(ng.vb)} <b style="color:#ffd166">pas</b></div>`})():`<div class="word fr">${esc(c.pr)}${c.pr.endsWith("'")?'':' '}${esc(c.st)}<i>${esc(c.en)}</i></div>`}
+   <div class="sent fr">${esc(cap(full))} ${esc(v.x)}${v.x?'.':''}</div>
+   <div class="tog">${PR.map(p=>`<button data-p="${p}" class="fr ${R.p==p?'on':''}">${p}</button>`).join('')}</div>
+   <div class="tog"><button data-rn="0" class="${!R.neg?'on':''}">✅ Positive</button><button data-rn="1" class="${R.neg?'on':''}">➖ Negative</button><button id="spk">🔊 Listen</button></div>
+  </div>
+  <div class="def">
+   <h2 style="margin:0;font-size:30px;line-height:1.1"><span class="fr">${esc(v.i)}</span> = ${esc(v.en)} · ${arT(v.ar)}</h2>
+   <table class="ct">${PR.map(p=>{const q=cjp(v,p);return `<tr class="${p==R.p?'on':''}"><td class="fr">${esc(q.pr)}${q.pr.endsWith("'")?'':' '}${esc(q.st)}<b style="color:var(--red)">${esc(q.en)}</b></td><td>${esc(PREN[p])}</td></tr>`}).join('')}</table>
+   ${v.k?`<div class="why"><b>⚠️ ${esc(KNOTE[v.k])}</b></div>`:''}
+  </div></div>
+  <div class="grid">${V.map((q,i)=>`<button class="pc ${i==R.i?'sel':''}" data-i="${i}"><span class="fr"><b>${esc(q.i)}</b></span><br><small>${esc(q.en)}</small><br>${arT(q.ar)}${q.k?'<br><small>⚠️ special</small>':''}</button>`).join('')}</div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(RRULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const sp=()=>say(R.neg?negp(V[R.i],R.p).full:fullc(V[R.i],R.p));
+  if(b.dataset.rn!=null){R.neg=+b.dataset.rn;rlab();sp();return}
+  if(b.dataset.i!=null){R.i=+b.dataset.i;rlab();sp()}
+  else if(b.dataset.p){R.p=b.dataset.p;rlab();sp()}
+  else if(b.id=='spk')sp();else if(b.id=='go1')go('r1')};
+}
+
+/* ================= -ER QUESTIONS ================= */
+const RCOMBO=V.flatMap((v,a)=>PR.map(p=>[a,p]));
+function r1(i){ // pick the form
+ const [a,p]=typeof i=='number'?RCOMBO[i%RCOMBO.length]:pick(RCOMBO),v=V[a],c=cjp(v,p),right=vb(v,p);
+ const tr=vtraps(v,p),first=tr.filter(x=>/ons$|ez$|ent$|es$|e$/.test(x));
+ return {em:v.k?'⚠️':'🔤',title:`<span class="fr">${esc(c.pr)} ______</span><div class="ctyq"><span class="fr">(${esc(v.i)})</span> · ${arT(v.ar)}</div>`,hint:`${PREN[p]} · ${v.en}`,
+  ans:right,opts:sh([right,...sh(tr).slice(0,3)]),why:`✔ <span class="fr">${esc(fullc(v,p))}</span>${v.k?'<br>• '+esc(KNOTE[v.k]):`<br>• ${p} → -${END[p]}`}`};
+}
+function r2(i){ // sentences
+ const x=typeof i=='number'?RB[i%RB.length]:pick(RB),c=cjp(x.v,x.p),right=vb(x.v,x.p);
+ const subj=c.pr=="j'"?"J'":x.s;
+ return {ex:!!x.ex,em:x.v.k?'⚠️':'💬',title:`<span class="fr">${esc(subj)}${subj.endsWith("'")?'':' '}______ ${esc(x.r)}</span><div class="ctyq"><span class="fr">(${esc(x.v.i)})</span> · ${arT(x.ar)}</div>`,hint:'Pick the right verb form',
+  ans:right,opts:sh([right,...sh(vtraps(x.v,x.p)).slice(0,3)]),
+  why:`✔ <span class="fr">${esc(subj)}${subj.endsWith("'")?'':' '}${esc(right)} ${esc(x.r)}</span>${x.s.toLowerCase()!=x.p?`<br>• <span class="fr">${esc(x.s)} = ${x.p}</span>`:''}${x.v.k?'<br>• '+esc(KNOTE[x.v.k]):`<br>• ${x.p} → -${END[x.p]}`}`};
+}
+function r3(i){ // Rodolf's story
+ if(typeof i!='number')i=Math.random()*STORY.length|0;
+ const st=STORY[i];
+ let txt='';STORY.forEach((s,j)=>{txt+=esc(s[0]);
+  txt+=j<i?`<b style="color:var(--ok)">${esc(s[1])}</b>`:j==i?`<span class="blank">______ ${esc(s[4])}</span>`:'……';
+  txt+=esc(s[3])});
+ return {ex:1,em:'📖',story:1,title:`<div class="story fr">${txt}</div><div class="ctyq">${arT(st[5])}</div>`,hint:"Rodolf's story · Pick the word for the blank",
+  ans:st[1],opts:sh([st[1],...st[2]]),why:`✔ <span class="fr">${esc(st[0])}${esc(st[1])}</span> ${esc(st[4])} · ${arT(st[5])}`};
+}
+function r4(i){ // spelling
+ const [a,p]=typeof i=='number'?RCOMBO[i%RCOMBO.length]:pick(RCOMBO),v=V[a],c=cjp(v,p),ans=vb(v,p);
+ return {type:'type',em:v.k?'⚠️':'✍️',title:`<span class="fr">${esc(v.i)}</span> · ${esc(v.en)}<div class="ctyq">${arT(PRAR[p]+' · '+v.ar)}</div>`,hint:`Write the verb for "${p}"`,art:c.pr=="j'"?"J'":cap(c.pr),ans,
+  why:`✔ <span class="fr">${esc(cap(fullc(v,p)))}</span>${v.k?'<br>• '+esc(KNOTE[v.k]):`<br>• ${p} → -${END[p]}`}`};
+}
+
+/* ================= DATA: NUMBERS 0–50 ================= */
+const UN=['zéro','un','deux','trois','quatre','cinq','six','sept','huit','neuf'];
+const TEEN={10:'dix',11:'onze',12:'douze',13:'treize',14:'quatorze',15:'quinze',16:'seize'};
+const TENS={20:'vingt',30:'trente',40:'quarante',50:'cinquante'};
+function nparts(n){ // -> [tens part, joiner, unit part]
+ if(n<10)return ['','',UN[n]];
+ if(n<=16)return ['','',TEEN[n]];
+ if(n<20)return ['dix','-',UN[n-10]];
+ const t=n-n%10,u=n%10;
+ if(!u)return [TENS[t],'',''];
+ return [TENS[t],u==1?' et ':'-',UN[u]];
+}
+const nw=n=>nparts(n).join('');
+const AD=n=>String(n).replace(/\d/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const CONF={2:[12,20],12:[2,20],20:[2,12],3:[13,30],13:[3,30],30:[3,13],4:[14,40],14:[4,40],40:[4,14],5:[15,50],15:[5,50],50:[5,15],6:[16,10],16:[6,10],10:[6,16],7:[17,27],17:[7,27],8:[18,28],18:[8,28],9:[19,29],19:[9,29],11:[1,21],1:[11,21],21:[1,11],0:[10,20]};
+function ndis(n){const u=n%10,t=n-u;
+ const c=[...(CONF[n]||[]),...sh([n-10,n+10,u+10,t+((u+1)%10),t+((u+9)%10),u*10,u])].filter(x=>x>=0&&x<=50&&x!=n&&(x>0||n<10));
+ return uniq(c)}
+// [sentence with {n}, number, arabic, fromSlides]
+const SN=[
+["La candidate : J'ai {n} ans.",28,'المرشحة: عمري 28 سنة',1],["Le candidat : Heu… {n} ans.",40,'المرشح: إمم… 40 سنة',1],
+["Emma a {n} ans.",19,'إيما عمرها 19 سنة',1],["Meriem a {n} ans.",8,'مريم عمرها 8 سنوات',1],["Nicolas a {n} ans.",4,'نيكولا عمره 4 سنوات',1],
+["Antoine a {n} ans.",42,'أنطوان عمره 42 سنة',1],["Des acteurs entre {n} et 45 ans.",17,'ممثلين بين 17 و45 سنة',1],["Des acteurs entre 17 et {n} ans.",45,'ممثلين بين 17 و45 سنة',1],
+["Ils ont 4 ans, 6 ans et {n} ans.",9,'أعمارهم 4 و6 و9 سنوات',1],["Sarah Safi : J'ai {n} ans.",18,'سارة صافي: عمري 18 سنة',1],
+["Téléphoner le {n} mai.",24,'اتصل يوم 24 مايو',1],["Elle est née le {n} février 1978.",24,'انولدت يوم 24 فبراير 1978',1],
+["Pierre Pons a {n} ans.",45,'بيير بونس عمره 45 سنة',1],["Julia Pozzi a {n} ans.",30,'جوليا بوزي عمرها 30 سنة',1],["Il a {n} enfants.",3,'عنده 3 أطفال',1],
+["Il y a {n} étudiants dans la classe.",33,'فيه 33 طالب في الفصل',0],["J'ai {n} stylos.",11,'عندي 11 قلم',0],["Mon grand-père a {n} ans.",50,'جدي عمره 50 سنة',0],
+["Nous sommes {n} dans le groupe.",16,'نحن 16 في المجموعة',0],["Mon frère a {n} ans.",21,'أخوي عمره 21 سنة',0],["La salle {n}, s'il vous plaît.",14,'القاعة 14 لو سمحت',0]
+].map(([t,n,ar,ex])=>({t,n,ar,ex}));
+const URULES=[
+['0–16: learn them by heart','zéro, un, deux, trois … quinze, seize'],
+['17, 18, 19 = dix + number','dix-sept · dix-huit · dix-neuf'],
+['Tens: vingt · trente · quarante · cinquante','20 · 30 · 40 · 50'],
+['21, 31, 41: use "et un"','vingt et un · trente et un · quarante et un'],
+['22 to 29 (and 32, 43 …): use a dash -','vingt-deux · quarante-cinq'],
+['Watch out: 4 / 14 / 40','quatre · quatorze · quarante'],
+['Watch out: 3 / 13 / 30','trois · treize · trente'],
+['Watch out: 2 / 12 / 20 · 6 / 16','deux · douze · vingt · six · seize'],
+['Age = avoir + number + ans',"J'ai 28 ans · Emma a 19 ans"]
+];
+
+/* ================= NUMBERS LAB ================= */
+let U={n:21};
+function ulab(){
+ const n=U.n,[t,j,u]=nparts(n),w=nw(n);
+ const why=n<=16?'Learn it by heart':n<20?'dix + '+u:n%10==0?'A ten':n%10==1?'Tens + "et un"':'Tens + dash + number';
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage">
+   <div class="big">${n}</div><div class="sent">${arT(AD(n))}</div>
+   <div class="word fr">${esc(t)}${j?`<b style="color:#ffd166">${esc(j)}</b>`:''}${u&&t?'<i>'+esc(u)+'</i>':esc(u)}</div>
+   <div class="sent">${esc(why)}</div>
+   <div class="tog"><button id="mn">− 1</button><button id="pl">+ 1</button><button id="rnd">🎲 Random</button><button id="spk">🔊 Listen</button></div>
+  </div>
+  <div class="def">
+   <h2 style="margin:0 0 6px;font-size:26px;line-height:1.1">Build a number 🧱</h2>
+   <p style="margin:0">Tens:</p><div class="tog" style="justify-content:flex-start">${[0,10,20,30,40,50].map(x=>`<button class="ch ${n-n%10==x||(x==10&&n>=10&&n<20)?'on':''}" data-t="${x}">${x}</button>`).join('')}</div>
+   <p style="margin:6px 0 0">Units:</p><div class="tog" style="justify-content:flex-start">${[...Array(10).keys()].map(x=>`<button class="ch ${n%10==x?'on':''}" data-u="${x}" ${n>=50&&x?'disabled':''}>${x}</button>`).join('')}</div>
+   <div class="why"><b>${n>=17&&n<=19?'17–19 = dix + number':n>20&&n%10==1?'21, 31, 41 → "et un", no dash':n>20&&n%10?'Tens + dash: '+esc(w):'Learn this one by heart'}</b></div>
+  </div></div>
+  <div class="ngrid">${[...Array(51).keys()].map(x=>`<button class="${x==n?'on':''}" data-n="${x}"><b>${x}</b><small class="fr">${esc(nw(x))}</small></button>`).join('')}</div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(URULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+  const set=x=>{U.n=Math.max(0,Math.min(50,x));ulab();say(nw(U.n))};
+  if(b.dataset.n!=null)set(+b.dataset.n);
+  else if(b.dataset.t!=null)set(+b.dataset.t+(+b.dataset.t>=50?0:U.n%10));
+  else if(b.dataset.u!=null)set(U.n-U.n%10+(+b.dataset.u));
+  else if(b.id=='mn')set(U.n-1);else if(b.id=='pl')set(U.n+1);else if(b.id=='rnd')set(Math.random()*51|0);
+  else if(b.id=='spk')say(nw(U.n));else if(b.id=='go1')go('u1')};
+}
+
+/* ================= NUMBER QUESTIONS ================= */
+const numOf=i=>typeof i=='number'?i%51:Math.random()*51|0;
+function u1(i){const n=numOf(i),d=ndis(n).slice(0,3);
+ return {em:'🔢',title:`<span style="font-size:64px">${n}</span><div class="ctyq">${arT(AD(n))}</div>`,hint:'Pick the French word',ans:nw(n),opts:sh([nw(n),...d.map(nw)]),
+  why:`✔ ${n} = <span class="fr">${esc(nw(n))}</span>${CONF[n]?`<br>• Don't mix: ${[n,...CONF[n]].map(x=>`${x} <span class="fr">${esc(nw(x))}</span>`).join(' · ')}`:''}`}}
+function u2(i){const n=numOf(i),d=ndis(n).slice(0,3);
+ return {em:'👂',title:`<span class="fr">${esc(nw(n))}</span>`,hint:'Which number is it?',ans:String(n),opts:sh([n,...d]).map(String),
+  why:`✔ <span class="fr">${esc(nw(n))}</span> = ${n}`}}
+function u3(i){const x=typeof i=='number'?SN[i%SN.length]:pick(SN),n=x.n,d=ndis(n).slice(0,3);
+ const shown=esc(x.t).replace('{n}',`<span class="blank">${n}</span>`);
+ return {ex:!!x.ex,em:'💬',title:`<span class="fr">${shown}</span><div class="ctyq">${arT(x.ar)}</div>`,hint:'How do you say the yellow number?',ans:nw(n),opts:sh([nw(n),...d.map(nw)]),
+  why:`✔ <span class="fr">${esc(x.t.replace('{n}',nw(n)))}</span>`}}
+function u4(i){const n=numOf(i);
+ return {type:'type',em:'✍️',title:`<span style="font-size:64px">${n}</span><div class="ctyq">${arT(AD(n))}</div>`,hint:'Write the number in French',art:'',ans:nw(n),alt:n>20&&n%10==1?[nw(n).replace(/ /g,'-')]:null,
+  why:`✔ ${n} = <span class="fr">${esc(nw(n))}</span>`}}
+
+/* ================= DATA: FAMILY ================= */
+// [man word, woman word, en man, en woman, ar man, ar woman]
+const FW=[
+['père','mère','father','mother','أب','أم'],['grand-père','grand-mère','grandfather','grandmother','جد','جدة'],
+['frère','sœur','brother','sister','أخ','أخت'],['oncle','tante','uncle','aunt','عم / خال','عمة / خالة'],
+['cousin','cousine','cousin (boy)','cousin (girl)','ولد العم / الخال','بنت العم / الخال'],['voisin','voisine','neighbour (man)','neighbour (woman)','جار','جارة'],
+['étudiant','étudiante','student (man)','student (woman)','طالب','طالبة'],['ami','amie','friend (man)','friend (woman)','صديق','صديقة'],
+['chat','chatte','cat (boy)','cat (girl)','قط','قطة'],['chien','chienne','dog (boy)','dog (girl)','كلب','كلبة'],
+['mari','femme','husband','wife','زوج','زوجة'],['fils','fille','son','daughter','ابن','بنت']
+].map(([m,f,em,ef,am,af])=>({m,f,em,ef,am,af}));
+const FX=[['oiseau','bird','طير','m'],['enfants','children','أطفال','p'],['parents','parents','الوالدين','p']];
+const vow=w=>/^[aeiouéèêhœ]/i.test(w);
+const fart=(w,g)=>g=='p'?'les':vow(w)?"l'":g=='f'?'la':'le';
+const fa=(w,g)=>{const a=fart(w,g);return a+(a.endsWith("'")?'':' ')+w};
+// family trees
+const TREES=[
+{name:'Famille Toujian ⭐',p:{Aline:'f',Marie:'f',Baptiste:'m','Zoé':'f',Mauro:'m'},par:{Marie:['Aline'],'Zoé':['Marie','Baptiste'],Mauro:['Marie','Baptiste']},sp:[['Marie','Baptiste']],rows:[['Aline'],['Marie','Baptiste'],['Zoé','Mauro']]},
+{name:'Famille de Claude ⭐',p:{Claude:'m',Sarah:'f',Henri:'m',Maryam:'f'},par:{Henri:['Claude','Sarah'],Maryam:['Claude','Sarah']},sp:[['Claude','Sarah']],rows:[['Claude','Sarah'],['Henri','Maryam']]}
+];
+const RW={mari:['le mari','husband','زوج'],femme:['la femme','wife','زوجة'],'père':['le père','father','أب'],'mère':['la mère','mother','أم'],fils:['le fils','son','ابن'],fille:['la fille','daughter','بنت'],
+ 'frère':['le frère','brother','أخ'],'sœur':['la sœur','sister','أخت'],gp:['le grand-père','grandfather','جد'],gm:['la grand-mère','grandmother','جدة'],pf:['le petit-fils','grandson','حفيد'],pff:['la petite-fille','granddaughter','حفيدة']};
+function rel(T,a,b){
+ const g=T.p[a],pa=x=>T.par[x]||[];
+ if(T.sp.some(([x,y])=>(x==a&&y==b)||(x==b&&y==a)))return g=='m'?'mari':'femme';
+ if(pa(b).includes(a))return g=='m'?'père':'mère';
+ if(pa(a).includes(b))return g=='m'?'fils':'fille';
+ if(pa(a).some(x=>pa(b).includes(x)))return g=='m'?'frère':'sœur';
+ if(pa(b).some(x=>pa(x).includes(a)))return g=='m'?'gp':'gm';
+ if(pa(a).some(x=>pa(x).includes(b)))return g=='m'?'pf':'pff';
+ return null;
+}
+const deN=n=>vow(n)?"d'"+n:'de '+n;
+// slide family sentences [sentence with ___, answer, arabic]
+const FS=[
+['Baptiste est ___ de Marie.','le mari','بابتيست زوج ماري',0],['Aline est ___ de Marie.','la mère','ألين أم ماري',0],
+['Zoé et Mauro sont ___ de Baptiste et Marie.','les enfants','زوي وماورو عيال بابتيست وماري',0],['Mauro est ___ de Zoé.','le frère','ماورو أخو زوي',0],
+['Baptiste est ___ de Zoé et Mauro.','le père','بابتيست أبو زوي وماورو',0],["Marie est ___ d'Aline.",'la fille','ماري بنت ألين',0],
+['Mauro est ___ de Marie et Baptiste.','le fils','ماورو ولد ماري وبابتيست',0],['Marie est ___ de Baptiste.','la femme','ماري زوجة بابتيست',0],
+['Zoé est ___ de Mauro.','la sœur','زوي أخت ماورو',0],
+['Claude est ___ de Sarah.','le mari','كلود زوج سارة',1],['Sarah est ___ de Claude.','la femme','سارة زوجة كلود',1],
+['Henri est ___ de Claude et de Sarah.','le fils','هنري ولد كلود وسارة',1],['Maryam est ___ de Claude et Sarah.','la fille','مريم بنت كلود وسارة',1],
+["Claude est ___ d'Henri.",'le père','كلود أبو هنري',1]
+];
+const FOPT=['le frère','la sœur','les enfants','le fils','la mère','la fille','le père','le mari','la femme'];
+const MAR=[['célibataire','célibataire','single','أعزب / عزباء'],['marié','mariée','married','متزوج / متزوجة'],['divorcé','divorcée','divorced','مطلق / مطلقة'],['fiancé','fiancée','engaged','خاطب / مخطوبة']];
+const FRULES=[
+['le = man word · la = woman word · les = many','le père · la mère · les enfants'],
+["Word starts with a vowel or h → l'","l'oncle · l'ami · l'amie · l'oiseau"],
+['Woman word: often add e','cousin → cousine · ami → amie · voisin → voisine'],
+['-ien → -ienne · -at → -atte','chien → chienne · chat → chatte'],
+['Some words change totally','père/mère · frère/sœur · oncle/tante · fils/fille · mari/femme'],
+['"of" = de · before a vowel → d\'',"la fille d'Aline · le père d'Henri"],
+['Married to … = the wife of / husband of','Je suis marié(e) avec … = je suis la femme de / le mari de …'],
+['Je suis + célibataire / marié(e) / divorcé(e) / fiancé(e)','Elle est mariée · Il est célibataire'],
+['l\'ami de Osama s\'appelle Ahmad','The friend of Osama is called Ahmad']
+];
+
+/* ================= FAMILY LAB ================= */
+let FM={t:0,a:null,b:null,w:0,g:'m'};
+function flab(){
+ const T=TREES[FM.t],r=FM.a&&FM.b?rel(T,FM.a,FM.b):null;
+ let res='<div class="sent">Tap a person, then another person 👆</div>';
+ if(FM.a&&!FM.b)res=`<div class="sent fr" style="font-size:24px">${esc(FM.a)} est ______ ${esc(deN('?'))}</div><div class="sent">Now tap a second person</div>`;
+ if(FM.a&&FM.b)res=r?`<div class="word fr" style="font-size:clamp(22px,5vw,34px)">${esc(FM.a)} est <i>${esc(RW[r][0])}</i> ${esc(deN(FM.b))}.</div><div class="sent">${esc(FM.a)} is the ${RW[r][1]} of ${esc(FM.b)} · ${arT(RW[r][2])}</div>`:`<div class="sent">Try another pair</div>`;
+ const fw=FW[FM.w],word=FM.g=='m'?fw.m:fw.f;
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage">
+   <div class="tog">${TREES.map((x,i)=>`<button data-tr="${i}" class="${i==FM.t?'on':''}">${esc(x.name)}</button>`).join('')}</div>
+   <div class="tree">${T.rows.map(row=>`<div class="trow">${row.map(n=>`<button data-pp="${esc(n)}" class="person ${n==FM.a?'a':''} ${n==FM.b?'b':''}">${T.p[n]=='m'?'👨':'👩'} ${esc(n)}</button>`).join(T.sp.some(s=>s.includes(row[0])&&s.includes(row[1]))?'<span>💍</span>':'')}</div>`).join('<div class="tline">│</div>')}</div>
+   ${res}
+   ${r?'<div class="tog"><button id="spk">🔊 Listen</button></div>':''}
+  </div>
+  <div class="def">
+   <h2 style="margin:0;font-size:30px;line-height:1.1"><span class="fr">${esc(fa(word,FM.g))}</span></h2>
+   <p>${esc(FM.g=='m'?fw.em:fw.ef)} · ${arT(FM.g=='m'?fw.am:fw.af)}</p>
+   <div class="tog" style="justify-content:flex-start"><button class="ch ${FM.g=='m'?'on':''}" data-fg="m">♂ Man</button><button class="ch ${FM.g=='f'?'on':''}" data-fg="f">♀ Woman</button><button class="ch" id="spk2">🔊</button></div>
+   <div class="why"><b><span class="fr">${esc(fa(fw.m,'m'))}</span> → <span class="fr">${esc(fa(fw.f,'f'))}</span></b></div>
+  </div></div>
+  <div class="grid">${FW.map((q,i)=>`<button class="pc ${i==FM.w?'sel':''}" data-fw="${i}"><span class="fr"><b>${esc(fa(q.m,'m'))}</b><br><b>${esc(fa(q.f,'f'))}</b></span><br>${arT(q.am+' · '+q.af)}</button>`).join('')}${FX.map(x=>`<button class="pc" data-fx="${esc(x[0])}"><span class="fr"><b>${esc(fa(x[0],x[3]))}</b></span><br><small>${esc(x[1])}</small><br>${arT(x[2])}</button>`).join('')}</div>
+  <h3 style="margin-bottom:6px">Married or single? <span class="fr">Je suis …</span></h3>
+  <div class="rules">${MAR.map(m=>`<div class="rule"><b class="fr">Il est ${m[0]} · Elle est ${m[1]}</b><small>${m[2]} · ${arT(m[3])}</small></div>`).join('')}</div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(FRULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.tr!=null){FM.t=+b.dataset.tr;FM.a=FM.b=null;flab()}
+  else if(b.dataset.pp){const n=b.dataset.pp;if(!FM.a||FM.b){FM.a=n;FM.b=null}else if(n!=FM.a)FM.b=n;flab();
+   const r2=FM.a&&FM.b&&rel(TREES[FM.t],FM.a,FM.b);if(r2)say(`${FM.a} est ${RW[r2][0]} ${deN(FM.b)}`)}
+  else if(b.dataset.fw!=null){FM.w=+b.dataset.fw;flab();say(fa(FM.g=='m'?FW[FM.w].m:FW[FM.w].f,FM.g))}
+  else if(b.dataset.fg){FM.g=b.dataset.fg;flab();say(fa(FM.g=='m'?FW[FM.w].m:FW[FM.w].f,FM.g))}
+  else if(b.dataset.fx)say(fa(b.dataset.fx,FX.find(x=>x[0]==b.dataset.fx)[3]));
+  else if(b.id=='spk'){const r2=rel(TREES[FM.t],FM.a,FM.b);say(`${FM.a} est ${RW[r2][0]} ${deN(FM.b)}`)}
+  else if(b.id=='spk2')say(fa(FM.g=='m'?FW[FM.w].m:FW[FM.w].f,FM.g));
+  else if(b.id=='go1')go('f1')};
+}
+
+/* ================= FAMILY QUESTIONS ================= */
+const FQ1=[...FW.flatMap((w,i)=>[[i,'m'],[i,'f']]),...MAR.map((m,i)=>[i,'mar'])];
+function f1(i){ // man <-> woman
+ const [k,d]=typeof i=='number'?FQ1[i%FQ1.length]:pick(FQ1);
+ if(d=='mar'){const m=MAR[k],g=pick(['f','p','pf']),ans=g=='f'?m[1]:g=='p'?m[0]+'s':m[1]+'s',sub=g=='f'?'Elle est':g=='p'?'Ils sont':'Elles sont';
+  return {em:'💍',title:`<span class="fr">${sub} ______ .</span><div class="ctyq">${esc(m[2])} · ${arT(m[3])}</div>`,hint:'Pick the right form',ans,opts:sh([ans,...sh(uniq([m[0],m[1],m[0]+'s',m[1]+'s',...MAR.filter(x=>x!=m).map(x=>g=='f'?x[1]:g=='p'?x[0]+'s':x[1]+'s')]).filter(x=>x!=ans)).slice(0,3)]),
+   why:`✔ <span class="fr">${sub} ${esc(ans)}.</span><br>• Woman → add e · many → add s`}}
+ const w=FW[k],from=d=='m'?fa(w.m,'m'):fa(w.f,'f'),ans=d=='m'?fa(w.f,'f'):fa(w.m,'m');
+ const trap=d=='m'?[w.m+'e'!=w.f&&!/[es]$/.test(w.m)?fa(w.m+'e','f'):null,w.f.endsWith('nne')?fa(w.f.replace('nne','ne'),'f'):null,w.f.endsWith('tte')?fa(w.f.replace('tte','te'),'f'):null,fa(w.f,'m'),fa(w.m,'f')].filter(Boolean):[fa(w.f,'m'),fa(w.m,'f')];
+ const others=sh(FW.filter(x=>x!=w)).slice(0,3).map(x=>d=='m'?fa(x.f,'f'):fa(x.m,'m'));
+ const pool=uniq([...sh(trap),...others]).filter(x=>x!=ans);
+ return {em:d=='m'?'👨 → 👩':'👩 → 👨',title:`<span class="fr">${esc(from)}</span> → ?<div class="ctyq">${arT(d=='m'?w.am+' ← '+w.af:w.af+' ← '+w.am)}</div>`,hint:d=='m'?'Change it to a woman':'Change it to a man',
+  ans,opts:sh([ans,...pool.slice(0,3)]),why:`✔ <span class="fr">${esc(fa(w.m,'m'))} ↔ ${esc(fa(w.f,'f'))}</span> · ${esc(w.em)} / ${esc(w.ef)}`};
+}
+function miniTree(T){return `<div class="mtree">${T.rows.map(r=>r.map(n=>`${T.p[n]=='m'?'👨':'👩'}${esc(n)}`).join(T.sp.some(p=>p.includes(r[0])&&p.includes(r[1]))?' 💍 ':' · ')).join('<br>⬇<br>')}</div>`}
+function f2(i){ // family tree sentences
+ const x=typeof i=='number'?FS[i%FS.length]:pick(FS),T=TREES[x[3]];
+ return {ex:1,em:'🌳',title:`${miniTree(T)}<span class="fr">${esc(x[0]).replace('___','______')}</span><div class="ctyq">${arT(x[2])}</div>`,hint:'Look at the family and pick the word',
+  ans:x[1],opts:sh([x[1],...sh(FOPT.filter(o=>o!=x[1])).slice(0,3)]),why:`✔ <span class="fr">${esc(x[0].replace('___',x[1]))}</span>`};
+}
+const FQ3=[...FW.flatMap(w=>[[w.m,'m',w.em,w.am],[w.f,'f',w.ef,w.af]]),...FX.map(x=>[x[0],x[3],x[1],x[2]])];
+function f3(i){ // le / la / l' / les
+ const [w,g,en,ar]=typeof i=='number'?FQ3[i%FQ3.length]:pick(FQ3),ans=fart(w,g);
+ return {em:'🔤',title:`<span class="fr">______ ${esc(w)}</span><div class="ctyq">${esc(en)} · ${arT(ar)}</div>`,hint:"le, la, l' or les?",ans,opts:['le','la',"l'",'les'],
+  why:`✔ <span class="fr">${esc(fa(w,g))}</span><br>• ${ans=="l'"?"Starts with a vowel or h → l'":ans=='les'?'Many → les':ans=='la'?'Woman word → la':'Man word → le'}`};
+}
+function f4(i){ // spelling
+ const [w,g,en,ar]=typeof i=='number'?FQ3[i%FQ3.length]:pick(FQ3),a=fart(w,g);
+ return {type:'type',em:'✍️',title:`${esc(en)}<div class="ctyq">${arT(ar)}</div>`,hint:'Write the French word',art:a,ans:w,
+  why:`✔ <span class="fr">${esc(fa(w,g))}</span>`};
+}
+
+/* ================= DATA: ARTICLES ================= */
+// [word, gender, english, arabic, emoji]
+const AW=[
+['livre','m','book','كتاب','📕'],['stylo','m','pen','قلم','🖊️'],['crayon','m','pencil','قلم رصاص','✏️'],['cahier','m','notebook','دفتر','📓'],
+['tableau','m','board','سبورة','🟩'],['ordinateur','m','computer','كمبيوتر','💻'],['canapé','m','sofa','كنبة','🛋️'],['fauteuil','m','armchair','كرسي مريح','💺'],
+['vase','m','vase','مزهرية','🏺'],['ballon','m','ball','كورة','⚽'],['arbre','m','tree','شجرة','🌳'],['téléphone','m','phone','جوال','📱'],
+['sac','m','bag','شنطة','🎒'],['café','m','coffee','قهوة','☕'],['thé','m','tea','شاي','🍵'],['hôpital','m','hospital','مستشفى','🏥'],
+['hôtel','m','hotel','فندق','🏨'],['immeuble','m','building','عمارة','🏢'],['dictionnaire','m','dictionary','قاموس','📚'],['exercice','m','exercise','تمرين','📝'],
+['chapeau','m','hat','قبعة','🎩'],['pantalon','m','trousers','بنطلون','👖'],['gâteau','m','cake','كيكة','🎂'],['vélo','m','bike','دراجة','🚲'],['animal','m','animal','حيوان','🐾'],
+['maison','f','house','بيت','🏠'],['armoire','f','wardrobe','دولاب','🚪'],['table','f','table','طاولة','🪑'],['gomme','f','eraser','مساحة','🧽'],
+['porte','f','door','باب','🚪'],['fenêtre','f','window','شباك','🪟'],['montre','f','watch','ساعة يد','⌚'],['clé','f','key','مفتاح','🔑'],
+['voiture','f','car','سيارة','🚗'],['fleur','f','flower','وردة','🌸'],['chaise','f','chair','كرسي','🪑'],['lampe','f','lamp','لمبة','💡'],
+['chemise','f','shirt','قميص','👔'],['école','f','school','مدرسة','🏫'],['université','f','university','جامعة','🎓'],['classe','f','class','فصل','🧑‍🏫'],
+['copie','f','copy / notebook','ورقة / نسخة','📄'],['affiche','f','poster','ملصق','🖼️'],['annonce','f','announcement','إعلان','📢'],['tablette','f','tablet','آيباد','📲'],['tasse','f','cup','فنجان','☕']
+].map(([w,g,en,ar,e])=>({w,g,en,ar,e}));
+const PLX={tableau:'tableaux',chapeau:'chapeaux',gâteau:'gâteaux',hôpital:'hôpitaux',animal:'animaux'};
+const apl=w=>PLX[w]||(/[sx]$/.test(w)?w:w+'s');
+const DEF=(x,n)=>n=='p'?'les':vow(x.w)?"l'":x.g=='f'?'la':'le';
+const IND=(x,n)=>n=='p'?'des':x.g=='f'?'une':'un';
+const aph=(x,k,n)=>{const a=k=='d'?DEF(x,n):IND(x,n),w=n=='p'?apl(x.w):x.w;return a+(a.endsWith("'")?'':' ')+w};
+const aen=(x,k,n)=>(k=='d'?'the ':n=='p'?'some ':/^[aeiou]/.test(x.en)?'an ':'a ')+(n=='p'?(x.en.endsWith('s')?x.en:x.en.replace(/y$/,'ie')+'s').replace('hos','hos'):x.en);
+// slide p.29 exercise
+const AEX=[['livre','d','s'],['sœur','d','s','f','sister','أخت'],['chien','d','p','m','dog','كلب'],['copie','d','s'],['étudiante','d','s','f','student (woman)','طالبة'],['étudiant','d','p','m','student (man)','طالب'],['ordinateur','d','s'],
+ ['ami','i','s','m','friend (man)','صديق'],['amie','i','s','f','friend (woman)','صديقة'],['table','i','s'],['stylo','i','p'],['cahier','i','s'],['tableau','i','p'],['vélo','i','p']]
+ .map(([w,k,n,g,en,ar])=>({x:AW.find(y=>y.w==w)||{w,g,en,ar,e:'📝'},k,n}));
+const ARULES=[
+['le / la / l\' / les = the (a thing we know)','le livre · la table · l\'ami · les stylos'],
+['un / une / des = a / some (any thing)','un stylo · une voiture · des livres'],
+['Man word: le / un · Woman word: la / une','le cahier · un cahier · la porte · une porte'],
+['Vowel or h → l\' (only for "the")','l\'hôtel · l\'école · but: un hôtel, une école'],
+['Many → les / des + add s','les livres · des voitures'],
+['-eau → -eaux · -al → -aux','tableaux · chapeaux · gâteaux · hôpitaux · animaux'],
+['Ends in s already → no new s','le fils → les fils']
+];
+
+/* ================= ARTICLES LAB ================= */
+let A={i:0,k:'d',n:'s'};
+function alab(){
+ const x=AW[A.i],ph=aph(x,A.k,A.n),a=A.k=='d'?DEF(x,A.n):IND(x,A.n),w=A.n=='p'?apl(x.w):x.w;
+ const why=A.n=='p'?(PLX[x.w]?`Special plural: ${x.w} → ${PLX[x.w]}`:`Many → ${A.k=='d'?'les':'des'} + s`):A.k=='d'?(vow(x.w)?"Starts with a vowel or h → l'":x.g=='f'?'Woman word → la':'Man word → le'):(x.g=='f'?'Woman word → une':'Man word → un');
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage">
+   <div class="big">${x.e}${A.n=='p'?x.e:''}</div>
+   <div class="word fr"><b style="color:#ffd166">${esc(a)}</b>${a.endsWith("'")?'':' '}${hi(x.w,w)}</div>
+   <div class="sent">${esc(aen(x,A.k,A.n))} · ${arT(x.ar)}</div>
+   <div class="tog"><button data-k="d" class="${A.k=='d'?'on':''}">THE (le / la)</button><button data-k="i" class="${A.k=='i'?'on':''}">A (un / une)</button></div>
+   <div class="tog"><button data-n="s" class="${A.n=='s'?'on':''}">1 One</button><button data-n="p" class="${A.n=='p'?'on':''}">+ Many</button><button id="spk">🔊 Listen</button></div>
+  </div>
+  <div class="def">
+   <h2 style="margin:0;font-size:30px;line-height:1.1"><span class="fr">${esc(x.w)}</span> = ${esc(x.en)} · ${arT(x.ar)}</h2>
+   <p>${x.g=='f'?'♀ Woman word':'♂ Man word'}</p>
+   <table class="ct"><tr><td></td><td>One</td><td>Many</td></tr>
+    <tr class="${A.k=='d'?'on':''}"><td>the</td><td class="fr">${esc(aph(x,'d','s'))}</td><td class="fr">${esc(aph(x,'d','p'))}</td></tr>
+    <tr class="${A.k=='i'?'on':''}"><td>a / some</td><td class="fr">${esc(aph(x,'i','s'))}</td><td class="fr">${esc(aph(x,'i','p'))}</td></tr></table>
+   <div class="why"><b>${esc(why)}</b></div>
+  </div></div>
+  <div class="legend"><span style="border-color:#1f3fbf">♂ Man words</span><span style="border-color:#e63946">♀ Woman words</span></div>
+  <div class="grid">${AW.map((q,i)=>`<button class="pc ${i==A.i?'sel':''}" data-i="${i}" style="border-top:6px solid ${q.g=='f'?'#e63946':'#1f3fbf'}"><span class="em">${q.e}</span><span class="fr"><b>${esc(q.w)}</b></span><br><small>${esc(q.en)}</small><br>${arT(q.ar)}</button>`).join('')}</div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(ARULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const sp=()=>say(aph(AW[A.i],A.k,A.n));
+  if(b.dataset.i!=null){A.i=+b.dataset.i;alab();sp()}
+  else if(b.dataset.k){A.k=b.dataset.k;alab();sp()}
+  else if(b.dataset.n){A.n=b.dataset.n;alab();sp()}
+  else if(b.id=='spk')sp();else if(b.id=='go1')go('a1')};
+}
+
+/* ================= ARTICLE QUESTIONS ================= */
+const allArt=(x,n)=>uniq(['le','la',"l'",'les','un','une','des'].filter(a=>a!="l'"||vow(x.w)).map(a=>{const w=['les','des'].includes(a)?apl(x.w):x.w;return a+(a.endsWith("'")?'':' ')+w}));
+function a1(i){ // un or une
+ const x=typeof i=='number'?AW[i%AW.length]:pick(AW);
+ return {em:x.e,title:`<span class="fr">______ ${esc(x.w)}</span><div class="ctyq">${esc(x.en)} · ${arT(x.ar)}</div>`,hint:'Man word or woman word? un or une?',ans:x.g=='f'?'une':'un',opts:['un','une'],
+  why:`✔ <span class="fr">${esc(aph(x,'i','s'))} · ${esc(aph(x,'d','s'))}</span><br>• ${x.g=='f'?'Woman word → une / la':'Man word → un / le'}`};
+}
+const ACOMBO=AW.flatMap((x,a)=>[['d','s'],['i','s'],['d','p'],['i','p']].map(([k,n])=>[a,k,n]));
+function a2(i){ // the / a in English -> French
+ const [a,k,n]=typeof i=='number'?ACOMBO[(i*7)%ACOMBO.length]:pick(ACOMBO),x=AW[a],ans=aph(x,k,n);
+ const pool=allArt(x,n).filter(y=>y!=ans);
+ const near=pool.filter(y=>n=='p'?/^(les|des) /.test(y):!/^(les|des) /.test(y));
+ return {em:x.e+(n=='p'?x.e:''),title:`${esc(aen(x,k,n))}<div class="ctyq">${arT(x.ar)}</div>`,hint:'Say it in French',ans,opts:sh([ans,...sh(near).concat(sh(pool)).filter((y,j,arr)=>arr.indexOf(y)==j).slice(0,3)]),
+  why:`✔ <span class="fr">${esc(ans)}</span><br>• ${k=='d'?'the → le / la / l\' / les':'a → un / une · some → des'}${n=='p'&&PLX[x.w]?`<br>• ${x.w} → ${PLX[x.w]}`:''}`};
+}
+const APL=[...AEX.map(e=>['ex',e]),...Object.keys(PLX).map(w=>['pl',w])];
+function a3(i){ // slide exercise + special plurals
+ const [t,e]=typeof i=='number'?APL[i%APL.length]:pick(APL);
+ if(t=='pl'){const x=AW.find(y=>y.w==e),ans=apl(e);
+  return {ex:1,em:x.e,title:`<span class="fr">un ${esc(e)} → des ______</span><div class="ctyq">${esc(x.en)} · ${arT(x.ar)}</div>`,hint:'Special plural!',ans,opts:sh([ans,e+'s',e.replace(/(eau|al)$/,'')+'aus',e+'x'].filter((y,j,arr)=>arr.indexOf(y)==j).slice(0,4)),
+   why:`✔ <span class="fr">des ${esc(ans)}</span><br>• -eau → -eaux · -al → -aux`}}
+ const x=e.x,ans=(e.k=='d'?DEF(x,e.n):IND(x,e.n)),w=e.n=='p'?apl(x.w):x.w;
+ return {ex:1,em:x.e||'📝',title:`<span class="fr">______ ${esc(w)}</span><div class="ctyq">${e.k=='d'?'Article défini (the)':'Article indéfini (a / some)'} · ${esc(x.en)} · ${arT(x.ar)}</div>`,hint:e.k=='d'?"le, la, l' or les?":'un, une or des?',ans,
+  opts:e.k=='d'?['le','la',"l'",'les']:['un','une','des'],why:`✔ <span class="fr">${esc(ans)}${ans.endsWith("'")?'':' '}${esc(w)}</span>`};
+}
+function a4(i){ // spelling
+ const [a,k,n]=typeof i=='number'?ACOMBO[(i*11)%ACOMBO.length]:pick(ACOMBO),x=AW[a],ans=aph(x,k,n);
+ return {type:'type',em:x.e+(n=='p'?x.e:''),title:`${esc(aen(x,k,n))}<div class="ctyq">${arT(x.ar)}</div>`,hint:'Write the article + the word',art:'',ans,
+  why:`✔ <span class="fr">${esc(ans)}</span>`};
+}
+
+/* ================= DATA: À / DE + CITY / COUNTRY ================= */
+const CITY=[['Paris','Paris','باريس'],['Riyad','Riyadh','الرياض'],['Djeddah','Jeddah','جدة'],['Dammam','Dammam','الدمام'],['Strasbourg','Strasbourg','ستراسبورغ'],
+ ['Alexandrie','Alexandria','الإسكندرية'],['Berlin','Berlin','برلين'],['Marseille','Marseille','مارسيليا'],['Florence','Florence','فلورنسا'],['Guadalajara','Guadalajara','غوادالاخارا'],
+ ['Londres','London','لندن'],['Madrid','Madrid','مدريد'],['Tokyo','Tokyo','طوكيو'],['Abou Dhabi','Abu Dhabi','أبوظبي'],['Amman','Amman','عمّان'],['Istanbul','Istanbul','إسطنبول'],['Athènes','Athens','أثينا'],['Rome','Rome','روما']]
+ .map(([n,en,ar])=>({n,en,ar,t:'c',fl:'🏙️'}));
+const CTRY=C.map(c=>{const g=c.c.startsWith('Les ')?'p':c.c.startsWith('Le ')?'m':'f';return {n:c.c.replace(/^(La |Le |Les |L')/,''),en:c.en,ar:c.ar,t:g,fl:c.fl,full:c.c}});
+const PLACES=[...CITY,...CTRY];
+const pin=p=>p.t=='c'?'à':p.t=='p'?'aux':p.t=='m'&&!vow(p.n)?'au':'en';
+const pde=p=>p.t=='p'?'des':p.t=='m'&&!vow(p.n)?'du':vow(p.n)?"d'":'de';
+const pj=(a,n)=>a+(a.endsWith("'")?'':' ')+n;
+const PV={in:{fr:"J'habite",en:'I live in',ar:'أسكن في'},work:{fr:'Je travaille',en:'I work in',ar:'أشتغل في'},from:{fr:'Je viens',en:'I come from',ar:'أنا من / جاي من'}};
+const pwhy=(p,k)=>k=='from'?(p.t=='c'?(vow(p.n)?"City with a vowel → d'":'City → de'):p.t=='p'?'Many (les …) → des':p.t=='m'?'Man country (le …) → du':vow(p.n)?"Woman country with a vowel → d'":'Woman country (la …) → de')
+ :(p.t=='c'?'City → à':p.t=='p'?'Many (les …) → aux':p.t=='m'?'Man country (le …) → au':'Woman country (la / l\' …) → en');
+// slide sentences [before, place name, after, kind, arabic]
+const PS=[["J'habite ",'Paris','','in','أسكن في باريس'],['Je travaille ','Riyad','','in','أشتغل في الرياض'],['Je viens ','Strasbourg','','from','أنا من ستراسبورغ'],
+ ['Je viens ','Alexandrie','','from','أنا من الإسكندرية'],['Vous habitez ','Riyad',' ?','in','تسكن في الرياض؟'],["Non, j'habite ",'Djeddah','.','in','لا، أسكن في جدة'],
+ ['Et Sarah, elle habite ','Dammam',' ?','in','وسارة تسكن في الدمام؟'],['Il habite ','Guadalajara',' (Mexique).','in','يسكن في غوادالاخارا'],['Il vient aussi ','Guadalajara','.','from','وهو كمان من غوادالاخارا'],
+ ['Elle habite ','Paris',' mais…','in','تسكن في باريس لكن…'],['… elle vient ','Berlin','.','from','… هي من برلين'],["Je suis allemand mais j'habite ",'Espagne','.','in','أنا ألماني بس أسكن في إسبانيا'],
+ ['Pierre Pons habite ','Marseille','.','in','بيير يسكن في مارسيليا'],['Julia Pozzi habite ','Florence','.','in','جوليا تسكن في فلورنسا']]
+ .map(([b,n,a,k,ar])=>({b,p:PLACES.find(x=>x.n==n),a,k,ar}));
+const PRULES=[
+['City → à · from a city → de','J\'habite à Paris · Je viens de Strasbourg'],
+["From a city with a vowel → d'","Je viens d'Alexandrie"],
+['Woman country (la France) → en','J\'habite en France · en Espagne · en Arabie saoudite'],
+['Man country (le Japon) → au','J\'habite au Japon · au Canada · au Maroc'],
+['Many (les États-Unis) → aux','J\'habite aux États-Unis'],
+['From: la → de · le → du · les → des','de France · du Japon · des États-Unis'],
+['venir = to come: je viens · il / elle vient','Il vient de Berlin'],
+['habiter / travailler + à / en / au / aux','Je travaille à Riyad']
+];
+
+/* ================= PREP LAB ================= */
+let PL={i:0,k:'in'};
+function plab(){
+ const p=PLACES[PL.i],pr=PL.k=='from'?pde(p):pin(p),v=PV[PL.k],sent=`${v.fr} ${pj(pr,p.n)}.`;
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage">
+   <div class="big flag">${p.fl}</div>
+   <div class="word fr" style="font-size:clamp(26px,6vw,40px)">${esc(v.fr)} <i>${esc(pr)}</i>${pr.endsWith("'")?'':' '}${esc(p.n)}.</div>
+   <div class="sent">${esc(v.en)} ${esc(p.en)} · ${arT(v.ar+' '+p.ar)}</div>
+   <div class="tog">${Object.keys(PV).map(k=>`<button data-k="${k}" class="${PL.k==k?'on':''}">${esc(PV[k].en.replace(/ (in|from)$/,''))}…</button>`).join('')}<button id="spk">🔊 Listen</button></div>
+  </div>
+  <div class="def">
+   <h2 style="margin:0;font-size:28px;line-height:1.1"><span class="fr">${esc(p.full||p.n)}</span> · ${arT(p.ar)}</h2>
+   <p>${p.t=='c'?'🏙️ A city':p.t=='p'?'🌍 A country with les (many)':p.t=='m'?'🌍 A man country (le)':'🌍 A woman country (la / l\')'}</p>
+   <table class="ct"><tr class="${PL.k!='from'?'on':''}"><td>in</td><td class="fr">${esc(pj(pin(p),p.n))}</td></tr><tr class="${PL.k=='from'?'on':''}"><td>from</td><td class="fr">${esc(pj(pde(p),p.n))}</td></tr></table>
+   <div class="why"><b>${esc(pwhy(p,PL.k))}</b></div>
+  </div></div>
+  <div class="legend"><span style="border-color:#d99a00">🏙️ City</span><span style="border-color:#e63946">la → en</span><span style="border-color:#1f3fbf">le → au</span><span style="border-color:#127a8a">les → aux</span></div>
+  <div class="grid">${PLACES.map((q,i)=>`<button class="pc ${i==PL.i?'sel':''}" data-i="${i}" style="border-top:6px solid ${{c:'#d99a00',f:'#e63946',m:'#1f3fbf',p:'#127a8a'}[q.t]}"><span class="em flag">${q.fl}</span><span class="fr"><b>${esc(q.full||q.n)}</b></span><br>${arT(q.ar)}</button>`).join('')}</div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(PRULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const sp=()=>{const p=PLACES[PL.i],pr=PL.k=='from'?pde(p):pin(p);say(`${PV[PL.k].fr} ${pj(pr,p.n)}`)};
+  if(b.dataset.i!=null){PL.i=+b.dataset.i;plab();sp()}
+  else if(b.dataset.k){PL.k=b.dataset.k;plab();sp()}
+  else if(b.id=='spk')sp();else if(b.id=='go1')go('p1')};
+}
+
+/* ================= PREP QUESTIONS ================= */
+function p1(i){ // live in
+ const p=typeof i=='number'?PLACES[(i*5)%PLACES.length]:pick(PLACES),k=pick(['in','work']),ans=pin(p);
+ return {em:p.fl,title:`<span class="fr">${PV[k].fr} ______ ${esc(p.n)}.</span><div class="ctyq">${esc(p.full||p.n)} · ${arT(PV[k].ar+' '+p.ar)}</div>`,hint:'à, en, au or aux?',ans,opts:['à','en','au','aux'],
+  why:`✔ <span class="fr">${PV[k].fr} ${esc(pj(ans,p.n))}.</span><br>• ${esc(pwhy(p,'in'))}`};
+}
+function p2(i){ // come from
+ const p=typeof i=='number'?PLACES[(i*7)%PLACES.length]:pick(PLACES),ans=pde(p),nm=p.n;
+ return {em:p.fl,title:`<span class="fr">Je viens ______ ${esc(nm)}.</span><div class="ctyq">${esc(p.full||p.n)} · ${arT('أنا من '+p.ar)}</div>`,hint:"de, d', du or des?",ans,opts:['de',"d'",'du','des'],
+  why:`✔ <span class="fr">Je viens ${esc(pj(ans,nm))}.</span><br>• ${esc(pwhy(p,'from'))}`};
+}
+function p3(i){ // slide sentences
+ const x=typeof i=='number'?PS[i%PS.length]:pick(PS),ans=x.k=='from'?pde(x.p):pin(x.p);
+ const opts=x.k=='from'?['de',"d'",'du','à']:['à','en','au','de'];
+ return {ex:1,em:x.p.fl,title:`<span class="fr">${esc(x.b)}______ ${esc(x.p.n)}${esc(x.a)}</span><div class="ctyq">${arT(x.ar)}</div>`,hint:'Pick the little word',ans,opts,
+  why:`✔ <span class="fr">${esc(x.b)}${esc(pj(ans,x.p.n))}${esc(x.a)}</span><br>• ${esc(pwhy(x.p,x.k))}`};
+}
+function p4(i){ // spelling
+ const p=typeof i=='number'?PLACES[(i*3)%PLACES.length]:pick(PLACES),k=pick(['in','from']),ans=pj(k=='from'?pde(p):pin(p),p.n);
+ return {type:'type',em:p.fl,title:`${esc(PV[k].en)} ${esc(p.en)}<div class="ctyq">${arT(PV[k].ar+' '+p.ar)}</div>`,hint:'Write the little word + the place',art:PV[k].fr,ans,
+  why:`✔ <span class="fr">${esc(PV[k].fr)} ${esc(ans)}.</span><br>• ${esc(pwhy(p,k))}`};
+}
+
+/* ================= DATA: GREETINGS & DIALOGUES ================= */
+// [phrase, english, arabic, tag]
+const GP=[
+['Bonjour','Hello / Good morning','مرحبا / صباح الخير','both'],['Bonsoir','Good evening','مساء الخير','both'],['Salut','Hi / Bye (friends)','هلا (للأصحاب)','friend'],
+['Au revoir','Goodbye','مع السلامة','both'],['À demain','See you tomorrow','أشوفك بكرة','both'],['À bientôt','See you soon','أشوفك قريب','both'],
+['Bonne journée','Have a nice day','يومك سعيد','both'],['Merci','Thank you','شكرًا','both'],["S'il vous plaît",'Please (polite)','لو سمحت (رسمي)','formal'],
+["S'il te plaît",'Please (friend)','لو سمحت (لصاحبك)','friend'],['Ça va ?','How are you? (friend)','كيفك؟','friend'],['Ça va, merci.',"I'm fine, thanks.",'بخير، شكرًا','both'],
+['Comment allez-vous ?','How are you? (polite)','كيف حالك؟ (رسمي)','formal'],['Excusez-moi','Excuse me / Sorry','عفوًا / المعذرة','formal'],["D'accord",'OK','طيب / تمام','both'],
+['Allô ?','Hello? (on the phone)','ألو؟','both'],['Ne quittez pas','Please hold (phone)','خلك على الخط','formal'],['Oui / Non','Yes / No','نعم / لا','both'],
+['Vous vous appelez comment ?',"What's your name? (polite)",'وش اسمك؟ (رسمي)','formal'],['Comment vous vous appelez ?',"What's your name? (polite)",'وش اسمك؟ (رسمي)','formal'],
+['Tu t\'appelles comment ?',"What's your name? (friend)",'وش اسمك؟','friend'],['Je m\'appelle Sarah.','My name is Sarah.','اسمي سارة','both'],
+['Vous avez quel âge ?','How old are you?','كم عمرك؟','formal'],["J'ai 18 ans.",'I am 18.','عمري 18 سنة','both'],
+["Qu'est-ce que vous faites dans la vie ?",'What do you do (job)?','وش تشتغل؟','formal'],['Vous pouvez épeler ?','Can you spell it?','تقدر تتهجاه؟','formal'],
+['Votre numéro de téléphone ?','Your phone number?','رقم جوالك؟','formal'],['Vous avez un mail ?','Do you have an email?','عندك إيميل؟','formal'],
+['Parfait !','Perfect!','ممتاز!','both'],['Pas son numéro, merci !','Not his number, thanks!','مو رقمه، شكرًا!','both']
+].map(([f,en,ar,t])=>({f,en,ar,t}));
+const GTAG={friend:'🧢 Friends & family (tu)',formal:'👔 Polite (vous)',both:'✅ Everyone'};
+// dialogues: [title, ar title, lines [who, text, english, arabic]]
+const DLG=[
+['🥖 At the bakery','في المخبز',[['La vendeuse','Bonjour madame.','Hello madam.','مرحبا مدام'],['La cliente',"Bonjour, une baguette s'il vous plaît.",'Hello, a baguette please.','مرحبا، خبزة باغيت لو سمحت'],['La vendeuse',"Voilà, un euro, s'il vous plaît.",'Here you go, one euro please.','تفضلي، يورو واحد لو سمحتي'],['La cliente','Merci.','Thank you.','شكرًا'],['La cliente','Au revoir.','Goodbye.','مع السلامة'],['La vendeuse','Au revoir madame, bonne journée.','Goodbye madam, have a nice day.','مع السلامة مدام، يومك سعيد']]],
+['☕ At the café','في المقهى',[['Le client','Bonjour, comment allez-vous ?','Hello, how are you?','مرحبا، كيف حالك؟'],['Le barman','Ça va et vous ? Un café ?','Fine, and you? A coffee?','بخير وأنت؟ قهوة؟'],['Le client',"Oui, s'il vous plaît.",'Yes, please.','إيه، لو سمحت'],['Le client','Merci.','Thank you.','شكرًا'],['Le barman','Merci.','Thank you.','شكرًا'],['Le client','Au revoir, à demain.','Goodbye, see you tomorrow.','مع السلامة، أشوفك بكرة'],['Le barman','Au revoir, bonne journée.','Goodbye, have a nice day.','مع السلامة، يومك سعيد']]],
+['🏠 Father and daughter','أب وبنته',[['Le père','Salut, ça va ?','Hi, how are you?','هلا، كيفك؟'],['La fille','Salut, ouais, ça va.','Hi, yeah, fine.','هلا، إيه بخير'],['Le père','Tu as des exercices pour demain ?','Do you have homework for tomorrow?','عندك واجبات لبكرة؟'],['La fille','Pfff… Oui !','Ugh… Yes!','أوف… إيه!']]],
+['📝 Sarah Safi','سارة صافي',[['L\'employé','Bonjour madame, comment vous vous appelez ?',"Hello madam, what's your name?",'مرحبا مدام، وش اسمك؟'],['Sarah',"Je m'appelle Sarah Safi.",'My name is Sarah Safi.','اسمي سارة صافي'],['L\'employé',"D'accord. Vous pouvez épeler votre nom de famille, s'il vous plaît ?",'OK. Can you spell your family name, please?','طيب، تقدرين تتهجين اسم عائلتك لو سمحتي؟'],['Sarah',"Oui, c'est S. A. F. I.","Yes, it's S. A. F. I.",'إيه، S A F I'],['L\'employé','Vous avez quel âge ?','How old are you?','كم عمرك؟'],['Sarah',"J'ai 18 ans.",'I am 18.','عمري 18'],['L\'employé','Parfait ! Merci, au revoir !','Perfect! Thanks, goodbye!','ممتاز! شكرًا، مع السلامة'],['Sarah','Au revoir !','Goodbye!','مع السلامة!']]],
+['🎬 Casting: Caroline','الكاستنج: كارولين',[['L\'assistante','Allô, oui ?','Hello, yes?','ألو، نعم؟'],['La candidate',"Bonjour madame, j'appelle pour le casting.","Hello madam, I'm calling for the casting.",'مرحبا مدام، أتصل عشان الكاستنج'],['L\'assistante','Vous vous appelez comment ?',"What's your name?",'وش اسمك؟'],['La candidate','Caroline Bailly.','Caroline Bailly.','كارولين باي'],['L\'assistante','Avec un « y » ?','With a "y"?','بحرف y؟'],['La candidate','Oui, B, A, I, 2 L, Y.','Yes, B, A, I, double L, Y.','إيه B A I LL Y'],['L\'assistante','Votre âge ?','Your age?','عمرك؟'],['La candidate',"J'ai 28 ans.",'I am 28.','عمري 28'],['L\'assistante','Vous avez un téléphone ?','Do you have a phone?','عندك جوال؟'],['La candidate','Oui, vous voulez mon numéro ?','Yes, do you want my number?','إيه، تبين رقمي؟'],['L\'assistante',"S'il vous plaît !",'Please!','لو سمحتي!'],['L\'assistante',"D'accord, je vous contacte à la fin de la semaine.","OK, I'll contact you at the end of the week.",'طيب، بكلمك آخر الأسبوع'],['La candidate','Merci, au revoir.','Thanks, goodbye.','شكرًا، مع السلامة']]],
+['🎬 Casting: Nicolas','الكاستنج: نيكولا',[['L\'assistante','Bonjour, ne quittez pas s\'il vous plaît… Bonjour, excusez-moi !','Hello, please hold… Hello, sorry!','مرحبا، خلك على الخط… مرحبا، المعذرة!'],['Le candidat',"Bonjour, c'est pour le casting.","Hello, it's for the casting.",'مرحبا، أتصل عشان الكاستنج'],['L\'assistante','Bonjour monsieur, vous avez quel âge ?','Hello sir, how old are you?','مرحبا أستاذ، كم عمرك؟'],['Le candidat','Heu… 40 ans.','Um… 40.','إمم… 40 سنة'],['L\'assistante',"D'accord, et qu'est-ce que vous faites dans la vie ?",'OK, and what do you do?','طيب، ووش تشتغل؟'],['Le candidat','Je suis prof de sport.','I am a sports teacher.','أنا معلم رياضة'],['L\'assistante',"Votre nom, s'il vous plaît ?",'Your name, please?','اسمك لو سمحت؟'],['Le candidat','Lefèvre, Nicolas Lefèvre.','Lefèvre, Nicolas Lefèvre.','لوفيفر، نيكولا لوفيفر'],['L\'assistante','Votre portable.','Your mobile.','جوالك'],['L\'assistante','Non, non ! Pas son numéro, merci !','No, no! Not her number, thanks!','لا لا! مو رقمها، شكرًا!']]]
+].map(([t,ar,l])=>({t,ar,l}));
+// question -> answer
+const GQA=[
+['Ça va ?','Ça va, merci.',['Je m\'appelle Ali.',"J'ai 20 ans.",'À demain.']],['Comment allez-vous ?','Ça va et vous ?',['Un café.','Bonsoir.',"C'est S. A. F. I."]],
+['Vous vous appelez comment ?',"Je m'appelle Caroline Bailly.",["J'ai 28 ans.",'Ça va, merci.','Au revoir.']],['Vous avez quel âge ?',"J'ai 28 ans.",["Je m'appelle Nicolas.",'Je suis prof.','Oui, merci.']],
+["Qu'est-ce que vous faites dans la vie ?",'Je suis prof de sport.',["J'ai 40 ans.",'Ça va.',"J'habite à Paris."]],['Vous pouvez épeler votre nom ?',"Oui, c'est S. A. F. I.",['Oui, 18 ans.','Non, merci.','Bonne journée.']],
+['Un café ?',"Oui, s'il vous plaît.",['Au revoir.','Je suis étudiant.','Salut.']],['Vous travaillez ?','Non, je suis étudiant.',["Oui, j'ai 18 ans.",'Ça va et vous ?','À bientôt.']],
+['Vous habitez à Riyad ?',"Non, j'habite à Djeddah.",['Non, je suis saoudien.','Oui, merci.','Bonsoir.']],['Vous avez un mail ?',"Oui, c'est carob@gmail.com.",['Oui, 07 45 23 18 65.','Non, je suis prof.','Bonjour.']],
+['Au revoir, bonne journée.','Au revoir, à demain.',['Bonjour.','Ça va ?','Un café.']],['Salut, ça va ?','Salut, ouais, ça va.',['Comment allez-vous ?','Bonjour madame.','Excusez-moi.']],
+['Tu as des exercices pour demain ?','Pfff… Oui !',["J'ai 18 ans.",'Bonjour monsieur.','Au revoir madame.']]
+];
+// friend or polite
+const GFP=[
+['You meet your teacher in the morning.','Bonjour madame.','Salut !','لقيت دكتورتك الصبح'],['You see your best friend.','Salut, ça va ?','Comment allez-vous ?','شفت صاحبك'],
+['You ask a shop worker for bread.',"Une baguette, s'il vous plaît.","Une baguette, s'il te plaît.",'تطلب خبز من البياع'],['You ask your brother for a pen.',"Un stylo, s'il te plaît.","Un stylo, s'il vous plaît.",'تطلب قلم من أخوك'],
+['You ask a stranger his name.','Vous vous appelez comment ?',"Tu t'appelles comment ?",'تسأل شخص ما تعرفه عن اسمه'],['You ask a new classmate (your age) her name.',"Tu t'appelles comment ?",'Comment allez-vous ?','تسأل زميلة جديدة بعمرك عن اسمها'],
+['You say how are you to an old man.','Comment allez-vous ?','Ça va ?','تسأل رجل كبير عن حاله'],['You leave the café in the evening.','Bonsoir, au revoir !','Salut, ouais !','تطلع من المقهى بالليل']
+];
+const GSP=[['Thank you','Merci','شكرًا'],['Goodbye','Au revoir','مع السلامة'],['Hello','Bonjour','مرحبا'],['Good evening','Bonsoir','مساء الخير'],['See you tomorrow','À demain','أشوفك بكرة'],
+ ['See you soon','À bientôt','أشوفك قريب'],['Have a nice day','Bonne journée','يومك سعيد'],['Please (polite)',"S'il vous plaît",'لو سمحت (رسمي)'],['OK',"D'accord",'تمام'],['Hi (friends)','Salut','هلا'],
+ ['Excuse me','Excusez-moi','المعذرة'],['How are you? (friend)','Ça va ?','كيفك؟'],['My name is …',"Je m'appelle",'اسمي …'],['How old are you?','Vous avez quel âge ?','كم عمرك؟']];
+const GRULES=[
+['Friends & family → tu: Salut · Ça va ? · s\'il te plaît','Salut, ça va ?'],
+['Teacher, shop, older people → vous: Bonjour · Comment allez-vous ? · s\'il vous plaît','Bonjour madame, comment allez-vous ?'],
+['Name: Je m\'appelle … · Age: J\'ai … ans (avoir!)',"Je m'appelle Sarah. J'ai 18 ans."],
+['Job: Je suis + job (no un / une)','Je suis prof de sport.'],
+['Bonjour = day · Bonsoir = evening','Au revoir = goodbye · À demain = see you tomorrow'],
+['On the phone: Allô ? · Ne quittez pas','Allô, oui ?']
+];
+
+/* ================= GREETINGS LAB ================= */
+let GL={d:0,n:1,tag:'all'};
+function glab(){
+ const D=DLG[GL.d],lines=D.l.slice(0,GL.n),done=GL.n>=D.l.length;
+ const speakers=uniq(D.l.map(x=>x[0]));
+ $('main').innerHTML=`<div class="panel"><div class="lab" style="align-items:start">
+  <div class="stage" style="text-align:start">
+   <div class="tog" style="justify-content:flex-start">${DLG.map((x,i)=>`<button data-d="${i}" class="${i==GL.d?'on':''}">${esc(x.t)}</button>`).join('')}</div>
+   <div class="chat">${lines.map(x=>`<div class="bub ${speakers.indexOf(x[0])%2?'r':''}"><small class="fr">${esc(x[0])}</small><div class="fr"><b>${esc(x[1])}</b></div><small>${esc(x[2])} · ${arT(x[3])}</small></div>`).join('')}</div>
+   <div class="tog">${done?'<button id="rst">🔁 Again</button>':'<button id="nl">▶ Next line</button>'}<button id="spk">🔊 Listen</button><button id="all">⏩ Show all</button></div>
+  </div>
+  <div class="def">
+   <h2 style="margin:0;font-size:28px;line-height:1.1">${esc(D.t)} · ${arT(D.ar)}</h2>
+   <p>Press ▶ to play the dialogue line by line. Listen and read the meaning 👂</p>
+   <div class="why"><b>Tip:</b> 🧢 <span class="fr">Salut / Ça va ? / tu</span> = friends &amp; family · 👔 <span class="fr">Bonjour / Comment allez-vous ? / vous</span> = polite</div>
+  </div></div>
+  <h3 style="margin-bottom:6px">Phrasebook</h3>
+  <div class="tog" style="justify-content:flex-start">${['all','friend','formal','both'].map(t=>`<button class="ch ${GL.tag==t?'on':''}" data-tag="${t}" style="font-size:16px">${t=='all'?'All':GTAG[t]}</button>`).join('')}</div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(210px,1fr))">${GP.map((g,i)=>GL.tag=='all'||GL.tag==g.t?`<button class="pc" data-g="${i}" style="border-top:6px solid ${{friend:'#d99a00',formal:'#1f3fbf',both:'#14a05a'}[g.t]}"><span class="fr"><b>${esc(g.f)}</b></span><br><small>${esc(g.en)}</small><br>${arT(g.ar)}</button>`:'').join('')}</div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(GRULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const D2=DLG[GL.d];
+  if(b.dataset.d!=null){GL.d=+b.dataset.d;GL.n=1;glab();say(DLG[GL.d].l[0][1])}
+  else if(b.id=='nl'){GL.n++;glab();say(D2.l[GL.n-1][1])}
+  else if(b.id=='rst'){GL.n=1;glab();say(D2.l[0][1])}
+  else if(b.id=='all'){GL.n=D2.l.length;glab()}
+  else if(b.id=='spk')say(D2.l[GL.n-1][1]);
+  else if(b.dataset.tag){GL.tag=b.dataset.tag;glab()}
+  else if(b.dataset.g!=null)say(GP[+b.dataset.g].f);
+  else if(b.id=='go1')go('g1')};
+}
+
+/* ================= GREETING QUESTIONS ================= */
+function g1(i){ // meaning
+ const g=typeof i=='number'?GP[i%GP.length]:pick(GP),others=sh(GP.filter(x=>x.en!=g.en)).slice(0,3);
+ return {em:'💬',title:`<span class="fr">${esc(g.f)}</span>`,hint:'What does it mean?',ans:g.en+' · '+g.ar,opts:sh([g,...others].map(x=>x.en+' · '+x.ar)),
+  why:`✔ <span class="fr">${esc(g.f)}</span> = ${esc(g.en)} · ${arT(g.ar)}<br>• ${GTAG[g.t]}`};
+}
+const G2=[...GQA.map((q,i)=>['qa',i]),...GFP.map((q,i)=>['fp',i])];
+function g2(i){ // answer / friend or polite
+ const [t,k]=typeof i=='number'?G2[i%G2.length]:pick(G2);
+ if(t=='qa'){const q=GQA[k];return {ex:1,em:'🗨️',title:`<span class="fr">— ${esc(q[0])}</span>`,hint:'What is the best answer?',ans:q[1],opts:sh([q[1],...q[2]]),
+  why:`✔ <span class="fr">— ${esc(q[0])}<br>— ${esc(q[1])}</span>`}}
+ const q=GFP[k];return {em:'🧢👔',title:`${esc(q[0])}<div class="ctyq">${arT(q[3])}</div>`,hint:'Friend (tu) or polite (vous)? What do you say?',ans:q[1],opts:sh([q[1],q[2]]),
+  why:`✔ <span class="fr">${esc(q[1])}</span>`};
+}
+const GKEY=['Bonjour','Bonsoir','Salut','Au revoir','Merci',"s'il vous plaît",'bonne journée','à demain','ça va','comment allez-vous','Ça va','Votre âge','quel âge',"Je m'appelle",'vous appelez comment','comment vous vous appelez',"J'ai","D'accord",'excusez-moi','ne quittez pas','Allô','Parfait','épeler','prof de sport','un café','exercices'];
+const G3=DLG.flatMap((d,a)=>d.l.map((x,b)=>[a,b])).filter(([a,b])=>GKEY.some(k=>DLG[a].l[b][1].toLowerCase().includes(k.toLowerCase())));
+function g3(i){ // complete the dialogue
+ const [a,b]=typeof i=='number'?G3[i%G3.length]:pick(G3),D=DLG[a],line=D.l[b];
+ const k=GKEY.find(x=>line[1].toLowerCase().includes(x.toLowerCase()));
+ if(!k)return g2();
+ const st=line[1].toLowerCase().indexOf(k.toLowerCase()),real=line[1].slice(st,st+k.length);
+ const blank=esc(line[1].slice(0,st))+'<span class="blank">______</span>'+esc(line[1].slice(st+k.length));
+ const prev=b>0?`<div class="bub"><small class="fr">${esc(D.l[b-1][0])}</small><div class="fr">${esc(D.l[b-1][1])}</div></div>`:'';
+ const pool=sh(uniq(GKEY.filter(x=>x.toLowerCase()!=k.toLowerCase()&&!real.toLowerCase().includes(x.toLowerCase())))).slice(0,3);
+ return {ex:1,em:D.t.split(' ')[0],title:`<div class="chat" style="text-align:start">${prev}<div class="bub r"><small class="fr">${esc(line[0])}</small><div class="fr"><b>${blank}</b></div><small>${esc(line[2])} · ${arT(line[3])}</small></div></div>`,hint:`${D.t.slice(2)} · Fill the blank`,
+  ans:real,opts:sh([real,...pool]),why:`✔ <span class="fr">${esc(line[1])}</span>`};
+}
+function g4(i){ // spelling
+ const x=typeof i=='number'?GSP[i%GSP.length]:pick(GSP);
+ return {type:'type',em:'✍️',title:`${esc(x[0])}<div class="ctyq">${arT(x[2])}</div>`,hint:'Write it in French',art:'',ans:x[1],why:`✔ <span class="fr">${esc(x[1])}</span>`};
+}
+
+/* ================= DATA: WRITE A PARAGRAPH ================= */
+const WJ={...Object.fromEntries(P.map(p=>[p.m,[p.m,p.f,p.ar]])),consultant:['consultant','consultante','consultant'],pharmacien:['pharmacien','pharmacienne','pharmacist'],
+ 'prof de français':['prof de français','prof de français','French teacher'],'prof de sport':['prof de sport','prof de sport','PE teacher']};
+const WL=['arabe','anglais','français','espagnol','allemand','italien','roumain'];
+const WLEN={arabe:'Arabic',anglais:'English',français:'French',espagnol:'Spanish',allemand:'German',italien:'Italian',roumain:'Romanian'};
+const WLK=[['le sport','sport'],['le football','football'],['le tennis','tennis'],['les voyages','travelling'],['la musique classique','classical music'],['les films français','French films'],['la danse','dancing'],["l'informatique",'computers'],['la télé','TV'],["l'école",'school']];
+const WST={'célibataire':['célibataire','célibataire','single'],'marié':['marié','mariée','married'],'divorcé':['divorcé','divorcée','divorced'],'fiancé':['fiancé','fiancée','engaged']};
+const PROF=[
+{n:'Pierre Pons',g:'m',age:45,nat:'FR',city:'Marseille',job:'consultant',st:'marié',kids:3,langs:[],likes:['le tennis','le football','les voyages','la musique classique'],ex:1},
+{n:'Julia Pozzi',g:'f',age:30,nat:'IT',city:'Florence',job:'pharmacien',st:'célibataire',kids:0,langs:[],likes:['les films français','la danse'],dis:["l'informatique",'la télé'],ex:1},
+{n:'Rodolfo Marin',g:'m',age:0,born:'le 1er juillet 1988',nat:'',city:'Guadalajara',from:'Guadalajara',job:'prof de français',st:'célibataire',kids:0,langs:['espagnol','français'],likes:[],ex:1},
+{n:'Amelia Gadei',g:'f',age:0,born:'le 24 février 1978',nat:'',city:'Paris',from:'Berlin',job:'',st:'marié',kids:0,langs:['allemand','français','roumain'],likes:[],ex:1},
+{n:'Caroline Bailly',g:'f',age:28,nat:'',city:'',job:'',st:'',kids:0,langs:[],likes:[],ex:1},
+{n:'Nicolas Lefèvre',g:'m',age:40,nat:'',city:'',job:'prof de sport',st:'marié',kids:0,langs:[],likes:['le sport'],ex:1},
+{n:'Fawaz',g:'m',age:20,nat:'SA',city:'Djeddah',job:'étudiant',st:'célibataire',kids:0,langs:['arabe','anglais'],likes:['le football','les voyages'],me:1}
+];
+const WK={name:['#1f3fbf',"s'appeler",'Name'],age:['#e63946','avoir','Age'],born:['#e63946','être né(e)','Birthday'],nat:['#127a8a','être','Nationality'],job:['#127a8a','être','Job'],st:['#127a8a','être','Married or single'],kids:['#e63946','avoir','Children'],city:['#d99a00','habiter','Lives in'],from:['#d99a00','venir','Comes from'],lang:['#14a05a','parler','Languages'],like:['#14a05a','aimer','Likes'],dis:['#14a05a','détester','Hates']};
+const lst=(a,j=' et ')=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+j+a[a.length-1];
+function wgen(p,me){
+ const g=p.g,c=C.find(x=>x.cc==p.nat),S1=me?'Je':g=='f'?'Elle':'Il',out=[],pl=PLACES.find(x=>x.n==p.city)||{n:p.city,t:'c',en:p.city,ar:''};
+ const add=(k,fr,en,ar)=>out.push({k,fr,en,ar});
+ const nm=esc0(p.n),sub=me?'I':g=='f'?'She':'He';
+ add('name',me?`Je m'appelle ${nm}.`:`${S1} s'appelle ${nm}.`,`${me?'My':g=='f'?'Her':'His'} name is ${nm}.`,`${me?'اسمي':g=='f'?'اسمها':'اسمه'} ${nm}`);
+ if(p.age)add('age',me?`J'ai ${p.age} ans.`:`${S1} a ${p.age} ans.`,`${sub} ${me?'am':'is'} ${p.age} years old.`,`${me?'عمري':g=='f'?'عمرها':'عمره'} ${p.age} سنة`);
+ if(p.born)add('born',`${S1} ${me?'suis':'est'} né${g=='f'?'e':''} ${p.born}.`,`${sub} was born ${p.born.replace('le ','on ')}.`,'تاريخ الميلاد');
+ if(c)add('nat',`${S1} ${me?'suis':'est'} ${g=='f'?c.f:c.m}.`,`${sub} ${me?'am':'is'} from ${c.en}.`,`${me?'أنا':g=='f'?'هي':'هو'} من ${c.ar}`);
+ if(p.job&&WJ[p.job])add('job',`${S1} ${me?'suis':'est'} ${g=='f'?WJ[p.job][1]:WJ[p.job][0]}.`,`${sub} ${me?'am':'is'} a ${WJ[p.job][2]}.`,'المهنة');
+ if(p.st)add('st',`${S1} ${me?'suis':'est'} ${g=='f'?WST[p.st][1]:WST[p.st][0]}.`,`${sub} ${me?'am':'is'} ${WST[p.st][2]}.`,'الحالة الاجتماعية');
+ if(p.kids)add('kids',me?`J'ai ${nw(p.kids)} enfants.`:`${S1} a ${nw(p.kids)} enfants.`,`${sub} ${me?'have':'has'} ${p.kids} children.`,`عنده ${p.kids} أطفال`);
+ if(p.city)add('city',`${me?"J'habite":S1+' habite'} ${pj(pin(pl),pl.n)}.`,`${sub} ${me?'live':'lives'} in ${pl.en}.`,`${me?'أسكن':'يسكن'} في ${pl.ar}`);
+ if(p.from){const f=PLACES.find(x=>x.n==p.from)||{n:p.from,t:'c'};add('from',`${S1} ${me?'viens':'vient'} ${pj(pde(f),f.n)}.`,`${sub} ${me?'come':'comes'} from ${f.en||f.n}.`,'أصله من')}
+ if(p.langs.length)add('lang',`${S1} ${me?'parle':'parle'} ${lst(p.langs)}.`,`${sub} ${me?'speak':'speaks'} ${lst(p.langs.map(l=>WLEN[l]),' and ')}.`,'اللغات');
+ if(p.likes.length)add('like',me?`J'aime ${lst(p.likes)}.`:`${S1} aime ${lst(p.likes)}.`,`${sub} ${me?'like':'likes'} ${lst(p.likes.map(l=>(WLK.find(x=>x[0]==l)||[0,l])[1]),' and ')}.`,'يحب');
+ if(p.dis&&p.dis.length)add('dis',`${S1} ${me?'déteste':'déteste'} ${lst(p.dis)}.`,`${sub} ${me?'hate':'hates'} ${lst(p.dis.map(l=>(WLK.find(x=>x[0]==l)||[0,l])[1]),' and ')}.`,'يكره');
+ return out;
+}
+function esc0(s){return String(s)}
+const WRULES=[
+['Name → s\'appeler',"Je m'appelle … · Il / Elle s'appelle …"],
+['Age → avoir (never être!)',"J'ai 20 ans · Il a 45 ans"],
+['Nationality, job, married → être','Elle est italienne · Il est consultant · Il est marié'],
+['Job: no un / une after être','Il est consultant ✔ · Il est un consultant ✘'],
+['Woman → add e to nationality, job, marié','italienne · pharmacienne · mariée'],
+['City → habiter à · country → en / au','Il habite à Marseille · J\'habite en Arabie saoudite'],
+['Languages: small letter','Je parle arabe et anglais'],
+['aimer + le / la / les','J\'aime le football · Elle aime la danse'],
+['Join two things with et','Il parle espagnol et français']
+];
+
+/* ================= WRITING LAB ================= */
+let WP={i:6,me:1,p:JSON.parse(JSON.stringify(PROF[6]))};
+function wpaint(){
+ const out=wgen(WP.p,WP.me);
+ $('wpar').innerHTML=out.map(s=>`<span class="ws" style="border-color:${WK[s.k][0]}" title="${esc(WK[s.k][2])}">${esc(s.fr)}</span>`).join(' ');
+ $('wen').innerHTML=out.map(s=>esc(s.en)).join(' ');
+}
+function wlab(){
+ const p=WP.p,opt=(arr,v)=>arr.map(([val,lab])=>`<option value="${esc(val)}" ${val==v?'selected':''}>${esc(lab)}</option>`).join('');
+ $('main').innerHTML=`<div class="panel">
+  <div class="tog" style="justify-content:flex-start">${PROF.map((x,i)=>`<button class="ch ${i==WP.i?'on':''}" data-pr="${i}" style="font-size:16px">${x.me?'🙋 Me':esc(x.n)}${x.ex?' ⭐':''}</button>`).join('')}</div>
+  <div class="lab" style="align-items:start">
+   <div class="card">
+    <h3 style="margin:0 0 8px">📇 Profile card ${p.me?'<small style="color:var(--soft)">(sample · change it to you!)</small>':''}</h3>
+    <label>Name <input id="wn" value="${esc(p.n)}" maxlength="30"></label>
+    <label>Man / woman <select id="wg">${opt([['m','♂ Man'],['f','♀ Woman']],p.g)}</select></label>
+    <label>Age <select id="wa">${opt([[0,'—'],...[...Array(50).keys()].map(i=>[i+1,(i+1)+' · '+nw(i+1)])],p.age)}</select></label>
+    <label>Nationality <select id="wnat">${opt([['','—'],...C.map(c=>[c.cc,c.fl+' '+(p.g=='f'?c.f:c.m)])],p.nat)}</select></label>
+    <label>Lives in <select id="wc">${opt([['','—'],...PLACES.map(x=>[x.n,x.full||x.n])],p.city)}</select></label>
+    <label>Job <select id="wj">${opt([['','—'],...Object.keys(WJ).map(k=>[k,p.g=='f'?WJ[k][1]:WJ[k][0]])],p.job)}</select></label>
+    <label>Married? <select id="wst">${opt([['','—'],...Object.keys(WST).map(k=>[k,p.g=='f'?WST[k][1]:WST[k][0]])],p.st)}</select></label>
+    <label>Children <select id="wk">${opt([...Array(6).keys()].map(i=>[i,i?i+' · '+nw(i):'—']),p.kids)}</select></label>
+    <div>Languages: ${WL.map(l=>`<button class="ch ${p.langs.includes(l)?'on':''}" data-wl="${l}" style="font-size:15px">${l}</button>`).join(' ')}</div>
+    <div style="margin-top:6px">Likes: ${WLK.map(l=>`<button class="ch ${p.likes.includes(l[0])?'on':''}" data-wk="${esc(l[0])}" style="font-size:15px">${esc(l[0])}</button>`).join(' ')}</div>
+   </div>
+   <div>
+    <div class="tog" style="justify-content:flex-start"><button class="ch ${WP.me?'on':''}" data-me="1">🙋 Je (me)</button><button class="ch ${!WP.me?'on':''}" data-me="0">👉 Il / Elle (someone)</button><button class="ch" id="wsay">🔊 Listen</button><button class="ch" id="wcopy">📋 Copy</button></div>
+    <div id="wpar" class="wpar fr"></div>
+    <p id="wen" style="color:var(--soft);font-size:15px"></p>
+    <div class="legend">${uniq(Object.values(WK).map(k=>k[0]+'|'+k[1])).map(k=>{const [c,v]=k.split('|');return `<span style="border-color:${c}" class="fr">${esc(v)}</span>`}).join('')}</div>
+    <div class="why"><b>Exam tip:</b> write 6–8 short sentences in this order: name → age → nationality → job → married → lives in → languages → likes.</div>
+   </div>
+  </div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(WRULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ wpaint();
+ const upd=()=>{p.n=$('wn').value||'…';p.g=$('wg').value;p.age=+$('wa').value;p.nat=$('wnat').value;p.city=$('wc').value;p.job=$('wj').value;p.st=$('wst').value;p.kids=+$('wk').value};
+ $('wn').addEventListener('input',()=>{upd();wpaint()});
+ ['wg','wa','wnat','wc','wj','wst','wk'].forEach(id=>$(id).addEventListener('change',()=>{upd();id=='wg'?wlab():wpaint()}));
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.pr!=null){WP.i=+b.dataset.pr;WP.p=JSON.parse(JSON.stringify(PROF[WP.i]));WP.me=PROF[WP.i].me?1:0;wlab()}
+  else if(b.dataset.me!=null){WP.me=+b.dataset.me;wlab()}
+  else if(b.dataset.wl){const l=b.dataset.wl;p.langs=p.langs.includes(l)?p.langs.filter(x=>x!=l):[...p.langs,l];wlab()}
+  else if(b.dataset.wk){const l=b.dataset.wk;p.likes=p.likes.includes(l)?p.likes.filter(x=>x!=l):[...p.likes,l];wlab()}
+  else if(b.id=='wsay')say(wgen(p,WP.me).map(s=>s.fr).join(' '));
+  else if(b.id=='wcopy'){try{navigator.clipboard.writeText(wgen(p,WP.me).map(s=>s.fr).join(' ')).then(()=>{b.textContent='✅ Copied'},()=>{b.textContent='Copy blocked'})}catch(err){b.textContent='Copy blocked'}}
+  else if(b.id=='go1')go('w1')};
+}
+
+/* ================= WRITING QUESTIONS ================= */
+const WSENT=PROF.filter(p=>p.ex).flatMap(p=>wgen(p,0).map(s=>({p,s})));
+function wcard(p){const c=C.find(x=>x.cc==p.nat);return `<div class="mcard"><b>📇 ${esc(p.n)}</b>${p.age?` · Âge : ${p.age} ans`:''}${p.born?` · Né${p.g=='f'?'e':''} ${esc(p.born)}`:''}${c?` · ${c.fl} ${esc(p.g=='f'?c.f:c.m)}`:''}${p.job?` · ${esc(p.g=='f'?WJ[p.job][1]:WJ[p.job][0])}`:''}${p.st?` · ${esc(p.g=='f'?WST[p.st][1]:WST[p.st][0])}`:''}${p.kids?` · ${p.kids} enfants`:''} ${p.city?' · 📍 '+esc(p.city):''}${p.from?` (vient de ${esc(p.from)})`:''}${p.langs.length?` · 🗣️ ${esc(p.langs.join(', '))}`:''}${p.likes.length?` · ❤️ ${esc(p.likes.join(', '))}`:''}${p.dis&&p.dis.length?` · 💔 ${esc(p.dis.join(', '))}`:''}</div>`}
+function wbreak(fr,k){ // make a typical mistake
+ const R=[[/ a (\d+) ans/,' est $1 ans'],[/J'ai (\d+) ans/,'Je suis $1 ans'],[/est (consultant|pharmacien|prof|étudiant|architecte|médecin)/,'est un $1'],[/est (consultante|pharmacienne|étudiante)/,'est une $1'],
+  [/habite à /,'habite en '],[/habite en /,'habite à '],[/italienne/,'italien'],[/française/,'français'],[/allemande/,'allemand'],[/mariée/,'marié'],[/s'appelle/,"s'appele"],[/m'appelle/,"m'appele"],
+  [/parle (\w)/,(m,a)=>'parle '+a.toUpperCase()],[/aime (le|la|les|l') /,'aime '],[/ et /,' , '],[/vient de /,'vient à ']];
+ return uniq(R.filter(([r])=>r.test(fr)).map(([r,t])=>fr.replace(r,t))).filter(x=>x!=fr);
+}
+function w1(i){ // read the card, pick the true sentence
+ const x=typeof i=='number'?WSENT[i%WSENT.length]:pick(WSENT),wr=wbreak(x.s.fr,x.s.k);
+ const others=sh(WSENT.filter(y=>y.p==x.p&&y.s.k!=x.s.k).map(y=>wbreak(y.s.fr)[0]).filter(Boolean));
+ const opts=uniq([x.s.fr,...sh(wr),...others]).slice(0,4);
+ return {ex:1,em:'📇',title:`${wcard(x.p)}<div style="font-size:20px">Which sentence is <u>correct</u>?</div>`,hint:WK[x.s.k][2],ans:x.s.fr,opts:sh(opts),
+  why:`✔ <span class="fr">${esc(x.s.fr)}</span><br>• ${esc(x.s.en)}`};
+}
+function w2(i){ // fix the mistake
+ const x=typeof i=='number'?W2[i%W2.length]:pick(W2),wr=wbreak(x.s.fr,x.s.k);
+ const bad=wr[0],more=wr.slice(1);
+ return {ex:1,em:'🔧',title:`<span class="fr" style="text-decoration:line-through;text-decoration-color:var(--red)">${esc(bad)}</span><div class="ctyq">${esc(x.s.en)}</div>`,hint:'This sentence has a mistake. Pick the correct one.',
+  ans:x.s.fr,opts:sh(uniq([x.s.fr,bad,...more]).slice(0,4)),why:`✔ <span class="fr">${esc(x.s.fr)}</span>`};
+}
+const WVERB=["s'appelle",'a','est','habite','parle','aime','vient','déteste'];
+const dd=a=>a.filter((x,i)=>a.findIndex(y=>y.s.fr==x.s.fr)==i);
+const W2=dd(WSENT.filter(x=>wbreak(x.s.fr).length)),W3=dd(WSENT.filter(x=>WVERB.some(v=>x.s.fr.includes(' '+v+' '))));
+function w3(i){ // which verb?
+ const x=typeof i=='number'?W3[i%W3.length]:pick(W3),fr=x.s.fr;
+ const v=WVERB.find(v=>fr.includes(' '+v+' '));
+ const blank=esc(fr).replace(' '+esc(v)+' ',' <span class="blank">______</span> ');
+ return {ex:1,em:'🧩',title:`<span class="fr">${blank}</span><div class="ctyq">${esc(x.s.en)}</div>`,hint:'Which verb?',ans:v,opts:sh([v,...sh(WVERB.filter(y=>y!=v)).slice(0,3)]),
+  why:`✔ <span class="fr">${esc(fr)}</span><br>• ${esc(WK[x.s.k][2])} → <span class="fr">${esc(WK[x.s.k][1])}</span>`};
+}
+const WTYPE=WSENT.filter(x=>['age','nat','job','city','st','name'].includes(x.s.k)).filter((x,i,a)=>a.findIndex(y=>y.s.fr==x.s.fr)==i);
+function w4(i){ // write the sentence
+ const x=typeof i=='number'?WTYPE[i%WTYPE.length]:pick(WTYPE),words=x.s.fr.replace(/\.$/,'').split(' ');
+ return {type:'type',em:'✍️',title:`${esc(x.s.en)}<div class="ctyq">${arT(x.s.ar)}</div>`,hint:'Write the end of the sentence in French',art:words.slice(0,x.s.k=='name'?2:1).join(' '),ans:words.slice(x.s.k=='name'?2:1).join(' '),
+  why:`✔ <span class="fr">${esc(x.s.fr)}</span>`};
+}
+
+/* ================= NEGATIVE (ne … pas) ================= */
+function negp(v,p){ // v: verb object or 'être'/'avoir'
+ const vb=typeof v=='string'?F[v][p]:cjp(v,p).st+cjp(v,p).en;
+ const ne=/^[aeiouéèêh]/.test(vb)?"n'":'ne ';
+ return {pr:p,ne,vb,full:`${p} ${ne}${vb} pas`};
+}
+
+/* ================= DATA: EXTRAS ================= */
+const MONTHS=[['janvier','January','يناير'],['février','February','فبراير'],['mars','March','مارس'],['avril','April','أبريل'],['mai','May','مايو'],['juin','June','يونيو'],
+ ['juillet','July','يوليو'],['août','August','أغسطس'],['septembre','September','سبتمبر'],['octobre','October','أكتوبر'],['novembre','November','نوفمبر'],['décembre','December','ديسمبر']];
+const ABC=[['A','a'],['B','bé'],['C','cé'],['D','dé'],['E','e'],['F','effe'],['G','gé'],['H','ache'],['I','i'],['J','ji'],['K','ka'],['L','elle'],['M','emme'],['N','enne'],['O','o'],['P','pé'],['Q','ku'],['R','erre'],['S','esse'],['T','té'],['U','u'],['V','vé'],['W','double vé'],['X','iks'],['Y','i grec'],['Z','zède']];
+const XW=[['le cinéma','cinema','السينما','📽️'],['la musique','music','الموسيقى','🎵'],['la mode','fashion','الموضة','👗'],['des acteurs','actors','ممثلين','🎭'],['des photographes','photographers','مصورين','📷'],
+ ['des cameramen','camera operators','مصورين فيديو','🎥'],['des femmes','women','نساء','👩'],['des hommes','men','رجال','👨'],['un film','a film','فيلم','🎬'],['un garçon','a boy','ولد','👦'],
+ ['un mot','a word','كلمة','🔤'],['un / une camarade de classe','a classmate','زميل / زميلة','🧑‍🤝‍🧑'],['une petite annonce','a small ad','إعلان صغير','📰'],['téléphoner','to call','يتصل','📞'],['un rendez-vous','an appointment','موعد','📅']];
+const XDATES=[['Il est né le 1er juillet 1988.','1er','juillet','He was born on 1 July 1988.'],['Elle est née le 24 février 1978.','24','février','She was born on 24 February 1978.'],['Téléphoner le 24 mai.','24','mai','Call on 24 May.']];
+const SPELL=[['S. A. F. I.','Safi',['Safy','Sufi','Savi']],['B, A, I, 2 L, Y','Bailly',['Baily','Bailli','Baylly']],['L. E. F. E. V. R. E.','Lefevre',['Lefèbre','Lefèvres','Lefeuvre']],['P. O. Z. Z. I.','Pozzi',['Pozi','Possi','Pozzy']],['G. A. D. E. I.','Gadei',['Gadey','Gaday','Kadei']]];
+const XRULES=[
+['on = we (casual) / people → verb like il','On habite à Djeddah · On est étudiants'],
+['Negative: ne + verb + pas','Je ne travaille pas · Ils ne parlent pas chinois'],
+["Before a vowel or h: ne → n'","Je n'habite pas à Riyad · Il n'est pas marié"],
+['Speaking fast, French people drop ne','Je (ne) travaille pas → Je travaille pas'],
+['Date: le + number + month (+ year)','le 24 février 1978 · the 1st = le 1er (premier)'],
+['Months: small letter','en juillet · le 24 mai'],
+['Spelling: 2 L = double L','Bailly = B, A, I, 2 L, Y'],
+['Spell your name: Vous pouvez épeler ?',"Oui, c'est S. A. F. I."]
+];
+
+/* ================= EXTRAS LAB ================= */
+let X={v:0,p:'je',neg:1,ab:'A'};
+const XV=()=>[{i:'être'},{i:'avoir'},...V];
+function xlab(){
+ const vs=XV(),v=vs[X.v],isEA=X.v<2,pos=isEA?conj(X.p,v.i):fullc(v,X.p),ng=negp(isEA?v.i:v,X.p);
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage">
+   <div class="sent">➖ Negative machine</div>
+   <div class="word fr" style="font-size:clamp(26px,6vw,40px)">${X.neg?`${esc(ng.pr)} <i>${esc(ng.ne.trim())}</i>${ng.ne.endsWith("'")?'':' '}${esc(ng.vb)} <i>pas</i>`:esc(pos)}</div>
+   <div class="sent">${X.neg?'not · مو / ما':'yes · نعم'}</div>
+   <div class="tog"><button data-ng="0" class="${!X.neg?'on':''}">✅ Positive</button><button data-ng="1" class="${X.neg?'on':''}">➖ Negative</button><button id="spk">🔊 Listen</button></div>
+   <div class="tog">${PR.map(p=>`<button data-p="${p}" class="fr ${X.p==p?'on':''}">${p}</button>`).join('')}</div>
+   <div class="tog">${vs.map((q,i)=>`<button data-xv="${i}" class="fr ${X.v==i?'on':''}" style="font-size:15px">${esc(q.i)}</button>`).join('')}</div>
+  </div>
+  <div class="def">
+   <h2 style="margin:0;font-size:28px;line-height:1.1"><span class="fr">on</span> = we (casual) · ${arT('إحنا (عامية)')}</h2>
+   <p class="fr">On habite à Djeddah. = Nous habitons à Djeddah.</p>
+   <div class="why"><b>on</b> takes the same verb as <span class="fr">il / elle</span>: <span class="fr">il habite · on habite · on est · on a</span></div>
+   <h3 style="margin:14px 0 4px">📅 Months <span class="fr" style="font-weight:400">(les mois)</span></h3>
+   <div class="tog" style="justify-content:flex-start">${MONTHS.map((m,i)=>`<button class="ch fr" data-mo="${i}" style="font-size:15px" title="${esc(m[1])}">${i+1} · ${esc(m[0])}</button>`).join('')}</div>
+   <p class="fr" style="margin:6px 0">Il est né <b>le 1er juillet</b> 1988 · Elle est née <b>le 24 février</b> 1978</p>
+  </div></div>
+  <h3 style="margin-bottom:6px">🔤 The alphabet — tap to hear</h3>
+  <div class="ngrid">${ABC.map(a=>`<button data-ab="${a[0]}" class="${X.ab==a[0]?'on':''}"><b>${a[0]}</b><small class="fr">${esc(a[1])}</small></button>`).join('')}</div>
+  <p class="fr" style="color:var(--soft)">— Vous pouvez épeler votre nom ? — Oui, c'est S. A. F. I. · B, A, I, <b>2 L</b>, Y = Bailly</p>
+  <h3 style="margin-bottom:6px">📰 Words from the ad (Adèle Productions)</h3>
+  <div class="grid">${XW.map((w,i)=>`<button class="pc" data-xw="${i}"><span class="em">${w[3]}</span><span class="fr"><b>${esc(w[0])}</b></span><br><small>${esc(w[1])}</small><br>${arT(w[2])}</button>`).join('')}</div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(XRULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const sp=()=>{const vs2=XV(),v2=vs2[X.v],ea=X.v<2;say(X.neg?negp(ea?v2.i:v2,X.p).full:(ea?conj(X.p,v2.i):fullc(v2,X.p)))};
+  if(b.dataset.ng!=null){X.neg=+b.dataset.ng;xlab();sp()}
+  else if(b.dataset.p){X.p=b.dataset.p;xlab();sp()}
+  else if(b.dataset.xv!=null){X.v=+b.dataset.xv;xlab();sp()}
+  else if(b.dataset.mo!=null)say(MONTHS[+b.dataset.mo][0]);
+  else if(b.dataset.ab){X.ab=b.dataset.ab;xlab();say(ABC.find(a=>a[0]==X.ab)[1])}
+  else if(b.dataset.xw!=null)say(XW[+b.dataset.xw][0]);
+  else if(b.id=='spk')sp();else if(b.id=='go1')go('x1')};
+}
+
+/* ================= EXTRAS QUESTIONS ================= */
+const XNEG=[...[['travailler','je'],['habiter','elle'],['parler','nous'],['aimer','il'],['manger','vous'],["s'appeler",'je'],['habiter','je'],['travailler','ils'],['aimer','on']].map(([v,p])=>[V.find(x=>x.i==v),p]),
+ ...[['être','il'],['avoir','je'],['être','nous'],['avoir','elle'],['être','je'],['avoir','on']]];
+const XON=['habiter','parler','travailler','aimer','manger','commencer'].map(v=>V.find(x=>x.i==v));
+function x1(i){ // on & negative
+ const pool=[...XNEG.map(x=>['n',x]),...XON.map(v=>['o',v]),['o','être'],['o','avoir']];
+ const [t,x]=typeof i=='number'?pool[i%pool.length]:pick(pool);
+ if(t=='o'){const ea=typeof x=='string',right=ea?F[x].on:vb(x,'on'),wrong=uniq(ea?[F[x].nous,F[x].ils,F[x].je]:[vb(x,'nous'),vb(x,'ils'),vb(x,'tu')]).filter(y=>y!=right);
+  return {em:'👥',title:`<span class="fr">on ______</span><div class="ctyq"><span class="fr">(${esc(ea?x:x.i)})</span> · ${arT('إحنا')}</div>`,hint:'on = like il / elle',ans:right,opts:sh([right,...wrong.slice(0,3)]),
+   why:`✔ <span class="fr">on ${esc(right)}</span><br>• on takes the same verb as il / elle`}}
+ const [v,p]=x,ea=typeof v=='string',ng=negp(v,p),right=`${ng.ne}${ng.vb} pas`.replace("' ","'");
+ const wrong=uniq([`ne ${ng.vb} pas`,`n'${ng.vb} pas`,`${ng.vb} ne pas`,`ne pas ${ng.vb}`,`${ng.vb} pas ne`]).filter(y=>y!=right&&!/n'[^aeiouéèêh]/.test(y));
+ return {ex:/travaill|habit/.test(ng.vb)?1:0,em:'➖',title:`<span class="fr">${esc(cap(p))} ______ .</span><div class="ctyq">Make it negative: <span class="fr">${esc(ea?conj(p,v):fullc(v,p))}</span></div>`,hint:'ne + verb + pas',
+  ans:right,opts:sh([right,...sh(wrong).slice(0,3)]),why:`✔ <span class="fr">${esc(cap(ng.full))}</span>${ng.ne=="n'"?"<br>• vowel or h → n'":''}`};
+}
+function x2(i){ // months & dates
+ const pool=[...MONTHS.map((m,k)=>['m',k]),...XDATES.map((d,k)=>['d',k])];
+ const [t,k]=typeof i=='number'?pool[i%pool.length]:pick(pool);
+ if(t=='d'){const d=XDATES[k],right=d[2],wrong=sh(MONTHS.map(m=>m[0]).filter(m=>m!=right)).slice(0,3);
+  return {ex:1,em:'📅',title:`<span class="fr">${esc(d[0]).replace(esc(d[2]),'<span class="blank">______</span>')}</span><div class="ctyq">${esc(d[3])}</div>`,hint:'Which month?',ans:right,opts:sh([right,...wrong]),why:`✔ <span class="fr">${esc(d[0])}</span>`}}
+ const m=MONTHS[k],wrong=sh(MONTHS.filter(x=>x!=m)).slice(0,3);
+ return {em:'📅',title:`${esc(m[1])}<div class="ctyq">${arT(m[2])} · ${k+1}</div>`,hint:'Pick the French month',ans:m[0],opts:sh([m,...wrong].map(x=>x[0])),why:`✔ ${esc(m[1])} = <span class="fr">${esc(m[0])}</span>`};
+}
+function x3(i){ // alphabet & spelling names
+ const pool=[...SPELL.map((s,k)=>['s',k]),...ABC.map((a,k)=>['a',k])];
+ const [t,k]=typeof i=='number'?pool[(i*3)%pool.length]:pick(pool);
+ if(t=='s'){const s=SPELL[k];return {ex:k<3?1:0,em:'🔠',title:`<span class="fr">« ${esc(s[0])} »</span>`,hint:'Which name is it?',ans:s[1],opts:sh([s[1],...s[2]]),speak:s[0].replace('2 L','deux L'),
+  why:`✔ <span class="fr">${esc(s[0])} = ${esc(s[1])}</span>${s[0].includes('2 L')?'<br>• 2 L = double L':''}`}}
+ const a=ABC[k],wrong=sh(ABC.filter(x=>x!=a)).slice(0,3);
+ return {em:'👂',title:`Listen 🔊 — which letter?`,hint:'Press 🔊 Play to hear it again',ans:a[0],opts:sh([a,...wrong].map(x=>x[0])),speak:a[1],
+  why:`✔ <span class="fr">${a[0]} = « ${esc(a[1])} »</span>`};
+}
+function x4(i){ // ad words
+ const w=typeof i=='number'?XW[i%XW.length]:pick(XW),wrong=sh(XW.filter(x=>x!=w)).slice(0,3);
+ return {ex:1,em:w[3],title:`<span class="fr">${esc(w[0])}</span>`,hint:'What does it mean?',ans:w[1]+' · '+w[2],opts:sh([w,...wrong].map(x=>x[1]+' · '+x[2])),why:`✔ <span class="fr">${esc(w[0])}</span> = ${esc(w[1])} · ${arT(w[2])}`};
+}
+
+/* ================= ENGINE ================= */
+let G,timer;
+function start(id){
+ const t=topicOf(id),items=TOP[t].items;
+ if(id.endsWith('boss')){
+  G={id,t,boss:1,score:0,lives:3,time:60,combo:0,q:null,miss:[],n:0};nextQ();
+  timer=setInterval(()=>{if(G.paused)return;G.time--;const e=$('tm');if(e)e.textContent=G.time;const b=$('tb');if(b)b.style.width=Math.min(100,G.time/60*100)+'%';if(G.time<=0)end()},1000);return}
+ const n=id=='r3'||id=='a3'||id=='p3'?12:t!='jobs'?10:id=='l3'?10:9;
+ const idx=k=>[...Array(k).keys()];
+ const list=t=='ext'?sh(idx(id=='x1'?XNEG.length+XON.length+2:id=='x2'?MONTHS.length+XDATES.length:id=='x3'?SPELL.length+ABC.length:XW.length)).slice(0,10):t=='wr'?(id=='w4'?sh(idx(WTYPE.length)).slice(0,10):id=='w2'?sh(idx(W2.length)).slice(0,10):id=='w3'?sh(idx(W3.length)).slice(0,10):sh(idx(WSENT.length)).slice(0,10)):t=='greet'?(id=='g1'?sh(idx(GP.length)).slice(0,10):id=='g2'?sh(idx(G2.length)).slice(0,10):id=='g3'?sh(idx(G3.length)).slice(0,10):sh(idx(GSP.length)).slice(0,10)):t=='prep'?(id=='p3'?sh(idx(PS.length)).slice(0,12):sh(idx(PLACES.length)).slice(0,10)):t=='art'?(id=='a3'?sh(idx(APL.length)).slice(0,12):id=='a1'?sh(idx(AW.length)).slice(0,10):sh(idx(ACOMBO.length)).slice(0,10)):t=='fam'?(id=='f2'?sh(idx(FS.length)).slice(0,10):id=='f1'?sh(idx(FQ1.length)).slice(0,10):sh(idx(FQ3.length)).slice(0,10)):t=='num'?(id=='u3'?sh([...sh(idx(SN.length).filter(i=>SN[i].ex)).slice(0,7),...sh(idx(SN.length).filter(i=>!SN[i].ex)).slice(0,3)]):sh([...sh(idx(51).filter(x=>CONF[x]||x%10==1||(x>16&&x<20))).slice(0,6),...sh(idx(51)).slice(0,10)]).filter((x,i,a)=>a.indexOf(x)==i).slice(0,10)):t=='er'?(id=='r3'?idx(STORY.length):id=='r2'?sh([...sh(idx(RB.length).filter(i=>RB[i].ex)).slice(0,7),...sh(idx(RB.length).filter(i=>!RB[i].ex)).slice(0,3)]):sh(idx(RCOMBO.length)).slice(0,10)):t=='ea'?(id=='e2'?sh(idx(WHOM.length)).slice(0,10):id=='e3'?sh([...sh(idx(SB.length).filter(i=>SB[i].ex)).slice(0,7),...sh(idx(SB.length).filter(i=>!SB[i].ex)).slice(0,3)]):sh(idx(COMBO.length)).slice(0,10)):t=='nat'?sh([...sh(C.filter(x=>x.star)).slice(0,6),...sh(C.filter(x=>!x.star)).slice(0,n-6)]):sh(items).concat(sh(items)).slice(0,n);
+ G={id,t,list,i:0,right:0,q:null,miss:[]};nextQ();
+}
+function nextQ(){
+ G.locked=0;G.paused=0;G.hinted=0;
+ if(G.boss){
+  G.n++;const lv=G.n<=3?[1,2]:G.n<=8?[1,2,3,4]:[2,3,4,4],pre=PRE[G.t],items=TOP[G.t].items;
+  let p,g=0;do{p=G.t=='nat'&&Math.random()<.6?pick(items.filter(x=>x.star)):pick(items)}while(G.last==p&&++g<20);G.last=p;
+  G.seenQ=G.seenQ||new Set();let tries=0;
+  do{const m=pre+pick(lv);G.q=MK[m](G.t=='ea'||G.t=='er'||G.t=='num'||G.t=='fam'||G.t=='art'||G.t=='prep'||G.t=='greet'||G.t=='wr'||G.t=='ext'?undefined:p)}while(G.seenQ.has(G.q.title+G.q.ans)&&++tries<15);
+  G.seenQ.add(G.q.title+G.q.ans);
+ }else{if(G.i>=G.list.length)return end();G.seenQ=G.seenQ||new Set();let tr=0;do{G.q=MK[G.id](G.list[G.i])}while(G.seenQ.has(G.q.title+G.q.ans)&&++tr<15);G.seenQ.add(G.q.title+G.q.ans)}
+ draw();
+}
+function draw(){
+ const q=G.q,mult=G.boss?1+Math.floor(G.combo/3):1,lv=Math.max(0,G.lives);
+ const top=G.boss?`<span>⏱️ <b id="tm">${G.time}</b> s</span><span>${'❤️'.repeat(lv)}${'🖤'.repeat(3-lv)}</span><span>🔥 Combo ×${mult}</span><span>Points: ${G.score}</span>`
+  :`<span>Question ${G.i+1} / ${G.list.length}</span><span>Correct: ${G.right}</span>`;
+ const pct=G.boss?Math.min(100,G.time/60*100):G.i/G.list.length*100;
+ const body=q.type=='type'
+  ?`<div class="typ"><div class="fr tw"><span>${esc(q.art)}</span><input id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" dir="ltr" placeholder="......"></div>
+    <div class="acc"><span>French letters:</span>${['é','è','ê','ç','œ'].map(c=>`<button data-c="${c}" class="ch fr">${c}</button>`).join('')}<button id="hb" class="ch">💡 Hint</button></div>
+    <div id="hint" class="fr hintx"></div><button class="next" id="chk">Check ✔</button></div>`
+  :`<div class="opts">${q.opts.map(o=>`<button data-o="${esc(o)}" class="fr">${esc(o)}</button>`).join('')}</div>`;
+ $('main').innerHTML=`<div class="panel q">
+  <div class="top">${top}</div><div class="bar"><div id="tb" style="width:${pct}%;${G.boss&&G.time<=15?'background:#f4a300':''}"></div></div>
+  ${q.ex?'<div class="exb">⭐ From the slides</div>':''}<div class="em flag">${q.em}</div>${q.speak?'<button class="ch" id="play">🔊 Play</button>':''}${q.sub?`<div class="ctyq">${q.star?"⭐ ":""}${arT(q.sub)}</div>`:""}<h2>${q.title}</h2><div class="hint fr">${esc(q.hint)}</div>${body}<div class="fb" id="fb"></div>${/4$/.test(G.id)?`<button class="next" id="skip" style="background:var(--soft)">⏭ Skip to Boss</button>`:""}</div>`;
+ if(q.speak)setTimeout(()=>say(q.speak),300);
+ const ti=$('ti');
+ if(ti){ti.focus();ti.addEventListener('keydown',e=>{if(e.key=='Enter'){e.preventDefault();G.locked?($('nx')&&$('nx').click()):check()}})}
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.o!=null&&!G.locked)choose(b);
+  else if(b.dataset.c&&!G.locked){const s=ti.selectionStart??ti.value.length;ti.value=ti.value.slice(0,s)+b.dataset.c+ti.value.slice(ti.selectionEnd??s);ti.focus();ti.setSelectionRange(s+1,s+1)}
+  else if(b.id=='hb'&&!G.locked){G.hinted=1;const w=q.ans;$('hint').textContent=w.slice(0,2)+' _'.repeat(Math.max(0,w.length-2))+`  (${w.length} letters)`}
+  else if(b.id=='chk'&&!G.locked)check();
+  else if(b.id=='play')say(q.speak);
+  else if(b.id=='nx')nextQ();
+  else if(b.id=='skip')go(PRE[G.t]=='l'?'boss':PRE[G.t]+'boss')};
+}
+function choose(b){
+ const q=G.q,ok=b.dataset.o==q.ans;
+ document.querySelectorAll('.opts button').forEach(x=>{if(x.dataset.o==q.ans)x.classList.add('right')});
+ b.classList.add(ok?'pop':'wrong');if(!ok)b.classList.add('shake');
+ result(ok,'');
+}
+function check(){
+ const ti=$('ti'),v=norm(ti.value),r=norm(G.q.ans);if(!v)return;
+ const hy=x=>strip(x).replace(/œ/g,'oe').replace(/-/g,' ').replace(/ et /g,' et ');const alt=G.q.alt&&G.q.alt.map(norm);const exact=v==r||(alt&&alt.includes(v)),close=!exact&&hy(v)==hy(r);
+ ti.disabled=true;ti.classList.add(exact||close?'okk':'bad');
+ result(exact||close,close?`⚠️ Good, but check the accents / dash: <span class="fr">${esc(G.q.ans)}</span> (half points)`:(!exact?`You wrote: <span class="fr">${esc(ti.value)}</span>`:''),close);
+}
+function result(ok,note,half){
+ G.locked=1;G.paused=1;
+ const q=G.q,fb=$('fb'),full=(q.art?q.art+' ':'')+q.ans;
+ if(ok){
+  S.streak++;S.best=Math.max(S.best,S.streak);
+  let gain=10+Math.min(S.streak,10)*2;
+  if(G.boss){G.combo++;gain=10*(1+Math.floor(G.combo/3));G.time+=3}
+  if(half||G.hinted)gain=Math.ceil(gain/2);
+  S.xp+=gain;if(G.boss)G.score+=gain;else G.right++;
+  fb.className='fb show good';fb.innerHTML=`<b>${pick(['Great! 🔥','Bravo! 🎉','Très bien! 👏','Nice! 💪'])}</b> +${gain} XP${G.boss?' · ⏱️ +3 s':''}${G.hinted?' (you used a hint)':''}<br>${note?note+'<br>':''}${q.why}`;
+  say(full);
+ }else{
+  S.streak=0;G.miss.push(full);if(G.boss){G.lives--;G.combo=0}
+  fb.className='fb show bad';fb.innerHTML=`<b>Almost! The answer is:</b> <span class="fr">${esc(full)}</span><br>${note?note+'<br>':''}${q.why}`;
+  say(full);
+ }
+ save();hud();
+ if(!G.boss)G.i++;
+ if(G.boss&&G.lives<=0){clearInterval(timer);setTimeout(end,1800);return}
+ if(G.boss&&ok&&!note){setTimeout(nextQ,900);return}
+ fb.insertAdjacentHTML('beforeend','<br><button class="next" id="nx">Next →</button>');$('nx').focus();
+}
+function end(){
+ clearInterval(timer);
+ let stars,msg,pass;const bk={jobs:'bossBest',nat:'nbossBest',ea:'ebossBest',er:'rbossBest',num:'ubossBest',fam:'fbossBest',art:'abossBest',prep:'pbossBest',greet:'gbossBest',wr:'wbossBest',ext:'xbossBest'}[G.t];
+ if(G.boss){
+  const hs=Math.max(S[bk]||0,G.score);S[bk]=hs;pass=G.score>=200;
+  stars=G.score>=400?'⭐⭐⭐':G.score>=200?'⭐⭐':'⭐';
+  msg=`You got <b>${G.score}</b> points · Your best: ${hs}<br>${G.lives<=0?'No more hearts 💔':'Time is up ⏱️'} · ${pass?'You are ready for the final 💪':'Get 200 points for two stars'}`;
+ }else{
+  const r=G.right/G.list.length;pass=r>=.7;
+  stars=r==1?'⭐⭐⭐':r>=.7?'⭐⭐':'⭐';
+  msg=`You got <b>${G.right}</b> of ${G.list.length}<br>${pass?'Next level is open 🔓':'You need 70% to open the next level. Try again!'}`;
+ }
+ const miss=uniq(G.miss);
+ if(pass)S.done[G.id]=1;save();nav();
+ const LV=TOP[G.t].lv,i=LV.findIndex(l=>l.id==G.id),nx=LV[i+1],labId=LV[0].id;
+ $('main').innerHTML=`<div class="panel end"><div class="stars pop">${stars}</div><h2 style="font-size:34px;margin:6px 0">${pass?'Bravo! 🎉':'Courage! 💪'}</h2><p>${msg}</p>
+ ${miss.length?`<div class="miss"><b>Study these again (you got them wrong):</b><div>${miss.map(m=>`<button class="ch fr" data-s="${esc(m)}">🔊 ${esc(m)}</button>`).join('')}</div></div>`:'<p>No mistakes 👌</p>'}
+ <button class="next" id="again">🔁 Play again</button> ${pass&&nx?`<button class="next" id="nxl" style="background:var(--red)">${nx.name} →</button>`:''}
+ <button class="next" id="tolab" style="background:var(--soft)">🧪 Go to the Lab</button></div>`;
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.s)say(b.dataset.s);else if(b.id=='again')go(G.id);else if(b.id=='nxl')go(nx.id);else if(b.id=='tolab')go(labId)};
+}
+hud();nav();({nlab,elab,rlab,ulab,flab,alab,plab,glab,wlab,xlab,lab})[cur]();
+}
+</script>
+</body>
+</html>
