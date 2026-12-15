@@ -426,6 +426,8 @@ const PRAR={je:'أنا',tu:'أنت',il:'هو',elle:'هي',on:'إحنا (عامي
 const PREN={je:'I',tu:'you (one friend)',il:'he',elle:'she',on:'we (casual) / people',nous:'we',vous:'you (many / polite)',ils:'they (men or mixed)',elles:'they (only women)'};
 const F={'être':{je:'suis',tu:'es',il:'est',elle:'est',on:'est',nous:'sommes',vous:'êtes',ils:'sont',elles:'sont'},
  avoir:{je:'ai',tu:'as',il:'a',elle:'a',on:'a',nous:'avons',vous:'avez',ils:'ont',elles:'ont'}};
+const ENG={'être':{je:'I am',tu:'you are (one friend)',il:'he is',elle:'she is',on:'we are (casual)',nous:'we are',vous:'you are (many / polite)',ils:'they are (men or mixed)',elles:'they are (only women)'},
+ avoir:{je:'I have',tu:'you have (one friend)',il:'he has',elle:'she has',on:'we have (casual)',nous:'we have',vous:'you have (many / polite)',ils:'they have (men or mixed)',elles:'they have (only women)'}};
 const conj=(p,v)=>v=='avoir'&&p=='je'?"j'ai":p+' '+F[v][p];
 const cap=s=>s[0].toUpperCase()+s.slice(1);
 const LEX={'être':{je:["Je suis étudiant.","I am a student.","أنا طالب"],tu:["Tu es saoudien ?","Are you Saudi?","أنت سعودي؟"],il:["Il est médecin.","He is a doctor.","هو طبيب"],elle:["Elle est française.","She is French.","هي فرنسية"],on:["On est étudiants.","We are students.","إحنا طلاب"],nous:["Nous sommes profs.","We are teachers.","نحن معلمين"],vous:["Vous êtes mariés ?","Are you married?","أنتم متزوجين؟"],ils:["Ils sont allemands.","They are German.","هم ألمان"],elles:["Elles sont étudiantes.","They are students.","هنّ طالبات"]},
@@ -474,7 +476,7 @@ function elab(){
   </div>
   <div class="def">
    <h2 style="margin:0;font-size:30px;line-height:1.1"><span class="fr">${E.v}</span> = ${E.v=='être'?'to be · يكون':'to have · يملك / عنده'}</h2>
-   <table class="ct">${PR.map(p=>`<tr class="${p==E.p?'on':''}"><td class="fr">${esc(conj(p,E.v))}</td><td>${esc(PREN[p])}</td><td>${arT(PRAR[p])}</td></tr>`).join('')}</table>
+   <table class="ct">${PR.map(p=>`<tr class="${p==E.p?'on':''}"><td class="fr">${esc(conj(p,E.v))}</td><td>${esc(ENG[E.v][p])}</td><td>${arT(PRAR[p])}</td></tr>`).join('')}</table>
    <div class="why"><b>Who is it? Press a name 👇</b><div class="tog" style="justify-content:flex-start">${WHOM.slice(0,6).map((w,i)=>`<button data-w="${i}" class="ch fr ${E.w==i?'on':''}" style="font-size:16px">${esc(w[0])}</button>`).join('')}</div></div>
   </div></div>
   <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(ERULES)}
@@ -492,7 +494,7 @@ const COMBO=['être','avoir'].flatMap(v=>PR.map(p=>[v,p]));
 function e1(i){ // pick the form
  const [v,p]=typeof i=='number'?COMBO[i%COMBO.length]:pick(COMBO),right=conj(p,v);
  const pool=uniq(Object.values(F[v]).map(f=>v=='avoir'&&p=='je'?(/^[aeiou]/.test(f)?"j'"+f:'je '+f):p+' '+f).concat(p=='je'&&v=='avoir'?['je ai']:[])).filter(x=>x!=right);
- return {em:v=='être'?'🪪':'🎒',title:`<span class="fr">${p} + ${v}</span><div class="ctyq">${arT(PRAR[p])}</div>`,hint:`${PREN[p]} · ${v=='être'?'to be':'to have'}`,
+ return {em:v=='être'?'🪪':'🎒',title:`<span class="fr">${p} + ${v}</span><div class="ctyq">${arT(PRAR[p])}</div>`,hint:`${ENG[v][p]}`,
   ans:right,opts:sh([right,...sh(pool).slice(0,3)]),why:`✔ <span class="fr">${esc(right)}</span> · ${esc(LEX[v][p][0])} = ${esc(LEX[v][p][1])}`};
 }
 function e2(i){ // who is it -> pronoun
@@ -512,7 +514,7 @@ function e3(x){ // être or avoir in a sentence
 }
 function e4(i){ // spelling
  const [v,p]=typeof i=='number'?COMBO[i%COMBO.length]:pick(COMBO),f=F[v][p],a=v=='avoir'&&p=='je'?"J'":cap(p);
- return {type:'type',em:v=='être'?'🪪':'🎒',title:`${v=='être'?'to be':'to have'} · <span class="fr">(${v})</span><div class="ctyq">${arT(PRAR[p])}</div>`,hint:`Write the verb for "${p}"`,art:a,ans:f,
+ return {type:'type',em:v=='être'?'🪪':'🎒',title:`${v=='être'?'to be':'to have'} · <span class="fr">(${v})</span><div class="ctyq">${arT(PRAR[p])}</div>`,hint:`${ENG[v][p]} → write the verb`,art:a,ans:f,
   why:`✔ <span class="fr">${esc(a)}${a.endsWith("'")?'':' '}${esc(f)}</span> · ${esc(LEX[v][p][0])} = ${esc(LEX[v][p][1])}`};
 }
 
