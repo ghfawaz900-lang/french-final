@@ -879,9 +879,9 @@ const AW=[
 ['chemise','f','shirt','قميص','👔'],['école','f','school','مدرسة','🏫'],['université','f','university','جامعة','🎓'],['classe','f','class','فصل','🧑‍🏫'],
 ['copie','f','copy / notebook','ورقة / نسخة','📄'],['affiche','f','poster','ملصق','🖼️'],['annonce','f','announcement','إعلان','📢'],['tablette','f','tablet','آيباد','📲'],['tasse','f','cup','فنجان','☕']
 ].map(([w,g,en,ar,e])=>({w,g,en,ar,e}));
-const trick=x=>x&&x.w&&((x.g=='m'&&/e$/.test(x.w))||(x.g=='f'&&!/[eé]$/.test(x.w)));
-const trickMsg=x=>x.g=='m'?`⚠️ Tricky! "${x.w}" ends in -e, but it is a MAN word → le / un`:`⚠️ Tricky! "${x.w}" has no -e at the end, but it is a WOMAN word → la / une`;
-const trickAr=x=>x.g=='m'?'⚠️ انتبه! تنتهي بـ e بس هي مذكر':'⚠️ انتبه! ما تنتهي بـ e بس هي مؤنث';
+const trick=x=>x&&x.w&&((x.g=='m'&&/[eé]$/.test(x.w))||(x.g=='f'&&!/[eé]$/.test(x.w)));
+const trickMsg=x=>x.g=='m'?`⚠️ Tricky! "${x.w}" ends in -${x.w.slice(-1)}, but it is a MAN word → le / un`:`⚠️ Tricky! "${x.w}" has no -e at the end, but it is a WOMAN word → la / une`;
+const trickAr=x=>x.g=='m'?`⚠️ انتبه! تنتهي بـ ${x.w.slice(-1)} بس هي مذكر`:'⚠️ انتبه! ما تنتهي بـ e بس هي مؤنث';
 const PLX={tableau:'tableaux',chapeau:'chapeaux',gâteau:'gâteaux',hôpital:'hôpitaux',animal:'animaux'};
 const apl=w=>PLX[w]||(/[sx]$/.test(w)?w:w+'s');
 const DEF=(x,n)=>n=='p'?'les':vow(x.w)?"l'":x.g=='f'?'la':'le';
@@ -900,7 +900,7 @@ const ARULES=[
 ['Many → les / des + add s','les livres · des voitures'],
 ['-eau → -eaux · -al → -aux','tableaux · chapeaux · gâteaux · hôpitaux · animaux'],
 ['Ends in s already → no new s','le fils → les fils'],
-['⚠️ -e does NOT always mean woman!','le vase · le livre · l\'arbre · le téléphone · le dictionnaire · l\'exercice · l\'immeuble'],
+['⚠️ -e / -é does NOT always mean woman!','le vase · le livre · l\'arbre · le téléphone · le dictionnaire · l\'exercice · l\'immeuble · le café · le thé · le canapé'],
 ['⚠️ No -e can still be a woman word','la maison · la fleur']
 ];
 
