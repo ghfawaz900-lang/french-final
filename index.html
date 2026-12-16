@@ -284,12 +284,14 @@ wr:{name:'✍️ Paragraph',h1:'Se présenter ✍️ — Write a paragraph',item
  {id:'wlab',name:'🧪 Paragraph maker'},{id:'w1',name:'1 · Read the card'},{id:'w2',name:'2 · Fix the mistake'},{id:'w3',name:'3 · Which verb?'},{id:'w4',name:'4 · ✍️ Write it'},{id:'wboss',name:'👑 Boss'}]},
 ext:{name:'➕ Extras',h1:'Extras ➕ — on, ne…pas, months, alphabet',items:Array.from({length:30},(_,i)=>i),lv:[
  {id:'xlab',name:'🧪 Lab'},{id:'x1',name:'1 · on & ne…pas'},{id:'x2',name:'2 · Months & dates'},{id:'x3',name:'3 · Alphabet'},{id:'x4',name:'4 · Ad words'},{id:'xboss',name:'👑 Boss'}]},
+app:{name:"🏷️ s'appeler",h1:"S'appeler 🏷️ — Say your name",items:Array.from({length:30},(_,i)=>i),lv:[
+ {id:'mlab',name:'🧪 Lab'},{id:'m1',name:'1 · Pick the form'},{id:'m2',name:'2 · Fix the mistake'},{id:'m3',name:'3 · Questions & slides'},{id:'m4',name:'4 · ✍️ Spelling'},{id:'mboss',name:'👑 Boss'}]},
 nat:{name:'🌍 Nationalities',h1:'Les nationalités 🌍 — Nationalities',items:C,lv:[
  {id:'nlab',name:'🧪 Lab'},{id:'n1',name:'1 · Which one?'},{id:'n2',name:'2 · Change it'},{id:'n3',name:'3 · Make a sentence'},{id:'n4',name:'4 · ✍️ Spelling'},{id:'nboss',name:'👑 Boss'}]}
 };
-let cur={nat:'nlab',ea:'elab',er:'rlab',num:'ulab',fam:'flab',art:'alab',prep:'plab',greet:'glab',wr:'wlab',ext:'xlab'}[S.topic]||'lab';
-const topicOf=id=>id[0]=='n'?'nat':id[0]=='e'?'ea':id[0]=='r'?'er':id[0]=='u'?'num':id[0]=='f'?'fam':id[0]=='a'?'art':id[0]=='p'?'prep':id[0]=='g'?'greet':id[0]=='w'?'wr':id[0]=='x'?'ext':'jobs';
-const PRE={jobs:'l',nat:'n',ea:'e',er:'r',num:'u',fam:'f',art:'a',prep:'p',greet:'g',wr:'w',ext:'x'};
+let cur={nat:'nlab',ea:'elab',er:'rlab',num:'ulab',fam:'flab',art:'alab',prep:'plab',greet:'glab',wr:'wlab',ext:'xlab',app:'mlab'}[S.topic]||'lab';
+const topicOf=id=>id[0]=='n'?'nat':id[0]=='e'?'ea':id[0]=='r'?'er':id[0]=='u'?'num':id[0]=='f'?'fam':id[0]=='a'?'art':id[0]=='p'?'prep':id[0]=='g'?'greet':id[0]=='w'?'wr':id[0]=='x'?'ext':id[0]=='m'?'app':'jobs';
+const PRE={jobs:'l',nat:'n',ea:'e',er:'r',num:'u',fam:'f',art:'a',prep:'p',greet:'g',wr:'w',ext:'x',app:'m'};
 function nav(){
  const t=topicOf(cur),LV=TOP[t].lv;
  $('h1').textContent=TOP[t].h1;
@@ -299,7 +301,7 @@ function nav(){
 }
 $('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
  if(b.dataset.t){S.topic=b.dataset.t;save();go(TOP[b.dataset.t].lv[0].id)}else go(b.dataset.l)});
-function go(id){cur=id;nav();clearInterval(timer);id=='lab'?lab():id=='nlab'?nlab():id=='elab'?elab():id=='rlab'?rlab():id=='ulab'?ulab():id=='flab'?flab():id=='alab'?alab():id=='plab'?plab():id=='glab'?glab():id=='wlab'?wlab():id=='xlab'?xlab():start(id);window.scrollTo({top:0,behavior:'smooth'})}
+function go(id){cur=id;nav();clearInterval(timer);id=='lab'?lab():id=='nlab'?nlab():id=='elab'?elab():id=='rlab'?rlab():id=='ulab'?ulab():id=='flab'?flab():id=='alab'?alab():id=='plab'?plab():id=='glab'?glab():id=='wlab'?wlab():id=='xlab'?xlab():id=='mlab'?mlab():start(id);window.scrollTo({top:0,behavior:'smooth'})}
 const ruleBoxes=R=>`<div class="rules">${R.map(r=>`<div class="rule"><b>${r[0]}</b><small class="fr">${r[1]}</small></div>`).join('')}</div>`;
 const toggles=L=>`<div class="tog"><button data-g="m" class="${L.g=='m'?'on':''}">♂ Man</button><button data-g="f" class="${L.g=='f'?'on':''}">♀ Woman</button></div>
  <div class="tog"><button data-n="s" class="${L.n=='s'?'on':''}">1 One</button><button data-n="p" class="${L.n=='p'?'on':''}">+ Many</button><button id="spk">🔊 Listen</button></div>`;
@@ -418,7 +420,7 @@ function n4(c){
  return {type:'type',em:c.fl,sub:c.ar,star:c.star,title:`${esc(c.en)} · ${t[2]}`,hint:'Write the nationality in French',art:`${p} ${VERB[p]}`,ans:w,
   why:`✔ <span class="fr">${p} ${VERB[p]} ${esc(w)}.</span><br>${nwhy(c,t[0],t[1])}`};
 }
-const MK={l1:q1,l2:q2,l3:q3,l4:q4,n1,n2,n3,n4,e1,e2,e3,e4,r1,r2,r3,r4,u1,u2,u3,u4,f1,f2,f3,f4,a1,a2,a3,a4,p1,p2,p3,p4,g1,g2,g3,g4,w1,w2,w3,w4,x1,x2,x3,x4};
+const MK={l1:q1,l2:q2,l3:q3,l4:q4,n1,n2,n3,n4,e1,e2,e3,e4,r1,r2,r3,r4,u1,u2,u3,u4,f1,f2,f3,f4,a1,a2,a3,a4,p1,p2,p3,p4,g1,g2,g3,g4,w1,w2,w3,w4,x1,x2,x3,x4,m1,m2,m3,m4};
 
 /* ================= DATA: ÊTRE & AVOIR ================= */
 const PR=['je','tu','il','elle','on','nous','vous','ils','elles'];
@@ -525,8 +527,9 @@ const V=[
 {i:'détester',en:'to hate',ar:'يكره',x:"l'école"},{i:'apprécier',en:'to enjoy',ar:'يستمتع بـ / يحب',x:'les vacances'},
 {i:'commencer',en:'to start',ar:'يبدأ',x:'lundi',k:'cer'},{i:'pincer',en:'to pinch',ar:'يقرص',x:'un ennemi',k:'cer'},
 {i:'manger',en:'to eat',ar:'ياكل',x:'une banane',k:'ger'},{i:'voyager',en:'to travel',ar:'يسافر',x:'en France',k:'ger'},
-{i:"s'appeler",en:'to be called (your name)',ar:'اسمه',x:'Rodolf',k:'app'},{i:'se présenter',en:'to introduce yourself',ar:'يعرّف بنفسه',x:'',k:'se'}
+{i:'se présenter',en:'to introduce yourself',ar:'يعرّف بنفسه',x:'',k:'se'}
 ];
+const VAPP={i:"s'appeler",en:'to be called (your name)',ar:'اسمه / يتسمّى',x:'Rodolf',k:'app'};
 const END={je:'e',tu:'es',il:'e',elle:'e',on:'e',nous:'ons',vous:'ez',ils:'ent',elles:'ent'};
 const REF={je:'me ',tu:'te ',il:'se ',elle:'se ',on:'se ',nous:'nous ',vous:'vous ',ils:'se ',elles:'se '};
 const APP={je:["m'appel",'le'],tu:["t'appel",'les'],il:["s'appel",'le'],elle:["s'appel",'le'],on:["s'appel",'le'],nous:['nous appel','ons'],vous:['vous appel','ez'],ils:["s'appel",'lent'],elles:["s'appel",'lent']};
@@ -557,21 +560,18 @@ const RB=[
 ['Vous','vous','habiter','à Riyad ?','تسكنون في الرياض؟',1],['Je','je','habiter','à Djeddah.','أسكن في جدة',1],
 ['Sarah','elle','habiter','à Dammam ?','سارة تسكن في الدمام؟',1],
 ['Ahmad et Lina','ils','voyager','en France.','أحمد ولينا يسافرون لفرنسا',0],['Nous','nous','voyager','en France.','نسافر لفرنسا',0],
-['Tu','tu','aimer','le sport ?','تحب الرياضة؟',0],['Elles','elles',"s'appeler",'Dana et Salwa.','اسمهن دانة وسلوى',0],
-['Il','il',"s'appeler",'Charles.','اسمه تشارلز',0],['Je','je','parler','arabe.','أتكلم عربي',0],['Ils','ils','détester',"l'école.",'يكرهون المدرسة',0]
+['Tu','tu','aimer','le sport ?','تحب الرياضة؟',0],
+['Je','je','parler','arabe.','أتكلم عربي',0],['Ils','ils','détester',"l'école.",'يكرهون المدرسة',0]
 ].map(([s,p,v,r,ar,ex])=>({s,p,v:V.find(x=>x.i==v),r,ar,ex}));
 const STORY=[
-['Je ',"m'appelle",['appelle',"m'appelles","m'appelons"]," Rodolf, ","(s'appeler)",'اسمي رودولف'],
-['je ','suis',['es','ai','est']," allemand mais ",'(être)','أنا ألماني'],
-["j'",'habite',['habites','habitons','habitent']," en Espagne. Je suis marié. Ma femme ",'(habiter)','لكن أسكن في إسبانيا'],
-['',"s'appelle",["s'appellent","m'appelle","s'appele"]," Linda. Elle ","(s'appeler)",'زوجتي اسمها ليندا'],
+["Je m'appelle Rodolf, je ",'suis',['es','ai','est']," allemand mais ",'(être)','أنا ألماني'],
+["j'",'habite',['habites','habitons','habitent']," en Espagne. Je suis marié. Ma femme s'appelle Linda. Elle ",'(habiter)','لكن أسكن في إسبانيا'],
 ['','est',['a','sont','es']," espagnole. Nous ",'(être)','هي إسبانية'],
 ['','avons',['sommes','avez','ont']," trois enfants. Ils ",'(avoir)','عندنا ثلاثة أطفال'],
 ['','ont',['sont','avons','a']," 4 ans, 6 ans et 9 ans. Ils ",'(avoir)','أعمارهم 4 و6 و9 سنوات'],
 ['','aiment',['aimes','aimons','aime']," le sport mais ",'(aimer)','يحبون الرياضة'],
 ['','détestent',['déteste','détestez','détestons']," l'école. Linda et moi, nous ",'(détester)','لكن يكرهون المدرسة'],
-['','apprécions',['appréciez','apprécient','apprécie']," les vacances. Et vous ? Comment ",'(apprécier)','ليندا وأنا نحب الإجازات'],
-['','vous vous appelez',['vous appelez','vous vous appelle','nous nous appelons']," ? Vous ","(s'appeler)",'وش اسمكم؟'],
+['','apprécions',['appréciez','apprécient','apprécie']," les vacances. Et vous ? Comment vous vous appelez ? Vous ",'(apprécier)','ليندا وأنا نحب الإجازات'],
 ['','travaillez',['travaillent','travaillons','travaille']," ? À bientôt !",'(travailler)','تشتغلون؟']
 ];
 const RRULES=[
@@ -582,7 +582,6 @@ const RRULES=[
 ["je + vowel or h → j'","j'habite · j'aime · j'apprécie"],
 ['-cer → nous -çons','nous commençons · nous pinçons'],
 ['-ger → nous -geons','nous mangeons · nous voyageons'],
-["s'appeler: double l (but not nous / vous)","je m'appelle · nous nous appelons"],
 ['se présenter: me / te / se / nous / vous','vous vous présentez'],
 ['Martin et moi = nous · Martin et toi = vous','Martin et moi pinçons un ennemi'],
 ['on = we (casual) → same ending as il: -e','Il / Elle / On habite'],
@@ -1329,7 +1328,7 @@ const XRULES=[
 
 /* ================= EXTRAS LAB ================= */
 let X={v:0,p:'je',neg:1,ab:'A'};
-const XV=()=>[{i:'être'},{i:'avoir'},...V];
+const XV=()=>[{i:'être'},{i:'avoir'},...V,VAPP];
 function xlab(){
  const vs=XV(),v=vs[X.v],isEA=X.v<2,pos=isEA?conj(X.p,v.i):fullc(v,X.p),ng=negp(isEA?v.i:v,X.p);
  $('main').innerHTML=`<div class="panel"><div class="lab">
@@ -1368,7 +1367,7 @@ function xlab(){
 }
 
 /* ================= EXTRAS QUESTIONS ================= */
-const XNEG=[...[['travailler','je'],['habiter','elle'],['parler','nous'],['aimer','il'],['manger','vous'],["s'appeler",'je'],['habiter','je'],['travailler','ils'],['aimer','on']].map(([v,p])=>[V.find(x=>x.i==v),p]),
+const XNEG=[...[['travailler','je'],['habiter','elle'],['parler','nous'],['aimer','il'],['manger','vous'],["s'appeler",'je'],['habiter','je'],['travailler','ils'],['aimer','on']].map(([v,p])=>[[...V,VAPP].find(x=>x.i==v),p]),
  ...[['être','il'],['avoir','je'],['être','nous'],['avoir','elle'],['être','je'],['avoir','on']]];
 const XON=['habiter','parler','travailler','aimer','manger','commencer'].map(v=>V.find(x=>x.i==v));
 function x1(i){ // on & negative
@@ -1404,6 +1403,125 @@ function x4(i){ // ad words
  return {ex:1,em:w[3],title:`<span class="fr">${esc(w[0])}</span>`,hint:'What does it mean?',ans:w[1]+' · '+w[2],opts:sh([w,...wrong].map(x=>x[1]+' · '+x[2])),why:`✔ <span class="fr">${esc(w[0])}</span> = ${esc(w[1])} · ${arT(w[2])}`};
 }
 
+/* ================= DATA: S'APPELER ================= */
+const AENG={je:'my name is',tu:'your name is (friend)',il:'his name is',elle:'her name is',on:'our name is (casual)',nous:'our names are',vous:'your name is (polite) / your names are',ils:'their names are',elles:'their names are (only women)'};
+const AAR={je:'اسمي',tu:'اسمك',il:'اسمه',elle:'اسمها',on:'اسمنا (عامية)',nous:'اسمنا',vous:'اسمك (رسمي) / اسمكم',ils:'اسمهم',elles:'اسمهن'};
+const ASAY={je:'جو مابيل',tu:'تو تابيل',il:'إل سابيل',elle:'إل سابيل',on:'أون سابيل',nous:'نو نو زابلون',vous:'فو فو زابليه',ils:'إل سابيل (الـ ent ما تنطق)',elles:'إل سابيل (الـ ent ما تنطق)'};
+const AREF={je:"m'",tu:"t'",il:"s'",elle:"s'",on:"s'",nous:'nous ',vous:'vous ',ils:"s'",elles:"s'"};
+const aform=p=>APP[p][0]+APP[p][1];
+const afull=p=>p+' '+aform(p);
+function atraps(p){
+ const r=aform(p),ref=AREF[p],one=['nous','vous'].includes(p);
+ const t=[one?ref+'appell'+APP[p][1]:ref+'appel'+APP[p][1].replace(/^l/,''),'appel'+(one?APP[p][1]:APP[p][1].replace(/^l/,'')),...PR.filter(q=>q!=p).map(aform)];
+ if(!one)t.push((REF[p]||'se ')+'appelle');
+ return uniq(t).filter(x=>x!=r);
+}
+// questions & answers [prompt html-safe text, answer, wrong options, english, arabic, fromSlides]
+const AQ=[
+['Je ______ Rodolf.',"m'appelle",['appelle',"m'appelles","m'appelons"],'My name is Rodolf.','اسمي رودولف',1],
+['Ma femme ______ Linda.',"s'appelle",["s'appellent","m'appelle","s'appele"],'My wife is called Linda.','زوجتي اسمها ليندا',1],
+['Et vous ? Comment ______ ?','vous vous appelez',['vous appelez','vous vous appelle','nous nous appelons'],'And you? What is your name?','وأنت؟ وش اسمك؟',1],
+['Bonjour madame, comment ______ ?','vous vous appelez',['vous appelez','tu t\'appelles','vous vous appellez'],'Hello madam, what is your name?','مرحبا مدام، وش اسمك؟',1],
+["— Comment vous vous appelez ? — Je ______ Sarah Safi.","m'appelle",["s'appelle",'appelle',"m'appele"],'My name is Sarah Safi.','اسمي سارة صافي',1],
+['Vous ______ comment ?','vous appelez',['appelez','vous appelle','vous appellez'],'What is your name?','وش اسمك؟',1],
+["L'ami de Osama ______ Ahmad.","s'appelle",["s'appellent","s'appele",'appelle'],"Osama's friend is called Ahmad.",'صديق أسامة اسمه أحمد',1],
+['Tu ______ comment ?',"t'appelles",["t'appelle","s'appelles","t'appeles"],'What is your name? (friend)','وش اسمك؟',0],
+['Il ______ comment ?',"s'appelle",["s'appellent","t'appelles","s'appele"],'What is his name?','وش اسمه؟',0],
+['Mes frères ______ Ali et Omar.',"s'appellent",["s'appelle","s'appelent",'nous appelons'],'My brothers are called Ali and Omar.','إخواني اسمهم علي وعمر',0],
+['Sophie et moi, nous ______ …','nous appelons',['nous appellons','appelons',"s'appellent"],'Sophie and I, our names are …','صوفي وأنا، اسمنا …',0],
+['Je ne ______ pas Paul.',"m'appelle",['appelle',"me appelle","m'appele"],'My name is not Paul.','اسمي مو بول',0],
+['Dana et Salwa ______ … ?',"s'appellent",["s'appelle","s'appelent",'vous appelez'],'Dana and Salwa are called …','دانة وسلوى اسمهن …',0]
+];
+const AMIS=[["je m'appele","je m'appelle",'je → two L: appelle'],["je appelle","je m'appelle","Don't forget m' (me)"],["je me appelle","je m'appelle","me + vowel → m'"],
+ ["nous nous appellons","nous nous appelons",'nous → one L only'],["vous appellez","vous vous appelez",'vous twice + one L'],["Comment vous appelez ?","Comment vous vous appelez ?",'vous twice!'],
+ ["ils s'appelent","ils s'appellent",'ils → two L: appellent'],["tu t'appelle","tu t'appelles",'tu → -es at the end'],["il s'appel Charles","il s'appelle Charles",'il → -le at the end']];
+const MRULES=[
+["s'appeler = to be called = اسمه",'We use it to say a name'],
+['2 parts: little word (me / te / se / nous / vous) + appeler',"je m'appelle = je + m' + appelle"],
+["me / te / se before a vowel → m' / t' / s'","je m'appelle · tu t'appelles · il s'appelle"],
+['Silent ending (e, es, ent) → two L: ll','appelle · appelles · appellent'],
+['nous / vous (ons, ez) → one L','nous nous appelons · vous vous appelez'],
+['vous vous: write vous TWICE','Comment vous vous appelez ?'],
+['Negative: ne before the little word','Je ne m\'appelle pas Paul'],
+['Ask a friend: Tu t\'appelles comment ?','Polite: Vous vous appelez comment ?']
+];
+
+/* ================= S'APPELER LAB ================= */
+let M={p:'je',neg:0,name:'Fawaz'};
+function mlab(){
+ const p=M.p,[st,en]=APP[p],ref=AREF[p],stem=st.slice(ref.length),dbl=en.startsWith('l');
+ const show=M.neg?`${esc(p)} <b style="color:#ffd166">ne</b> <span style="color:#8fd3ff">${esc(ref.trim())}</span>${ref.endsWith("'")?'':' '}${esc(stem)}<i>${esc(en)}</i> <b style="color:#ffd166">pas</b>`
+  :`${esc(p)} <span style="color:#8fd3ff">${esc(ref.trim())}</span>${ref.endsWith("'")?'':' '}${esc(stem)}<i>${esc(en)}</i>`;
+ $('main').innerHTML=`<div class="panel"><div class="lab">
+  <div class="stage">
+   <div class="sent">s'appeler · to be called · ${arT('اسمه / يتسمّى')}</div>
+   <div class="word fr">${show}</div>
+   <div class="sent">${esc(cap(AENG[p]))}${M.neg?' … not':''} · ${arT(AAR[p]+(M.neg?' مو …':''))}</div>
+   <div class="sent">🗣️ ${arT(ASAY[p])}</div>
+   <div class="tog">${PR.map(x=>`<button data-p="${x}" class="fr ${p==x?'on':''}">${x}</button>`).join('')}</div>
+   <div class="tog"><button data-mn="0" class="${!M.neg?'on':''}">✅ Positive</button><button data-mn="1" class="${M.neg?'on':''}">➖ Negative</button><button id="spk">🔊 Listen</button></div>
+  </div>
+  <div class="def">
+   <h2 style="margin:0;font-size:26px;line-height:1.1">${dbl?'Two L: ll 👀':'One L only 👀'}</h2>
+   <div class="why"><b>${dbl?'The ending is silent (e / es / ent) → write ll':'The ending is spoken (ons / ez) → write one l'}</b></div>
+   <table class="ct">${PR.map(x=>{const [a,b]=APP[x];return `<tr class="${x==p?'on':''}"><td class="fr">${esc(x)} ${esc(a)}<b style="color:var(--red)">${esc(b)}</b></td><td>${esc(AENG[x])}</td><td>${arT(AAR[x])}</td></tr>`}).join('')}</table>
+  </div></div>
+  <div class="lab" style="align-items:start">
+   <div class="card">
+    <h3 style="margin:0">🙋 Say your name</h3>
+    <label>Your name <input id="mnm" value="${esc(M.name)}" maxlength="30"></label>
+    <div class="wpar fr" id="mout"></div>
+    <button class="ch" id="msay">🔊 Listen</button>
+   </div>
+   <div>
+    <h3 style="margin:0 0 6px">❓ How to ask the name</h3>
+    <div class="chat">
+     <div class="bub"><small>🧢 To a friend</small><div class="fr"><b>Tu t'appelles comment ?</b></div><small>${arT('وش اسمك؟')}</small></div>
+     <div class="bub r"><div class="fr"><b>Je m'appelle Sami.</b></div></div>
+     <div class="bub"><small>👔 Polite (teacher, stranger)</small><div class="fr"><b>Comment vous vous appelez ?</b></div><small>${arT('وش اسمك؟ (رسمي)')}</small></div>
+     <div class="bub r"><div class="fr"><b>Je m'appelle Sarah Safi.</b></div></div>
+     <div class="bub"><small>👉 About someone</small><div class="fr"><b>Il s'appelle comment ?</b></div><small>${arT('وش اسمه؟')}</small></div>
+     <div class="bub r"><div class="fr"><b>Il s'appelle Ahmad.</b></div></div>
+    </div>
+   </div>
+  </div>
+  <h3 style="margin-bottom:6px">🚫 Common mistakes</h3>
+  <div class="rules">${AMIS.map(m=>`<div class="rule"><b class="fr"><s style="color:var(--red)">${esc(m[0])}</s> → ${esc(m[1])}</b><small>${esc(m[2])}</small></div>`).join('')}</div>
+  <h3 style="margin-bottom:0">All the rules, one line each</h3>${ruleBoxes(MRULES)}
+  <button class="next" id="go1">Ready? Start level 1 →</button></div>`;
+ const paint=()=>{const n=$('mnm').value.trim()||'…';$('mout').textContent=`Je m'appelle ${n}. Et vous, comment vous vous appelez ?`};
+ paint();$('mnm').addEventListener('input',()=>{M.name=$('mnm').value;paint()});
+ $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  const sp=()=>say(M.neg?`${M.p} ne ${AREF[M.p].trim()}${AREF[M.p].endsWith("'")?'':' '}${APP[M.p][0].slice(AREF[M.p].length)}${APP[M.p][1]} pas`:afull(M.p));
+  if(b.dataset.p){M.p=b.dataset.p;mlab();sp()}
+  else if(b.dataset.mn!=null){M.neg=+b.dataset.mn;mlab();sp()}
+  else if(b.id=='spk')sp();
+  else if(b.id=='msay')say($('mout').textContent);
+  else if(b.id=='go1')go('m1')};
+}
+
+/* ================= S'APPELER QUESTIONS ================= */
+function m1(i){ // pick the form
+ const p=typeof i=='number'?PR[i%PR.length]:pick(PR),r=aform(p);
+ return {em:'🏷️',title:`<span class="fr">${esc(p)} ______</span><div class="ctyq"><span class="fr">(s'appeler)</span> · ${esc(AENG[p])} · ${arT(AAR[p])}</div>`,hint:'Pick the right form',ans:r,opts:(t=>sh([r,t[0],...sh(t.slice(1)).slice(0,2)]))(atraps(p)),
+  why:`✔ <span class="fr">${esc(afull(p))}</span><br>• ${['nous','vous'].includes(p)?'nous / vous → one L':'Silent ending → two L: ll'}`};
+}
+function m2(i){ // fix the mistake
+ const m=typeof i=='number'?AMIS[i%AMIS.length]:pick(AMIS),others=sh(AMIS.filter(x=>x!=m)).slice(0,2).map(x=>x[0]);
+ return {em:'🔧',title:`<span class="fr" style="text-decoration:line-through;text-decoration-color:var(--red)">${esc(m[0])}</span>`,hint:'This has a mistake. Pick the correct one.',ans:m[1],opts:sh([m[1],m[0],...others]),
+  why:`✔ <span class="fr">${esc(m[1])}</span><br>• ${esc(m[2])}`};
+}
+function m3(i){ // sentences & questions
+ const q=typeof i=='number'?AQ[i%AQ.length]:pick(AQ);
+ return {ex:!!q[5],em:'💬',title:`<span class="fr">${esc(q[0])}</span><div class="ctyq">${esc(q[3])} · ${arT(q[4])}</div>`,hint:'Fill the blank',ans:q[1],opts:sh([q[1],...q[2]]),
+  why:`✔ <span class="fr">${esc(q[0].replace('______',q[1]))}</span>`};
+}
+function m4(i){ // spelling
+ const p=typeof i=='number'?PR[i%PR.length]:pick(PR);
+ return {type:'type',em:'✍️',title:`${esc(cap(AENG[p]))} …<div class="ctyq">${arT(AAR[p])}</div>`,hint:`Write the rest (with ${AREF[p].trim()})`,art:cap(p),ans:aform(p),
+  why:`✔ <span class="fr">${esc(cap(afull(p)))}</span><br>• ${['nous','vous'].includes(p)?'nous / vous → one L':'two L: ll'}`};
+}
+
 /* ================= ENGINE ================= */
 let G,timer;
 function start(id){
@@ -1411,9 +1529,9 @@ function start(id){
  if(id.endsWith('boss')){
   G={id,t,boss:1,score:0,lives:3,time:60,combo:0,q:null,miss:[],n:0};nextQ();
   timer=setInterval(()=>{if(G.paused)return;G.time--;const e=$('tm');if(e)e.textContent=G.time;const b=$('tb');if(b)b.style.width=Math.min(100,G.time/60*100)+'%';if(G.time<=0)end()},1000);return}
- const n=id=='r3'||id=='a3'||id=='p3'?12:t!='jobs'?10:id=='l3'?10:9;
+ const n=id=='a3'||id=='p3'?12:t!='jobs'?10:id=='l3'?10:9;
  const idx=k=>[...Array(k).keys()];
- const list=t=='ext'?sh(idx(id=='x1'?XNEG.length+XON.length+2:id=='x2'?MONTHS.length+XDATES.length:id=='x3'?SPELL.length+ABC.length:XW.length)).slice(0,10):t=='wr'?(id=='w4'?sh(idx(WTYPE.length)).slice(0,10):id=='w2'?sh(idx(W2.length)).slice(0,10):id=='w3'?sh(idx(W3.length)).slice(0,10):sh(idx(WSENT.length)).slice(0,10)):t=='greet'?(id=='g1'?sh(idx(GP.length)).slice(0,10):id=='g2'?sh(idx(G2.length)).slice(0,10):id=='g3'?sh(idx(G3.length)).slice(0,10):sh(idx(GSP.length)).slice(0,10)):t=='prep'?(id=='p3'?sh(idx(PS.length)).slice(0,12):sh(idx(PLACES.length)).slice(0,10)):t=='art'?(id=='a3'?sh(idx(APL.length)).slice(0,12):id=='a1'?sh(idx(AW.length)).slice(0,10):sh(idx(ACOMBO.length)).slice(0,10)):t=='fam'?(id=='f2'?sh(idx(FS.length)).slice(0,10):id=='f1'?sh(idx(FQ1.length)).slice(0,10):sh(idx(FQ3.length)).slice(0,10)):t=='num'?(id=='u3'?sh([...sh(idx(SN.length).filter(i=>SN[i].ex)).slice(0,7),...sh(idx(SN.length).filter(i=>!SN[i].ex)).slice(0,3)]):sh([...sh(idx(51).filter(x=>CONF[x]||x%10==1||(x>16&&x<20))).slice(0,6),...sh(idx(51)).slice(0,10)]).filter((x,i,a)=>a.indexOf(x)==i).slice(0,10)):t=='er'?(id=='r3'?idx(STORY.length):id=='r2'?sh([...sh(idx(RB.length).filter(i=>RB[i].ex)).slice(0,7),...sh(idx(RB.length).filter(i=>!RB[i].ex)).slice(0,3)]):sh(idx(RCOMBO.length)).slice(0,10)):t=='ea'?(id=='e2'?sh(idx(WHOM.length)).slice(0,10):id=='e3'?sh([...sh(idx(SB.length).filter(i=>SB[i].ex)).slice(0,7),...sh(idx(SB.length).filter(i=>!SB[i].ex)).slice(0,3)]):sh(idx(COMBO.length)).slice(0,10)):t=='nat'?sh([...sh(C.filter(x=>x.star)).slice(0,6),...sh(C.filter(x=>!x.star)).slice(0,n-6)]):sh(items).concat(sh(items)).slice(0,n);
+ const list=t=='app'?(id=='m3'?sh([...sh(idx(AQ.length).filter(i=>AQ[i][5])).slice(0,6),...sh(idx(AQ.length).filter(i=>!AQ[i][5])).slice(0,4)]):id=='m2'?sh(idx(AMIS.length)):sh(idx(PR.length))):t=='ext'?sh(idx(id=='x1'?XNEG.length+XON.length+2:id=='x2'?MONTHS.length+XDATES.length:id=='x3'?SPELL.length+ABC.length:XW.length)).slice(0,10):t=='wr'?(id=='w4'?sh(idx(WTYPE.length)).slice(0,10):id=='w2'?sh(idx(W2.length)).slice(0,10):id=='w3'?sh(idx(W3.length)).slice(0,10):sh(idx(WSENT.length)).slice(0,10)):t=='greet'?(id=='g1'?sh(idx(GP.length)).slice(0,10):id=='g2'?sh(idx(G2.length)).slice(0,10):id=='g3'?sh(idx(G3.length)).slice(0,10):sh(idx(GSP.length)).slice(0,10)):t=='prep'?(id=='p3'?sh(idx(PS.length)).slice(0,12):sh(idx(PLACES.length)).slice(0,10)):t=='art'?(id=='a3'?sh(idx(APL.length)).slice(0,12):id=='a1'?sh(idx(AW.length)).slice(0,10):sh(idx(ACOMBO.length)).slice(0,10)):t=='fam'?(id=='f2'?sh(idx(FS.length)).slice(0,10):id=='f1'?sh(idx(FQ1.length)).slice(0,10):sh(idx(FQ3.length)).slice(0,10)):t=='num'?(id=='u3'?sh([...sh(idx(SN.length).filter(i=>SN[i].ex)).slice(0,7),...sh(idx(SN.length).filter(i=>!SN[i].ex)).slice(0,3)]):sh([...sh(idx(51).filter(x=>CONF[x]||x%10==1||(x>16&&x<20))).slice(0,6),...sh(idx(51)).slice(0,10)]).filter((x,i,a)=>a.indexOf(x)==i).slice(0,10)):t=='er'?(id=='r3'?idx(STORY.length):id=='r2'?sh([...sh(idx(RB.length).filter(i=>RB[i].ex)).slice(0,7),...sh(idx(RB.length).filter(i=>!RB[i].ex)).slice(0,3)]):sh(idx(RCOMBO.length)).slice(0,10)):t=='ea'?(id=='e2'?sh(idx(WHOM.length)).slice(0,10):id=='e3'?sh([...sh(idx(SB.length).filter(i=>SB[i].ex)).slice(0,7),...sh(idx(SB.length).filter(i=>!SB[i].ex)).slice(0,3)]):sh(idx(COMBO.length)).slice(0,10)):t=='nat'?sh([...sh(C.filter(x=>x.star)).slice(0,6),...sh(C.filter(x=>!x.star)).slice(0,n-6)]):sh(items).concat(sh(items)).slice(0,n);
  G={id,t,list,i:0,right:0,q:null,miss:[]};nextQ();
 }
 function nextQ(){
@@ -1422,7 +1540,7 @@ function nextQ(){
   G.n++;const lv=G.n<=3?[1,2]:G.n<=8?[1,2,3,4]:[2,3,4,4],pre=PRE[G.t],items=TOP[G.t].items;
   let p,g=0;do{p=G.t=='nat'&&Math.random()<.6?pick(items.filter(x=>x.star)):pick(items)}while(G.last==p&&++g<20);G.last=p;
   G.seenQ=G.seenQ||new Set();let tries=0;
-  do{const m=pre+pick(lv);G.q=MK[m](G.t=='ea'||G.t=='er'||G.t=='num'||G.t=='fam'||G.t=='art'||G.t=='prep'||G.t=='greet'||G.t=='wr'||G.t=='ext'?undefined:p)}while(G.seenQ.has(G.q.title+G.q.ans)&&++tries<15);
+  do{const m=pre+pick(lv);G.q=MK[m](G.t=='ea'||G.t=='er'||G.t=='num'||G.t=='fam'||G.t=='art'||G.t=='prep'||G.t=='greet'||G.t=='wr'||G.t=='ext'||G.t=='app'?undefined:p)}while(G.seenQ.has(G.q.title+G.q.ans)&&++tries<15);
   G.seenQ.add(G.q.title+G.q.ans);
  }else{if(G.i>=G.list.length)return end();G.seenQ=G.seenQ||new Set();let tr=0;do{G.q=MK[G.id](G.list[G.i])}while(G.seenQ.has(G.q.title+G.q.ans)&&++tr<15);G.seenQ.add(G.q.title+G.q.ans)}
  draw();
@@ -1488,7 +1606,7 @@ function result(ok,note,half){
 }
 function end(){
  clearInterval(timer);
- let stars,msg,pass;const bk={jobs:'bossBest',nat:'nbossBest',ea:'ebossBest',er:'rbossBest',num:'ubossBest',fam:'fbossBest',art:'abossBest',prep:'pbossBest',greet:'gbossBest',wr:'wbossBest',ext:'xbossBest'}[G.t];
+ let stars,msg,pass;const bk={jobs:'bossBest',nat:'nbossBest',ea:'ebossBest',er:'rbossBest',num:'ubossBest',fam:'fbossBest',art:'abossBest',prep:'pbossBest',greet:'gbossBest',wr:'wbossBest',ext:'xbossBest',app:'mbossBest'}[G.t];
  if(G.boss){
   const hs=Math.max(S[bk]||0,G.score);S[bk]=hs;pass=G.score>=200;
   stars=G.score>=400?'⭐⭐⭐':G.score>=200?'⭐⭐':'⭐';
@@ -1508,7 +1626,7 @@ function end(){
  $('main').onclick=e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.s)say(b.dataset.s);else if(b.id=='again')go(G.id);else if(b.id=='nxl')go(nx.id);else if(b.id=='tolab')go(labId)};
 }
-hud();nav();({nlab,elab,rlab,ulab,flab,alab,plab,glab,wlab,xlab,lab})[cur]();
+hud();nav();({nlab,elab,rlab,ulab,flab,alab,plab,glab,wlab,xlab,mlab,lab})[cur]();
 }
 </script>
 </body>
